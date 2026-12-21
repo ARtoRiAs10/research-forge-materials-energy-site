@@ -1,0 +1,336 @@
+{
+  "domain": "materials-energy",
+  "papers": [
+    {
+      "id": "2007.15509",
+      "title": "Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations",
+      "url": "/research-forge-materials-energy-site/papers/2007-15509/",
+      "topics": [
+        "composites"
+      ],
+      "abstract": "A mathematical model to describe the emulsion polymerization kinetics of co- and ter-polymerizations is developed. The model is based on the classical Smith-Ewart (SE) equations, within the pseudo-homopolymerization approach, with state-of-the-art models for radical entry and desorption. For co- and ter-polymerizations there are unknown parameters in the model which are related to monomer-specific",
+      "score": 0.074557,
+      "citations": 0
+    },
+    {
+      "id": "2203.04642",
+      "title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
+      "url": "/research-forge-materials-energy-site/papers/2203-04642/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized. However, from a planning perspective it is difficult to integrate battery degradation models into existing route planning models and to assess how policies that aim at reducing battery degradation affect route planning costs and degradation across the fleet. In",
+      "score": 0.074554,
+      "citations": 0
+    },
+    {
+      "id": "2211.12481",
+      "title": "Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data",
+      "url": "/research-forge-materials-energy-site/papers/2211-12481/",
+      "topics": [
+        "batteries",
+        "solar-pv"
+      ],
+      "abstract": "The installation capacity of energy storage system, especially the battery energy storage system (BESS), has increased significantly in recent years, which is mainly applied to mitigate the fluctuation caused by renewable energy sources (RES) due to the fast response and high round-trip energy efficiency of BESS. The main components of majority of BESSs are lithium-ion batteries, which will degrad",
+      "score": 0.071013,
+      "citations": 0
+    },
+    {
+      "id": "2007.11139",
+      "title": "Binding and excitations in Si$_x$H$_y$ molecular systems using quantum Monte Carlo",
+      "url": "/research-forge-materials-energy-site/papers/2007-11139/",
+      "topics": [
+        "superconductors"
+      ],
+      "abstract": "We present high-accuracy correlated calculations of small Si$_x$H$_y$ molecular systems both in the ground and excited states. We employ quantum Monte Carlo (QMC) together with a variety of many-body wave function approaches based on basis set expansions. The calculations are carried out in a valence-only framework using recently derived correlation consistent effective core potentials. Our primar",
+      "score": 0.068996,
+      "citations": 0
+    },
+    {
+      "id": "2010.06957",
+      "title": "Reversible and irreversible processes during cyclic voltammetry of an electrodeposited manganese oxide as catalyst for the oxygen evolution reaction",
+      "url": "/research-forge-materials-energy-site/papers/2010-06957/",
+      "topics": [
+        "catalysis",
+        "batteries",
+        "composites",
+        "solar-pv"
+      ],
+      "abstract": "Manganese oxides have received much attention over the years among the wide range of electrocatalysts for the oxygen evolution reaction (OER) due to their low toxicity, high abundance and rich redox chemistry. While many previous studies focused on the activity of these materials, a better understanding of the material transformations relating to activation or degradation is highly desirable, both",
+      "score": 0.057737,
+      "citations": 0
+    },
+    {
+      "id": "2008.02466",
+      "title": "Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4",
+      "url": "/research-forge-materials-energy-site/papers/2008-02466/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "Atomically thin binary 2-dimensional (2D) semiconductors exhibit diverse physical properties depending on their composition, structure and thickness. By adding another element in those materials, which will lead to formation of ternary 2D materials, the property and structure would greatly change and significantly expanded applications could be explored. In this work, we report structural and opti",
+      "score": 0.055927,
+      "citations": 0
+    },
+    {
+      "id": "2201.04929",
+      "title": "Improving VAE based molecular representations for compound property prediction",
+      "url": "/research-forge-materials-energy-site/papers/2201-04929/",
+      "topics": [
+        "superconductors"
+      ],
+      "abstract": "Collecting labeled data for many important tasks in chemoinformatics is time consuming and requires expensive experiments. In recent years, machine learning has been used to learn rich representations of molecules using large scale unlabeled molecular datasets and transfer the knowledge to solve the more challenging tasks with limited datasets. Variational autoencoders are one of the tools that ha",
+      "score": 0.055892,
+      "citations": 0
+    },
+    {
+      "id": "2006.00138",
+      "title": "High voltage carbon-based cathodes for non-aqueous aluminium-ion batteries",
+      "url": "/research-forge-materials-energy-site/papers/2006-00138/",
+      "topics": [
+        "batteries",
+        "composites",
+        "solar-pv"
+      ],
+      "abstract": "Four different forms of carbon: activated carbon (AC) from human hair, AC from hemp fibers, a carbon fullerene extract consisting of C$_{60}$ and C$_{70}$ fullerene (CFEx) and Super-P carbon black were tested and compared as cathodes for non-aqueous aluminium-ion batteries (AIBs). These materials differ in their general structure, porosity and morphology. Fullerenes display a crystalline structure",
+      "score": 0.053536,
+      "citations": 0
+    },
+    {
+      "id": "2008.01486",
+      "title": "Theoretical and experimental comparative study of nonlinear properties of imidazolium cation based ionic liquids",
+      "url": "/research-forge-materials-energy-site/papers/2008-01486/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "This work describes the experimental and theoretical study of the nonlinear optical properties of the imidazolium cation based ionic liquids and the corresponding thermo-optical parameters. Experimental results of nonlinear optical properties, such as nonlinear refractive index and thermo-optical properties are determined by Z-scan and EZ-scan techniques with a femtosecond laser source. Theoretica",
+      "score": 0.053396,
+      "citations": 0
+    },
+    {
+      "id": "2007.04648",
+      "title": "Lattice compression increases the activation barrier for phase segregation in mixed-halide perovskites",
+      "url": "/research-forge-materials-energy-site/papers/2007-04648/",
+      "topics": [
+        "solar-pv"
+      ],
+      "abstract": "The bandgap tunability of mixed-halide perovskites makes them promising candidates for light emitting diodes and tandem solar cells. However, illuminating mixed-halide perovskites results in the formation of segregated phases enriched in a single-halide. This segregation occurs through ion migration, which is also observed in single-halide compositions, and whose control is thus essential to enhan",
+      "score": 0.051268,
+      "citations": 0
+    },
+    {
+      "id": "2510.08900",
+      "title": "Few-shot Molecular Property Prediction: A Survey",
+      "url": "/research-forge-materials-energy-site/papers/2510-08900/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "AI-assisted molecular property prediction has become a promising technique in early-stage drug discovery and materials design in recent years. However, due to high-cost and complex wet-lab experiments, real-world molecules usually experience the issue of scarce annotations, leading to limited labeled data for effective supervised AI model learning. In light of this, few-shot molecular property pre",
+      "score": 0.050329,
+      "citations": 0
+    },
+    {
+      "id": "2007.13711",
+      "title": "Optical properties of CsCu$_2$X$_3$ (X=Cl, Br and I): A comparative study between hybrid time-dependent density-functional theory and the Bethe-Salpeter equation",
+      "url": "/research-forge-materials-energy-site/papers/2007-13711/",
+      "topics": [
+        "ml-interatomic-potentials",
+        "solar-pv"
+      ],
+      "abstract": "The cesium copper halides CsCu$_2$X$_3$ (X=Cl, Br and I) are a class of all-inorganic perovskites with interesting and potentially useful optical properties, characterized by distinct excitonic features. We present a computational study of the optical absorption spectra of CsCu$_2$X$_3$, comparing time-dependent density-functional theory (TDDFT) and the Bethe-Salpeter equation (BSE), using $GW$ qu",
+      "score": 0.040483,
+      "citations": 0
+    },
+    {
+      "id": "2007.11569",
+      "title": "Proton-transfer dynamics in ionized water chains using real-time Time Dependent Density Functional Theory",
+      "url": "/research-forge-materials-energy-site/papers/2007-11569/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "In density functional-theoretic studies of photoionized water-based systems, the role of charge localization in proton-transfer dynamics is not well understood. This is due to the inherent complexity in extracting the contributions of coupled electron-nuclear non-adiabatic dynamics in the presence of exchange and correlation functional errors. In this work, we address this problem by simulating a ",
+      "score": 0.039757,
+      "citations": 0
+    },
+    {
+      "id": "2007.10318",
+      "title": "Robust Active Site Design of Single Atom Catalysts for Electrochemical Ammonia Synthesis",
+      "url": "/research-forge-materials-energy-site/papers/2007-10318/",
+      "topics": [
+        "catalysis"
+      ],
+      "abstract": "In this work, we provide a computational methodological framework using the single-atom systems as an example material class for ammonia synthesis that is robust towards parameter selection. Applying this to Pt$_1$/g-C$_3$N$_4$, Ru$_1$/g-C$_3$N$_4$, and Fe$_1$/g-C$_3$N$_4$, we generate ensembles of limiting potentials, using the ensemble of functionals collected via Bayesian Error Estimation Funct",
+      "score": 0.039269,
+      "citations": 0
+    },
+    {
+      "id": "2007.11027",
+      "title": "Blue phosphorene bilayer is a two-dimensional metal -- and an unambiguous classification scheme for buckled hexagonal bilayers",
+      "url": "/research-forge-materials-energy-site/papers/2007-11027/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "High-level first-principles computations predict blue phosphorene bilayer to be a two-dimensional metal. This structure has not been considered before and was identified by employing a block-diagram scheme that yields the complete set of five high-symmetry stacking configurations of buckled honeycomb layers, and allows their unambiguous classification. We show that all of these stacking configurat",
+      "score": 0.037409,
+      "citations": 0
+    },
+    {
+      "id": "2009.11398",
+      "title": "Chemical Interaction and Electronic Structure in a Compositionally Complex Alloy: a Case Study by means of X-ray Absorption and X-ray Photoelectron Spectroscopy",
+      "url": "/research-forge-materials-energy-site/papers/2009-11398/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "Chemical interaction and changes in local electronic structure of Cr, Fe, Co, Ni and Cu transition metals (TMs) upon formation of an $Al_{8}Co_{17}Cr_{17}Cu_{8}Fe_{17}Ni_{33}$ compositionally complex alloy (CCA) have been studied by X-ray absorption spectroscopy and X-ray photoelectron spectroscopy. It was found that upon CCA formation, occupancy of the Cr, Co and Ni 3d states changes and the maxi",
+      "score": 0.036392,
+      "citations": 0
+    },
+    {
+      "id": "2008.02220",
+      "title": "Nano Explosions",
+      "url": "/research-forge-materials-energy-site/papers/2008-02220/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "At the nano-scale, surface phenomena such as attractive VdW forces strongly dominate; explosions may well be thought impossible. We confirm nano explosions that are important for a fractal (hierarchical, scale invariant) pore structure, greatly increasing pore access. Analyzing only microscope images, image analysis and statistical error reduction algorithms alone provide conclusive evidence of ex",
+      "score": 0.033092,
+      "citations": 0
+    },
+    {
+      "id": "1906.00822",
+      "title": "Functional extrapolations to tame unbound anions in density-functional theory calculations",
+      "url": "/research-forge-materials-energy-site/papers/1906-00822/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "Standard flavors of density-functional theory (DFT) calculations are known to fail in describing anions, due to large self-interaction errors. The problem may be circumvented by using localized basis sets of reduced size, leaving no variational flexibility for the extra electron to delocalize. Alternatively, a recent approach exploiting DFT evaluations of total energies on electronic densities opt",
+      "score": 0.030857,
+      "citations": 0
+    },
+    {
+      "id": "1904.08264",
+      "title": "Three-dimensional femtosecond laser nanolithography of crystals",
+      "url": "/research-forge-materials-energy-site/papers/1904-08264/",
+      "topics": [
+        "composites",
+        "superconductors"
+      ],
+      "abstract": "Nanostructuring hard optical crystals has so far been exclusively feasible at their surface, as stress induced crack formation and propagation has rendered high precision volume processes ineffective. We show that the inner chemical etching reactivity of a crystal can be enhanced at the nanoscale by more than five orders of magnitude by means of direct laser writing. The process allows to produce ",
+      "score": 0.030839,
+      "citations": 0
+    },
+    {
+      "id": "2007.04016",
+      "title": "Measuring Many-Body Distribution Functions in Fluids using Test-Particle Insertion",
+      "url": "/research-forge-materials-energy-site/papers/2007-04016/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "We derive a hierarchy of equations which allow a general $n$-body distribution function to be measured by test-particle insertion of between $1$ and $n$ particles, and successfully apply it to measure the pair and three-body distribution functions in a simple fluid. The insertion-based methods overcome the drawbacks of the conventional distance-histogram approach, offering enhanced structural reso",
+      "score": 0.029754,
+      "citations": 0
+    },
+    {
+      "id": "2007.11673",
+      "title": "Towards a Systematic Improvement of the Fixed-Node Approximation in Diffusion Monte Carlo for Solids -- A Case Study In Diamond",
+      "url": "/research-forge-materials-energy-site/papers/2007-11673/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "While Diffusion Monte Carlo (DMC) is in principle an exact stochastic method for \\textit{ab initio} electronic structure calculations, in practice the fermionic sign problem necessitates the use of the fixed-node approximation and trial wavefunctions with approximate nodes (or zeros) must be used. This approximation introduces a variational error in the energy that potentially can be tested and sy",
+      "score": 0.026605,
+      "citations": 0
+    },
+    {
+      "id": "2010.00527",
+      "title": "Regional Embedding Enables High-Level Quantum Chemistry for Surface Science",
+      "url": "/research-forge-materials-energy-site/papers/2010-00527/",
+      "topics": [
+        "batteries",
+        "catalysis",
+        "superconductors"
+      ],
+      "abstract": "Compared to common density functionals, ab initio wave function methods can provide greater reliability and accuracy, which could prove useful when modeling adsorbates or defects of otherwise periodic systems. However, the breaking of translational symmetry necessitates large supercells that are often prohibitive for correlated wave function methods. As an alternative, we introduce the regional em",
+      "score": 0.025606,
+      "citations": 0
+    },
+    {
+      "id": "2006.00136",
+      "title": "Quasiparticles and Band Transport in Organized Nanostructures of Donor-Acceptor Copolymers",
+      "url": "/research-forge-materials-energy-site/papers/2006-00136/",
+      "topics": [
+        "composites"
+      ],
+      "abstract": "The performance of organic semiconductor devices is linked to highly-ordered nanostructures of self-assembled molecules and polymers. We employ many-body perturbation theory and study the excited states in bulk compolymers. We discover that acceptors in the polymer scaffold introduce a, hitherto unrecognized, conduction impurity band. The donor units are surrounded by conjugated bands which are on",
+      "score": 0.024217,
+      "citations": 0
+    },
+    {
+      "id": "2008.03374",
+      "title": "Accurate and numerically efficient r$^2$SCAN meta-generalized gradient approximation",
+      "url": "/research-forge-materials-energy-site/papers/2008-03374/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "The recently proposed rSCAN functional [J. Chem. Phys. 150, 161101 (2019)] is a regularized form of the SCAN functional [Phys. Rev. Lett. 115, 036402 (2015)] that improves SCAN's numerical performance at the expense of breaking constraints known from the exact exchange-correlation functional. We construct a new meta-generalized gradient approximation by restoring exact constraint adherence to rSCA",
+      "score": 0.021833,
+      "citations": 0
+    }
+  ],
+  "topics": [
+    {
+      "id": "batteries",
+      "name": "Batteries",
+      "url": "/research-forge-materials-energy-site/topics/batteries/"
+    },
+    {
+      "id": "solar-pv",
+      "name": "Solar/PV",
+      "url": "/research-forge-materials-energy-site/topics/solar-pv/"
+    },
+    {
+      "id": "superconductors",
+      "name": "Superconductors",
+      "url": "/research-forge-materials-energy-site/topics/superconductors/"
+    },
+    {
+      "id": "ml-interatomic-potentials",
+      "name": "ML Interatomic Potentials",
+      "url": "/research-forge-materials-energy-site/topics/ml-interatomic-potentials/"
+    },
+    {
+      "id": "catalysis",
+      "name": "Catalysis",
+      "url": "/research-forge-materials-energy-site/topics/catalysis/"
+    },
+    {
+      "id": "composites",
+      "name": "Composites",
+      "url": "/research-forge-materials-energy-site/topics/composites/"
+    },
+    {
+      "id": "thermal-materials",
+      "name": "Thermal Materials",
+      "url": "/research-forge-materials-energy-site/topics/thermal-materials/"
+    }
+  ],
+  "prototypes": [
+    {
+      "slug": "2203-04642",
+      "title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
+      "url": "/research-forge-materials-energy-site/prototypes/2203-04642/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2008-02466",
+      "title": "Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4",
+      "url": "/research-forge-materials-energy-site/prototypes/2008-02466/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2201-04929",
+      "title": "Improving VAE based molecular representations for compound property prediction",
+      "url": "/research-forge-materials-energy-site/prototypes/2201-04929/",
+      "status": "not_attempted"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "domain": "materials-energy",
+  "library": {
+    "datasets": [
+      {
+        "name": "MATH",
+        "count": 1
+      }
+    ],
+    "tools": [
+      "pymatgen",
+      "ASE",
+      "matminer",
+      "PyTorch Geometric"
+    ],
+    "sources": {
+      "arxiv_categories": [
+        "cond-mat.mtrl-sci",
+        "physics.chem-ph"
+      ],
+      "arxiv_query": "cat:cond-mat.mtrl-sci OR cat:physics.chem-ph",
+      "openalex": false,
+      "semantic_scholar": true,
+      "crossref": true,
+      "biorxiv": false,
+      "ntrs": false,
+      "metadata_sources": [
+        "Materials Project"
+      ],
+      "max_results_per_run": 60,
+      "lookback_days": 30
+    },
+    "metadata_sources": [
+      "Materials Project"
+    ],
+    "eval": {},
+    "method_families": [
+      "property_predictor",
+      "battery_degradation",
+      "crystal_featurization"
+    ]
+  }
+}

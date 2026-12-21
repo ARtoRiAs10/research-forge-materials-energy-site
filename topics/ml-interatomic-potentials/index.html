@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ML Interatomic Potentials · Research Forge — Materials &amp; Energy</title>
+  <meta name="description" content="Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-materials-energy-site">
+  <link rel="stylesheet" href="/research-forge-materials-energy-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-materials-energy-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-materials-energy-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-materials-energy-site/" aria-label="Research Forge — Materials &amp; Energy home">
+      <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+      <span>Research Forge — Materials &amp; Energy</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-materials-energy-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+        <a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast tight w">
+  <nav class="crumbs"><a href="/research-forge-materials-energy-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-materials-energy-site/topics/">Topics</a><span aria-hidden="true">/</span><span>ML Interatomic Potentials</span></nav>
+  <p class="kicker"><i></i>ml-interatomic-potentials<span>8 papers</span></p>
+  <h1>ML Interatomic Potentials</h1>
+  <p class="dek">Machine-learned potentials, atomistic simulations, force fields.</p>
+</section>
+<section class="w">
+  
+  <ol class="plist">
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">18</span><span>2019-06-03</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/1906-00822/">Functional extrapolations to tame unbound anions in density-functional theory calculations</a></h3>
+        <p class="dek2">The problem may be circumvented by using localized basis sets of reduced size, leaving no variational flexibility for the extra electron to delocalize.</p>
+        <div class="pm"><span>Francesco Nattino, Céline Dupont, Nicola Marzari, Oliviero Andreussi</span></div>
+      </div>
+      <div class="pr-n"><span>0.031</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">15</span><span>2020-07-21</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2007-11027/">Blue phosphorene bilayer is a two-dimensional metal -- and an unambiguous classification scheme for buckled hexagonal bilayers</a></h3>
+        <p class="dek2">The metallic character of blue phosphorene bilayer is caused by its short interlayer distance of 3.01 Å and offers the exceptional possibility to design single elemental all-phosphorus transistors.</p>
+        <div class="pm"><span>Jessica Arcudia, Roman Kempt, Miguel Eduardo Cifuentes-Quintal, Gabriel Merino, Thomas He…</span></div>
+      </div>
+      <div class="pr-n"><span>0.037</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">13</span><span>2020-07-22</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2007-11569/">Proton-transfer dynamics in ionized water chains using real-time Time Dependent Density Functional Theory</a></h3>
+        <p class="dek2">In particular, we show that for H-bonded (H$_2$O)$_n^+$ chains (with $n&gt;3$), the proton-transfer probability attains a maximum, becoming comparable to that predicted by hybrid functionals.</p>
+        <div class="pm"><span>Vidushi Sharma, Marivi Fernández-Serra</span></div>
+      </div>
+      <div class="pr-n"><span>0.040</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">21</span><span>2020-07-22</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2007-11673/">Towards a Systematic Improvement of the Fixed-Node Approximation in Diffusion Monte Carlo for Solids -- A Case Study In Diamond</a></h3>
+        <p class="dek2">This approximation introduces a variational error in the energy that potentially can be tested and systematically improved.</p>
+        <div class="pm"><span>Anouar Benali, Kevin Gasperich, Kenneth D. Jordan, Thomas Applencourt, Ye Luo, M. Chandle…</span></div>
+      </div>
+      <div class="pr-n"><span>0.027</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">12</span><span>2020-07-27</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2007-13711/">Optical properties of CsCu$_2$X$_3$ (X=Cl, Br and I): A comparative study between hybrid time-dependent density-functional theory and the Bethe-Salpeter equation</a></h3>
+        <p class="dek2">The cesium copper halides CsCu$_2$X$_3$ (X=Cl, Br and I) are a class of all-inorganic perovskites with interesting and potentially useful optical properties, characterized by distinct excitonic features.</p>
+        <div class="pm"><span>Jiuyu Sun, Carsten A. Ullrich</span></div>
+      </div>
+      <div class="pr-n"><span>0.040</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">9</span><span>2020-08-04</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2008-01486/">Theoretical and experimental comparative study of nonlinear properties of imidazolium cation based ionic liquids</a></h3>
+        <p class="dek2">A correlation between the theoretical and experimental results is presented, where the variation of the signals of each ionic liquid can be compared with their nonlinear optical properties.</p>
+        <div class="pm"><span>Vinícius Castro Ferreira, Letícia Zanchet, Wesley Formentin Monteiro, Letícia Guerreiro d…</span></div>
+      </div>
+      <div class="pr-n"><span>0.053</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">24</span><span>2020-08-07</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2008-03374/">Accurate and numerically efficient r$^2$SCAN meta-generalized gradient approximation</a></h3>
+        <p class="dek2">150, 161101 (2019)] is a regularized form of the SCAN functional [Phys.</p>
+        <div class="pm"><span>James W. Furness, Aaron D. Kaplan, Jinliang Ning, John P. Perdew, Jianwei Sun</span></div>
+      </div>
+      <div class="pr-n"><span>0.022</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">11</span><span>2025-10-10</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-materials-energy-site/papers/2510-08900/">Few-shot Molecular Property Prediction: A Survey</a></h3>
+        <p class="dek2">We begin by analyzing the few-shot phenomenon in molecular datasets and highlighting two core challenges: (1) cross-property generalization under distribution shifts, where each task corresponding to each property, may …</p>
+        <div class="pm"><span>Zeyu Wang, Tianyi Jiang, Huanchang Ma, Yao Lu, Xiaoze Bao, Shanqing Yu, Qi Xuan, Shirui P…</span></div>
+      </div>
+      <div class="pr-n"><span>0.050</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+  </ol>
+  
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-materials-energy-site/">
+          <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+          <span>Research Forge — Materials &amp; Energy</span>
+        </a>
+        <p>Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.</p>
+        <p class="muted">Week 2026-W52 · 24 papers · 7 topics · 3 prototypes · 0 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Code Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-materials-energy-site/library/">Datasets &amp; tools</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a><a href="/research-forge-materials-energy-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-materials-energy-site/assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+# Research Forge — Materials & Energy
+
+> Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
+
+Weekly screened research for the Materials & Energy domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-materials-energy-site/api/v1/index.json`.
+
+Counts: 24 papers, 7 topics, 3 prototypes, 0 repositories, 1 issue(s).
+
+## This week
+
+- [Weekly Letter — 2026-W52](/research-forge-materials-energy-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 24 papers ranked. Top picks: #1 Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations; #2 Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation; #3 Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data. Active topics: ml-interatomic-potentials (8), batteries (7), composites (5), solar-pv (5), superconductors (4).
+
+## Topics
+
+- [Batteries](/research-forge-materials-energy-site/topics/batteries/index.md): 7 papers. Electrodes, electrolytes, degradation, battery management.
+- [Solar/PV](/research-forge-materials-energy-site/topics/solar-pv/index.md): 5 papers. Photovoltaics, perovskites, solar absorbers, stability.
+- [Superconductors](/research-forge-materials-energy-site/topics/superconductors/index.md): 4 papers. Superconducting materials, critical temperature, pairing.
+- [ML Interatomic Potentials](/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md): 8 papers. Machine-learned potentials, atomistic simulations, force fields.
+- [Catalysis](/research-forge-materials-energy-site/topics/catalysis/index.md): 3 papers. Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.
+- [Composites](/research-forge-materials-energy-site/topics/composites/index.md): 5 papers. Composite materials, microstructure, mechanical properties.
+- [Thermal Materials](/research-forge-materials-energy-site/topics/thermal-materials/index.md): 2 papers. Thermal conductivity, heat storage, thermoelectrics.
+
+## Top papers
+
+- [Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations](/research-forge-materials-energy-site/papers/2007-15509/index.md) — score 0.075, 0 citations
+- [Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation](/research-forge-materials-energy-site/papers/2203-04642/index.md) — score 0.075, 0 citations
+- [Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data](/research-forge-materials-energy-site/papers/2211-12481/index.md) — score 0.071, 0 citations
+- [Binding and excitations in Si$_x$H$_y$ molecular systems using quantum Monte Carlo](/research-forge-materials-energy-site/papers/2007-11139/index.md) — score 0.069, 0 citations
+- [Reversible and irreversible processes during cyclic voltammetry of an electrodeposited manganese oxide as catalyst for the oxygen evolution reaction](/research-forge-materials-energy-site/papers/2010-06957/index.md) — score 0.058, 0 citations
+
+## Prototypes
+
+- [Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation](/research-forge-materials-energy-site/prototypes/2203-04642/index.md): template `battery_degradation`, status not_attempted
+- [Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4](/research-forge-materials-energy-site/prototypes/2008-02466/index.md): template `crystal_featurization`, status not_attempted
+- [Improving VAE based molecular representations for compound property prediction](/research-forge-materials-energy-site/prototypes/2201-04929/index.md): template `property_predictor`, status not_attempted
+
+## Pages
+
+- [Papers](/research-forge-materials-energy-site/research-forge-materials-energy-site/papers/index.md)
+- [Topics](/research-forge-materials-energy-site/research-forge-materials-energy-site/topics/index.md)
+- [Radar](/research-forge-materials-energy-site/research-forge-materials-energy-site/radar/index.md)
+- [Prototypes](/research-forge-materials-energy-site/research-forge-materials-energy-site/prototypes/index.md)
+- [Library](/research-forge-materials-energy-site/research-forge-materials-energy-site/library/index.md)
+- [Weekly Letter](/research-forge-materials-energy-site/research-forge-materials-energy-site/issues/index.md)
+- [About](/research-forge-materials-energy-site/research-forge-materials-energy-site/about/index.md)
+
+## Data
+
+- [API index](/research-forge-materials-energy-site/research-forge-materials-energy-site/api/v1/index.json)
+- [Papers JSON](/research-forge-materials-energy-site/research-forge-materials-energy-site/api/v1/papers.json)
+- [Topics JSON](/research-forge-materials-energy-site/research-forge-materials-energy-site/api/v1/topics.json)
+- [Prototypes JSON](/research-forge-materials-energy-site/research-forge-materials-energy-site/api/v1/prototypes.json)
+- [Search index](/research-forge-materials-energy-site/research-forge-materials-energy-site/api/v1/search.json)
+- [RSS](/research-forge-materials-energy-site/research-forge-materials-energy-site/feed.xml)
+- [Sitemap](/research-forge-materials-energy-site/research-forge-materials-energy-site/sitemap.xml)

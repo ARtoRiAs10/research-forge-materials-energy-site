@@ -1,0 +1,197 @@
+# llms-full.txt
+
+# Research Forge — Materials & Energy
+
+Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
+
+## Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations
+URL: https://arxiv.org/abs/2007.15509v1
+Page: /papers/2007-15509/index.md
+
+A mathematical model to describe the emulsion polymerization kinetics of co- and ter-polymerizations is developed. The model is based on the classical Smith-Ewart (SE) equations, within the pseudo-homopolymerization approach, with state-of-the-art models for radical entry and desorption. For co- and ter-polymerizations there are unknown parameters in the model which are related to monomer-specific gel-effect coefficients, that are needed to compute the bimolecular termination reaction rates. The unknown parameters are determined through extensive calibration of the model on literature data for homo- and co-polymerizations of \textit{n}-butyl acrylate (n-BA) and methyl methacrylate (MMA). The so-obtained predictive model is then applied to the modelling of the ter-polymerization of n-BA and MMA with 2-hydroxyethyl methacrylate (2-HEMA) with sodium persulphate (SPR) as initiator: predictions for the time-evolution of particle size and conversion are in excellent agreement with experimental measurements using Dynamic Light Scattering (DLS) and Gas Chromatography (GC), upon tuning the gel-effect coefficient related to 2-HEMA. The developed model is used to quantify the surfactant surface coverage of the particles as well as the total concentration of counterions in the system throughout the entire polymerization process. This key information provides a way to rationalize and control the coagulation behavior during the whole polymerization process.
+
+Summary: The so-obtained predictive model is then applied to the modelling of the ter-polymerization of n-BA and MMA with 2-hydroxyethyl methacrylate (2-HEMA) with sodium persulphate (SPR) as initiator: predictions for the time-evolution of particle size and conversion are in excellent agreement with experimental measurements using Dynamic Light Scattering (DLS) and Gas Chromatography (GC), upon tuning the gel-effect coefficient related to 2-HEMA.
+
+## Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation
+URL: https://arxiv.org/abs/2203.04642v1
+Page: /papers/2203-04642/index.md
+
+The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized. However, from a planning perspective it is difficult to integrate battery degradation models into existing route planning models and to assess how policies that aim at reducing battery degradation affect route planning costs and degradation across the fleet. In this paper, a simple transportation vehicle routing problem (VRP) is formulated as a mixed-integer nonlinear problem (MINLP), with a modification that allows monitoring the maximum and minimum depth-of-discharge (DoD) of the entire fleet. This allows us to measure the battery health degradation during the online optimization process. The results show that accounting for the impact of different route characteristics on battery degradation can have an impact on the route planning of the entire fleet as well as the battery degradation for all vehicles. The latter is achieved by forcing vehicles to adapt to certain DoD boundaries in the long term.
+
+Summary: The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized.
+
+## Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data
+URL: https://arxiv.org/abs/2211.12481v1
+Page: /papers/2211-12481/index.md
+
+The installation capacity of energy storage system, especially the battery energy storage system (BESS), has increased significantly in recent years, which is mainly applied to mitigate the fluctuation caused by renewable energy sources (RES) due to the fast response and high round-trip energy efficiency of BESS. The main components of majority of BESSs are lithium-ion batteries, which will degrade during the BESS daily operation. Heuristic battery degradation models are proposed to consider the battery degradation in the operations of energy systems to optimize the scheduling. However, those heuristic models are not evaluated or demonstrated with real battery degradation data. Thus, this paper will perform a quality analysis on the popular heuristic battery degradation models using the real battery aging experiment data to evaluate their performance. A benchmark model is also proposed to represent the real battery degradation value based on the averaged cycle value of the experimental data.
+
+Summary: The installation capacity of energy storage system, especially the battery energy storage system (BESS), has increased significantly in recent years, which is mainly applied to mitigate the fluctuation caused by renewable energy sources (RES) due to the fast response and high round-trip energy efficiency of BESS.
+
+## Binding and excitations in Si$_x$H$_y$ molecular systems using quantum Monte Carlo
+URL: https://arxiv.org/abs/2007.11139v2
+Page: /papers/2007-11139/index.md
+
+We present high-accuracy correlated calculations of small Si$_x$H$_y$ molecular systems both in the ground and excited states. We employ quantum Monte Carlo (QMC) together with a variety of many-body wave function approaches based on basis set expansions. The calculations are carried out in a valence-only framework using recently derived correlation consistent effective core potentials. Our primary goal is to understand the fixed-node diffusion QMC errors in both the ground and excited states with single-reference trial wave functions. Using a combination of methods, we demonstrate the very high accuracy of the QMC atomization energies being within $\approx$ 0.07 eV or better when compared with essentially exact results. By employing proper choices for trial wave functions, we have found that the fixed-node QMC biases for total energies are remarkably uniform ranging between $1-3.5$ % with absolute values at most $\approx$ 0.2 eV across the systems and several types of excitations such as singlets and triplets as well as low-lying and Rydberg-like states. Our results further corroborate that Si systems, and presumably also related main group IV and V elements of the periodic table (Ge, Sn, etc), exhibit some of the lowest fixed-node biases found in valence-only electronic structure QMC calculations.
+
+Summary: Using a combination of methods, we demonstrate the very high accuracy of the QMC atomization energies being within $\approx$ 0.07 eV or better when compared with essentially exact results.
+
+## Reversible and irreversible processes during cyclic voltammetry of an electrodeposited manganese oxide as catalyst for the oxygen evolution reaction
+URL: https://arxiv.org/abs/2010.06957v1
+Page: /papers/2010-06957/index.md
+
+Manganese oxides have received much attention over the years among the wide range of electrocatalysts for the oxygen evolution reaction (OER) due to their low toxicity, high abundance and rich redox chemistry. While many previous studies focused on the activity of these materials, a better understanding of the material transformations relating to activation or degradation is highly desirable, both from a scientific perspective and for applications. We electrodeposited Na-containing MnOx without long-range order from an alkaline solution to investigate these aspects by cyclic voltammetry, scanning electron microscopy and x-ray absorption spectroscopy at the Mn-K and Mn-L edges. The pristine film was assigned to a layered edge-sharing Mn3+/4+ oxide with Mn-O bond lengths of mainly 1.87 Å and some at 2.30 Å as well as Mn-Mn bond lengths of 2.87 Å based on fits to the extended x-ray fine structure. The decrease of the currents at voltages before the onset of the OER followed power laws with three different exponents depending on the number of cycles and the Tafel slope decreases from 186 \pm 48 to 114 \pm 18 mV dec-1 after 100 cycles, which we interpret in the context of surface coverage with unreacted intermediates. Post-mortem microscopy and bulk spectroscopy at the Mn-K edge showed no change of the microstructure, bulk local structure or bulk Mn valence. Yet, the surface region of MnOx oxidized toward Mn4+, which explains the reduction of the currents in agreement with literature. Surprisingly, we find that MnOx reactivates after 30 min at open-circuit (OC), where the currents and also the Tafel slope increase. Reactivation processes during OC are crucial because OC is unavoidable when coupling the electrocatalysts to intermittent power sources such as solar energy for sustainable energy production.
+
+Summary: The pristine film was assigned to a layered edge-sharing Mn3+/4+ oxide with Mn-O bond lengths of mainly 1.87 Å and some at 2.30 Å as well as Mn-Mn bond lengths of 2.87 Å based on fits to the extended x-ray fine structure.
+
+## Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4
+URL: https://arxiv.org/abs/2008.02466v1
+Page: /papers/2008-02466/index.md
+
+Atomically thin binary 2-dimensional (2D) semiconductors exhibit diverse physical properties depending on their composition, structure and thickness. By adding another element in those materials, which will lead to formation of ternary 2D materials, the property and structure would greatly change and significantly expanded applications could be explored. In this work, we report structural and optical properties of atomically thin chromium thiophosphate (CrPS4), a ternary antiferromagnetic semiconductor. Its structural details were revealed by X-ray and electron diffractions. Transmission electron microscopy showed that preferentially-cleaved edges are parallel to diagonal Cr atom rows, which readily identified their crystallographic orientations. Strong in-plane optical anisotropy induced birefringence that also enabled efficient determination of crystallographic orientation using polarized microscopy. The lattice vibrations were probed by Raman spectroscopy for the first time and exhibited significant dependence on thickness of crystals exfoliated down to single layer. Optical absorption determined by reflectance contrast was dominated by d-d type transitions localized at Cr3+ ions, which was also responsible for the major photoluminescence peak at 1.31 eV. The spectral features in the absorption and emission spectra exhibited noticeable thickness-dependence and hinted a high photochemical activity for single layer CrPS4. The current structural and optical investigation will provide a firm basis for future study and application of this novel magnetic semiconductor.
+
+Summary: Atomically thin binary 2-dimensional (2D) semiconductors exhibit diverse physical properties depending on their composition, structure and thickness.
+
+## Improving VAE based molecular representations for compound property prediction
+URL: https://arxiv.org/abs/2201.04929v3
+Page: /papers/2201-04929/index.md
+
+Collecting labeled data for many important tasks in chemoinformatics is time consuming and requires expensive experiments. In recent years, machine learning has been used to learn rich representations of molecules using large scale unlabeled molecular datasets and transfer the knowledge to solve the more challenging tasks with limited datasets. Variational autoencoders are one of the tools that have been proposed to perform the transfer for both chemical property prediction and molecular generation tasks. In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in the representations learned by variational autoencoders. We verify the method on three property prediction asks. We explore the impact of the number of incorporated descriptors, correlation between the descriptors and the target properties, sizes of the datasets etc. Finally, we show the relation between the performance of property prediction models and the distance between property prediction dataset and the larger unlabeled dataset in the representation space.
+
+Summary: In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in the representations learned by variational autoencoders.
+
+## High voltage carbon-based cathodes for non-aqueous aluminium-ion batteries
+URL: https://arxiv.org/abs/2006.00138v2
+Page: /papers/2006-00138/index.md
+
+Four different forms of carbon: activated carbon (AC) from human hair, AC from hemp fibers, a carbon fullerene extract consisting of C$_{60}$ and C$_{70}$ fullerene (CFEx) and Super-P carbon black were tested and compared as cathodes for non-aqueous aluminium-ion batteries (AIBs). These materials differ in their general structure, porosity and morphology. Fullerenes display a crystalline structure, whereas hemp fibers, Super-P and hair are amorphous in nature. Of all materials, AC obtained from hair recorded the highest specific capacity after 50 cycles at 103 mAh g$^{-1}$ with a Coulombic efficiency of $\sim$90% at a current rate of 50 mA g$^{-1}$. Both hemp fibers and Super-P achieved their highest specific capacities at 56 mAh g$^{-1}$ and 84 mAh g$^{-1}$ respectively. CFEx recorded its highest capacity at 78 mAh g$^{-1}$ and maintained it for 50 cycles. The cells were charged and discharged to 2.45 V and 0.2 V respectively.
+
+Summary: Four different forms of carbon: activated carbon (AC) from human hair, AC from hemp fibers, a carbon fullerene extract consisting of C$_{60}$ and C$_{70}$ fullerene (CFEx) and Super-P carbon black were tested and compared as cathodes for non-aqueous aluminium-ion batteries (AIBs).
+
+## Theoretical and experimental comparative study of nonlinear properties of imidazolium cation based ionic liquids
+URL: https://arxiv.org/abs/2008.01486v1
+Page: /papers/2008-01486/index.md
+
+This work describes the experimental and theoretical study of the nonlinear optical properties of the imidazolium cation based ionic liquids and the corresponding thermo-optical parameters. Experimental results of nonlinear optical properties, such as nonlinear refractive index and thermo-optical properties are determined by Z-scan and EZ-scan techniques with a femtosecond laser source. Theoretical simulations of linear and nonlinear optical properties performed by density functional theory (DFT) are discussed, in terms of polarizability, the first and second-order of hyperpolarizability. A correlation between the theoretical and experimental results is presented, where the variation of the signals of each ionic liquid can be compared with their nonlinear optical properties.
+
+Summary: A correlation between the theoretical and experimental results is presented, where the variation of the signals of each ionic liquid can be compared with their nonlinear optical properties.
+
+## Lattice compression increases the activation barrier for phase segregation in mixed-halide perovskites
+URL: https://arxiv.org/abs/2007.04648v1
+Page: /papers/2007-04648/index.md
+
+The bandgap tunability of mixed-halide perovskites makes them promising candidates for light emitting diodes and tandem solar cells. However, illuminating mixed-halide perovskites results in the formation of segregated phases enriched in a single-halide. This segregation occurs through ion migration, which is also observed in single-halide compositions, and whose control is thus essential to enhance the lifetime and stability. Using pressure-dependent transient absorption spectroscopy, we find that the formation rates of both iodide- and bromide-rich phases in MAPb(BrxI1-x)3 reduce by two orders of magnitude on increasing the pressure to 0.3 GPa. We explain this reduction from a compression-induced increase of the activation energy for halide migration, which is supported by first-principle calculations. A similar mechanism occurs when the unit cell volume is reduced by incorporating a smaller cation. These findings reveal that stability with respect to halide segregation can be achieved either physically through compressive stress or chemically through compositional engineering.
+
+Summary: Using pressure-dependent transient absorption spectroscopy, we find that the formation rates of both iodide- and bromide-rich phases in MAPb(BrxI1-x)3 reduce by two orders of magnitude on increasing the pressure to 0.3 GPa.
+
+## Few-shot Molecular Property Prediction: A Survey
+URL: https://arxiv.org/abs/2510.08900v1
+Page: /papers/2510-08900/index.md
+
+AI-assisted molecular property prediction has become a promising technique in early-stage drug discovery and materials design in recent years. However, due to high-cost and complex wet-lab experiments, real-world molecules usually experience the issue of scarce annotations, leading to limited labeled data for effective supervised AI model learning. In light of this, few-shot molecular property prediction (FSMPP) has emerged as an expressive paradigm that enables learning from only a few labeled examples. Despite rapidly growing attention, existing FSMPP studies remain fragmented, without a coherent framework to capture methodological advances and domain-specific challenges. In this work, we present the first comprehensive and systematic survey of few-shot molecular property prediction. We begin by analyzing the few-shot phenomenon in molecular datasets and highlighting two core challenges: (1) cross-property generalization under distribution shifts, where each task corresponding to each property, may follow a different data distribution or even be inherently weakly related to others from a biochemical perspective, requiring the model to transfer knowledge across heterogeneous prediction tasks, and (2) cross-molecule generalization under structural heterogeneity, where molecules involved in different or same properties may exhibit significant structural diversity, making model difficult to achieve generalization. Then, we introduce a unified taxonomy that organizes existing methods into data, model, and learning paradigm levels, reflecting their strategies for extracting knowledge from scarce supervision in few-shot molecular property prediction. Next, we compare representative methods, summarize benchmark datasets and evaluation protocols. In the end, we identify key trends and future directions for advancing the continued research on FSMPP.
+
+Summary: We begin by analyzing the few-shot phenomenon in molecular datasets and highlighting two core challenges: (1) cross-property generalization under distribution shifts, where each task corresponding to each property, may follow a different data distribution or even be inherently weakly related to others from a biochemical perspective, requiring the model to transfer knowledge across heterogeneous prediction tasks, and (2) cross-molecule generalization under structural heterogeneity, where molecules involved in different or same properties may exhibit significant structural diversity, making mode
+
+## Optical properties of CsCu$_2$X$_3$ (X=Cl, Br and I): A comparative study between hybrid time-dependent density-functional theory and the Bethe-Salpeter equation
+URL: https://arxiv.org/abs/2007.13711v3
+Page: /papers/2007-13711/index.md
+
+The cesium copper halides CsCu$_2$X$_3$ (X=Cl, Br and I) are a class of all-inorganic perovskites with interesting and potentially useful optical properties, characterized by distinct excitonic features. We present a computational study of the optical absorption spectra of CsCu$_2$X$_3$, comparing time-dependent density-functional theory (TDDFT) and the Bethe-Salpeter equation (BSE), using $GW$ quasiparticle band structures as input. The TDDFT calculations are carried out using several types of global hybrid exchange-correlation functionals. It is found that an admixture of nonlocal exchange determined by the dielectric constant produces optical spectra in excellent agreement with the BSE. Thus, hybrid TDDFT emerges as a promising first-principles approach for excitonic effects in solids.
+
+Summary: The cesium copper halides CsCu$_2$X$_3$ (X=Cl, Br and I) are a class of all-inorganic perovskites with interesting and potentially useful optical properties, characterized by distinct excitonic features.
+
+## Proton-transfer dynamics in ionized water chains using real-time Time Dependent Density Functional Theory
+URL: https://arxiv.org/abs/2007.11569v1
+Page: /papers/2007-11569/index.md
+
+In density functional-theoretic studies of photoionized water-based systems, the role of charge localization in proton-transfer dynamics is not well understood. This is due to the inherent complexity in extracting the contributions of coupled electron-nuclear non-adiabatic dynamics in the presence of exchange and correlation functional errors. In this work, we address this problem by simulating a model system of ionized linear H-bonded water clusters using real-time Time Dependent Density Functional Theory (rt-TDDFT)-based Ehrenfest dynamics. Our aim is to understand how self-interaction error in semilocal exchange and correlation functionals affects the probability of proton transfer. In particular, we show that for H-bonded (H$_2$O)$_n^+$ chains (with $n>3$), the proton-transfer probability attains a maximum, becoming comparable to that predicted by hybrid functionals. This is because the formation of hemibonded-type geometries is largely suppressed in extended H-bonded structures. We also show how the degree of localization of the initial photo-hole is connected to the probability of a proton-transfer reaction, as well as to the separation between electronic and nuclear charge. These results are compared to those obtained with adiabatic dynamics where the initial wavefunction is allowed to relax to the ground state of the ion cluster, explaining why different functionals and dynamical approaches lead to quantitatively different results.
+
+Summary: In particular, we show that for H-bonded (H$_2$O)$_n^+$ chains (with $n>3$), the proton-transfer probability attains a maximum, becoming comparable to that predicted by hybrid functionals.
+
+## Robust Active Site Design of Single Atom Catalysts for Electrochemical Ammonia Synthesis
+URL: https://arxiv.org/abs/2007.10318v1
+Page: /papers/2007-10318/index.md
+
+In this work, we provide a computational methodological framework using the single-atom systems as an example material class for ammonia synthesis that is robust towards parameter selection. Applying this to Pt$_1$/g-C$_3$N$_4$, Ru$_1$/g-C$_3$N$_4$, and Fe$_1$/g-C$_3$N$_4$, we generate ensembles of limiting potentials, using the ensemble of functionals collected via Bayesian Error Estimation Functionals (BEEF), to robustly predict catalytic activity. We then extend this to study the scaling between NRR reaction intermediates and use it to identify that NNH* as the best descriptor for these relations. In addition, a procedure to investigate selectivity is outlined, and a more robust way to analyze the selectivity-activity trade-off is presented. For this single-atom material class, we find choosing catalysts that lie on the strong binding leg of the activity volcano are worth further exploration. Given the ease of integration of the proposed method with minimal additional computational cost, we believe this should become a routine part of analysis workflow for multi-electron electrochemical reactions.
+
+Summary: Applying this to Pt$_1$/g-C$_3$N$_4$, Ru$_1$/g-C$_3$N$_4$, and Fe$_1$/g-C$_3$N$_4$, we generate ensembles of limiting potentials, using the ensemble of functionals collected via Bayesian Error Estimation Functionals (BEEF), to robustly predict catalytic activity.
+
+## Blue phosphorene bilayer is a two-dimensional metal -- and an unambiguous classification scheme for buckled hexagonal bilayers
+URL: https://arxiv.org/abs/2007.11027v2
+Page: /papers/2007-11027/index.md
+
+High-level first-principles computations predict blue phosphorene bilayer to be a two-dimensional metal. This structure has not been considered before and was identified by employing a block-diagram scheme that yields the complete set of five high-symmetry stacking configurations of buckled honeycomb layers, and allows their unambiguous classification. We show that all of these stacking configurations are stable or at least metastable configurations both for blue phosphorene and gray arsenene bilayers. For blue phosphorene, the most stable stacking configuration has not yet been reported, and surprisingly it is metallic, while all other arrangements are indirect band gap semiconductors. As it is impossible to interchange the stacking configurations by translations, all of them should be experimentally accessible via the transfer of monolayers. The metallic character of blue phosphorene bilayer is caused by its short interlayer distance of 3.01 Å and offers the exceptional possibility to design single elemental all-phosphorus transistors.
+
+Summary: The metallic character of blue phosphorene bilayer is caused by its short interlayer distance of 3.01 Å and offers the exceptional possibility to design single elemental all-phosphorus transistors.
+
+## Chemical Interaction and Electronic Structure in a Compositionally Complex Alloy: a Case Study by means of X-ray Absorption and X-ray Photoelectron Spectroscopy
+URL: https://arxiv.org/abs/2009.11398v1
+Page: /papers/2009-11398/index.md
+
+Chemical interaction and changes in local electronic structure of Cr, Fe, Co, Ni and Cu transition metals (TMs) upon formation of an $Al_{8}Co_{17}Cr_{17}Cu_{8}Fe_{17}Ni_{33}$ compositionally complex alloy (CCA) have been studied by X-ray absorption spectroscopy and X-ray photoelectron spectroscopy. It was found that upon CCA formation, occupancy of the Cr, Co and Ni 3d states changes and the maximum of the occupied and empty Ni 3d states density shifts away from Fermi level ($E_f$) by 0.5 and 0.6 eV, respectively, whereas the Cr 3d empty states maximum shifts towards $E_f$ by 0.3 eV, compared to the corresponding pure metals. The absence of significant charge transfer between the elements was established, pointing to the balancing of the 3d states occupancy change by involvement of delocalized 4s and 4p states into the charge redistribution. Despite the expected formation of strong Al-TMs covalent bonds, the Al role in the transformation of the TMs 3d electronic states is negligible. The work demonstrates a decisive role of Cr in the Ni local electronic structure transformation and suggests formation of directional Ni-Cr bonds with covalent character. These findings can be helpful for tuning deformation properties and phase stability of the CCA.
+
+Summary: Chemical interaction and changes in local electronic structure of Cr, Fe, Co, Ni and Cu transition metals (TMs) upon formation of an $Al_{8}Co_{17}Cr_{17}Cu_{8}Fe_{17}Ni_{33}$ compositionally complex alloy (CCA) have been studied by X-ray absorption spectroscopy and X-ray photoelectron spectroscopy.
+
+## Nano Explosions
+URL: https://arxiv.org/abs/2008.02220v1
+Page: /papers/2008-02220/index.md
+
+At the nano-scale, surface phenomena such as attractive VdW forces strongly dominate; explosions may well be thought impossible. We confirm nano explosions that are important for a fractal (hierarchical, scale invariant) pore structure, greatly increasing pore access. Analyzing only microscope images, image analysis and statistical error reduction algorithms alone provide conclusive evidence of explosively expelled material. The results reconfirm that computer image recognition and statistical analysis are a widely applicable and inexpensive technique for determining parameters which are otherwise unavailable, such as the densities of single nano shapes. The explosion mechanism explains optimum calcination temperatures for cobalt-hydroxide and why slow heating optimizes porosity. Slow heating increases the accessible surface area by 60% with this supercapacitor material.
+
+Summary: Slow heating increases the accessible surface area by 60% with this supercapacitor material.
+
+## Functional extrapolations to tame unbound anions in density-functional theory calculations
+URL: https://arxiv.org/abs/1906.00822v1
+Page: /papers/1906-00822/index.md
+
+Standard flavors of density-functional theory (DFT) calculations are known to fail in describing anions, due to large self-interaction errors. The problem may be circumvented by using localized basis sets of reduced size, leaving no variational flexibility for the extra electron to delocalize. Alternatively, a recent approach exploiting DFT evaluations of total energies on electronic densities optimized at the Hartree-Fock (HF) level has been reported, showing that the self-interaction-free HF densities are able to lead to an improved description of the additional electron, returning affinities in close agreement with the experiments. Nonetheless, such an approach can fail when the HF densities are too inaccurate. Here, an alternative approach is presented, in which an embedding environment is used to stabilize the anion in a bound configuration. Similarly to the HF case, when computing total energies at the DFT level on these corrected densities, electron affinities in very good agreement with experiments can be recovered. The effect of the environment can be evaluated and removed by an extrapolation of the results to the limit of vanishing embedding. Moreover, the approach can be easily applied to DFT calculations with delocalized basis sets, e.g. plane-waves, for which alternative approaches are either not viable or more computationally demanding. The proposed extrapolation strategy can be thus applied also to extended systems, as often studied in condensed-matter physics and materials science, and we illustrate how the embedding environment can be exploited to determine the energy of an adsorbing anion - here a chloride ion on a metal surface - whose charge configuration would be incorrectly predicted by standard density functionals.
+
+Summary: The problem may be circumvented by using localized basis sets of reduced size, leaving no variational flexibility for the extra electron to delocalize.
+
+## Three-dimensional femtosecond laser nanolithography of crystals
+URL: https://arxiv.org/abs/1904.08264v1
+Page: /papers/1904-08264/index.md
+
+Nanostructuring hard optical crystals has so far been exclusively feasible at their surface, as stress induced crack formation and propagation has rendered high precision volume processes ineffective. We show that the inner chemical etching reactivity of a crystal can be enhanced at the nanoscale by more than five orders of magnitude by means of direct laser writing. The process allows to produce cm-scale arbitrary three-dimensional nanostructures with 100 nm feature sizes inside large crystals in absence of brittle fracture. To showcase the unique potential of the technique, we fabricate photonic structures such as sub-wavelength diffraction gratings and nanostructured optical waveguides capable of sustaining sub-wavelength propagating modes inside yttrium aluminum garnet crystals. This technique could enable the transfer of concepts from nanophotonics to the fields of solid state lasers and crystal optics.
+
+Summary: The process allows to produce cm-scale arbitrary three-dimensional nanostructures with 100 nm feature sizes inside large crystals in absence of brittle fracture.
+
+## Measuring Many-Body Distribution Functions in Fluids using Test-Particle Insertion
+URL: https://arxiv.org/abs/2007.04016v1
+Page: /papers/2007-04016/index.md
+
+We derive a hierarchy of equations which allow a general $n$-body distribution function to be measured by test-particle insertion of between $1$ and $n$ particles, and successfully apply it to measure the pair and three-body distribution functions in a simple fluid. The insertion-based methods overcome the drawbacks of the conventional distance-histogram approach, offering enhanced structural resolution and a more straightforward normalisation. They will be especially useful in characterising the structure of inhomogeneous fluids and investigating closure approximations in liquid state theory.
+
+Summary: We derive a hierarchy of equations which allow a general $n$-body distribution function to be measured by test-particle insertion of between $1$ and $n$ particles, and successfully apply it to measure the pair and three-body distribution functions in a simple fluid.
+
+## Towards a Systematic Improvement of the Fixed-Node Approximation in Diffusion Monte Carlo for Solids -- A Case Study In Diamond
+URL: https://arxiv.org/abs/2007.11673v2
+Page: /papers/2007-11673/index.md
+
+While Diffusion Monte Carlo (DMC) is in principle an exact stochastic method for \textit{ab initio} electronic structure calculations, in practice the fermionic sign problem necessitates the use of the fixed-node approximation and trial wavefunctions with approximate nodes (or zeros) must be used. This approximation introduces a variational error in the energy that potentially can be tested and systematically improved. Here, we present a computational method that produces trial wavefunctions with systematically improvable nodes for DMC calculations of periodic solids. These trial wavefunctions are efficiently generated with the configuration interaction using a perturbative selection made iteratively (CIPSI) method. A simple protocol in which both exact and approximate results for finite supercells are used to extrapolate to the thermodynamic limit is introduced.
+
+Summary: This approximation introduces a variational error in the energy that potentially can be tested and systematically improved.
+
+## Regional Embedding Enables High-Level Quantum Chemistry for Surface Science
+URL: https://arxiv.org/abs/2010.00527v1
+Page: /papers/2010-00527/index.md
+
+Compared to common density functionals, ab initio wave function methods can provide greater reliability and accuracy, which could prove useful when modeling adsorbates or defects of otherwise periodic systems. However, the breaking of translational symmetry necessitates large supercells that are often prohibitive for correlated wave function methods. As an alternative, we introduce the regional embedding approach, which enables correlated wave function treatments of only a target fragment of interest through small, fragment-localized orbital spaces constructed using a simple overlap criterion. Applications to the adsorption of water on lithium hydride, hexagonal boron nitride, and graphene substrates show that regional embedding combined with focal point corrections can provide converged CCSD(T) (coupled cluster) adsorption energies with very small fragment sizes.
+
+Summary: Applications to the adsorption of water on lithium hydride, hexagonal boron nitride, and graphene substrates show that regional embedding combined with focal point corrections can provide converged CCSD(T) (coupled cluster) adsorption energies with very small fragment sizes.
+
+## Quasiparticles and Band Transport in Organized Nanostructures of Donor-Acceptor Copolymers
+URL: https://arxiv.org/abs/2006.00136v1
+Page: /papers/2006-00136/index.md
+
+The performance of organic semiconductor devices is linked to highly-ordered nanostructures of self-assembled molecules and polymers. We employ many-body perturbation theory and study the excited states in bulk compolymers. We discover that acceptors in the polymer scaffold introduce a, hitherto unrecognized, conduction impurity band. The donor units are surrounded by conjugated bands which are only mildly perturbed by the presence of acceptors. Along the polymer axis, mutual interactions among copolymer strands hinder efficient band transport, which is, however, strongly enhanced across individual chains. We find that holes are most effectively transported in the $π-π$ stacking while electrons in the impurity band follow the edge-to-edge directions. The copolymers exhibit regions with inverted transport polarity, in which electrons and holes are efficiently transported in mutually orthogonal directions.
+
+Summary: The copolymers exhibit regions with inverted transport polarity, in which electrons and holes are efficiently transported in mutually orthogonal directions.
+
+## Accurate and numerically efficient r$^2$SCAN meta-generalized gradient approximation
+URL: https://arxiv.org/abs/2008.03374v2
+Page: /papers/2008-03374/index.md
+
+The recently proposed rSCAN functional [J. Chem. Phys. 150, 161101 (2019)] is a regularized form of the SCAN functional [Phys. Rev. Lett. 115, 036402 (2015)] that improves SCAN's numerical performance at the expense of breaking constraints known from the exact exchange-correlation functional. We construct a new meta-generalized gradient approximation by restoring exact constraint adherence to rSCAN. The resulting functional maintains rSCAN's numerical performance while restoring the transferable accuracy of SCAN.
+
+Summary: 150, 161101 (2019)] is a regularized form of the SCAN functional [Phys.

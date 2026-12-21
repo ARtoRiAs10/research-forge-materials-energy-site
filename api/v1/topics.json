@@ -1,0 +1,95 @@
+{
+  "domain": "materials-energy",
+  "topics": [
+    {
+      "id": "batteries",
+      "name": "Batteries",
+      "description": "Electrodes, electrolytes, degradation, battery management.",
+      "count": 7,
+      "paper_ids": [
+        "2006.00138",
+        "2007.04016",
+        "2009.11398",
+        "2010.00527",
+        "2010.06957",
+        "2203.04642",
+        "2211.12481"
+      ]
+    },
+    {
+      "id": "solar-pv",
+      "name": "Solar/PV",
+      "description": "Photovoltaics, perovskites, solar absorbers, stability.",
+      "count": 5,
+      "paper_ids": [
+        "2006.00138",
+        "2007.04648",
+        "2007.13711",
+        "2010.06957",
+        "2211.12481"
+      ]
+    },
+    {
+      "id": "superconductors",
+      "name": "Superconductors",
+      "description": "Superconducting materials, critical temperature, pairing.",
+      "count": 4,
+      "paper_ids": [
+        "1904.08264",
+        "2007.11139",
+        "2010.00527",
+        "2201.04929"
+      ]
+    },
+    {
+      "id": "ml-interatomic-potentials",
+      "name": "ML Interatomic Potentials",
+      "description": "Machine-learned potentials, atomistic simulations, force fields.",
+      "count": 8,
+      "paper_ids": [
+        "1906.00822",
+        "2007.11027",
+        "2007.11569",
+        "2007.11673",
+        "2007.13711",
+        "2008.01486",
+        "2008.03374",
+        "2510.08900"
+      ]
+    },
+    {
+      "id": "catalysis",
+      "name": "Catalysis",
+      "description": "Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.",
+      "count": 3,
+      "paper_ids": [
+        "2007.10318",
+        "2010.00527",
+        "2010.06957"
+      ]
+    },
+    {
+      "id": "composites",
+      "name": "Composites",
+      "description": "Composite materials, microstructure, mechanical properties.",
+      "count": 5,
+      "paper_ids": [
+        "1904.08264",
+        "2006.00136",
+        "2006.00138",
+        "2007.15509",
+        "2010.06957"
+      ]
+    },
+    {
+      "id": "thermal-materials",
+      "name": "Thermal Materials",
+      "description": "Thermal conductivity, heat storage, thermoelectrics.",
+      "count": 2,
+      "paper_ids": [
+        "2008.02220",
+        "2008.02466"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "domain": "materials-energy",
+  "issues": [
+    {
+      "week": "2026-W52",
+      "title": "Weekly Letter — 2026-W52",
+      "date": "2026-12-21",
+      "paper_ids": [
+        "2007.15509",
+        "2203.04642",
+        "2211.12481",
+        "2007.11139",
+        "2010.06957",
+        "2008.02466",
+        "2201.04929",
+        "2006.00138",
+        "2008.01486",
+        "2007.04648",
+        "2510.08900",
+        "2007.13711",
+        "2007.11569",
+        "2007.10318",
+        "2007.11027",
+        "2009.11398",
+        "2008.02220",
+        "1906.00822",
+        "1904.08264",
+        "2007.04016",
+        "2007.11673",
+        "2010.00527",
+        "2006.00136",
+        "2008.03374"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2007.15509",
+          "rank": 1,
+          "title": "Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations",
+          "score": 0.074557,
+          "topics": [
+            "composites"
+          ],
+          "one_line": "The so-obtained predictive model is then applied to the modelling of the ter-polymerization of n-BA and MMA with 2-hydroxyethyl methacrylate (2-HEMA) with sodium persulphate (SPR) as initiator: predic"
+        },
+        {
+          "paper_id": "2203.04642",
+          "rank": 2,
+          "title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
+          "score": 0.074554,
+          "topics": [
+            "batteries"
+          ],
+          "one_line": "The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized."
+        },
+        {
+          "paper_id": "2211.12481",
+          "rank": 3,
+          "title": "Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data",
+          "score": 0.071013,
+          "topics": [
+            "batteries",
+            "solar-pv"
+          ],
+          "one_line": "The installation capacity of energy storage system, especially the battery energy storage system (BESS), has increased significantly in recent years, which is mainly applied to mitigate the fluctuatio"
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "ml-interatomic-potentials",
+          "count": 8
+        },
+        {
+          "topic": "batteries",
+          "count": 7
+        },
+        {
+          "topic": "composites",
+          "count": 5
+        },
+        {
+          "topic": "solar-pv",
+          "count": 5
+        },
+        {
+          "topic": "superconductors",
+          "count": 4
+        }
+      ],
+      "text": "Weekly Letter 2026-W52: 24 papers ranked. Top picks: #1 Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations; #2 Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation; #3 Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data. Active topics: ml-interatomic-potentials (8), batteries (7), composites (5), solar-pv (5), superconductors (4).",
+      "issue_number": 1
+    }
+  ]
+}
