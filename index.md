@@ -2,15 +2,15 @@
 
 > Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
 
-Week: 2026-W52 · Papers: 24 · Prototypes: 3 · Topics: 7
+Week: 2026-W52 · Papers: 60 · Prototypes: 2 · Topics: 7
 
 ## Top picks
 
-- [1. Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations](/research-forge-materials-energy-site/papers/2007-15509/index.md) — score 0.075
-- [2. Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation](/research-forge-materials-energy-site/papers/2203-04642/index.md) — score 0.075
-- [3. Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data](/research-forge-materials-energy-site/papers/2211-12481/index.md) — score 0.071
-- [4. Binding and excitations in Si$_x$H$_y$ molecular systems using quantum Monte Carlo](/research-forge-materials-energy-site/papers/2007-11139/index.md) — score 0.069
-- [5. Reversible and irreversible processes during cyclic voltammetry of an electrodeposited manganese oxide as catalyst for the oxygen evolution reaction](/research-forge-materials-energy-site/papers/2010-06957/index.md) — score 0.058
+- [1. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.425
+- [2. Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.391
+- [3. Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/papers/2612-30432/index.md) — score 0.360
+- [4. Thickness-Dependent Oxidation of 1T-TaS2](/research-forge-materials-energy-site/papers/2612-30477/index.md) — score 0.332
+- [5. Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9](/research-forge-materials-energy-site/papers/2612-29931/index.md) — score 0.324
 
 ## Pages
 

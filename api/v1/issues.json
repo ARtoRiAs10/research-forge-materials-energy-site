@@ -6,87 +6,115 @@
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-21",
       "paper_ids": [
-        "2007.15509",
-        "2203.04642",
-        "2211.12481",
-        "2007.11139",
-        "2010.06957",
-        "2008.02466",
-        "2201.04929",
-        "2006.00138",
-        "2008.01486",
-        "2007.04648",
-        "2510.08900",
-        "2007.13711",
-        "2007.11569",
-        "2007.10318",
-        "2007.11027",
-        "2009.11398",
-        "2008.02220",
-        "1906.00822",
-        "1904.08264",
-        "2007.04016",
-        "2007.11673",
-        "2010.00527",
-        "2006.00136",
-        "2008.03374"
+        "2612.30567",
+        "2612.30509",
+        "2612.30432",
+        "2612.30477",
+        "2612.29931",
+        "2612.30177",
+        "2612.30008",
+        "2612.30416",
+        "2612.30459",
+        "2612.29382",
+        "2612.29862",
+        "2612.30066",
+        "2612.29406",
+        "2612.30634",
+        "2612.30346",
+        "2612.31292",
+        "2612.29606",
+        "2612.31291",
+        "2612.30431",
+        "2612.30705",
+        "2612.30632",
+        "2612.30303",
+        "2612.30273",
+        "2612.31142",
+        "2612.29897",
+        "2612.30623",
+        "2612.29713",
+        "2612.30339",
+        "2612.30081",
+        "2612.30411",
+        "2612.30521",
+        "2612.30268",
+        "2612.30493",
+        "2612.30498",
+        "2612.30919",
+        "2612.30921",
+        "2612.29738",
+        "2612.29584",
+        "2612.30272",
+        "2612.30060",
+        "2612.29825",
+        "2612.30200",
+        "2612.30174",
+        "2612.29588",
+        "2612.29710",
+        "2612.29760",
+        "2612.31033",
+        "2612.30205",
+        "2612.31332",
+        "2612.31304"
       ],
       "top_picks": [
         {
-          "paper_id": "2007.15509",
+          "paper_id": "2612.30567",
           "rank": 1,
-          "title": "Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations",
-          "score": 0.074557,
-          "topics": [
-            "composites"
-          ],
-          "one_line": "The so-obtained predictive model is then applied to the modelling of the ter-polymerization of n-BA and MMA with 2-hydroxyethyl methacrylate (2-HEMA) with sodium persulphate (SPR) as initiator: predic"
-        },
-        {
-          "paper_id": "2203.04642",
-          "rank": 2,
-          "title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
-          "score": 0.074554,
+          "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
+          "score": 0.425392,
           "topics": [
             "batteries"
           ],
-          "one_line": "The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized."
+          "one_line": "Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals."
         },
         {
-          "paper_id": "2211.12481",
-          "rank": 3,
-          "title": "Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data",
-          "score": 0.071013,
+          "paper_id": "2612.30509",
+          "rank": 2,
+          "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+          "score": 0.391379,
           "topics": [
-            "batteries",
-            "solar-pv"
+            "ml-interatomic-potentials",
+            "superconductors"
           ],
-          "one_line": "The installation capacity of energy storage system, especially the battery energy storage system (BESS), has increased significantly in recent years, which is mainly applied to mitigate the fluctuatio"
+          "one_line": "By making advanced computational methods easier to share and adapt, this approach could accelerate the exchange between theory and experiment and guide the design of new ultrafast molecular experiment"
+        },
+        {
+          "paper_id": "2612.30432",
+          "rank": 3,
+          "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+          "score": 0.359897,
+          "topics": [
+            "ml-interatomic-potentials",
+            "superconductors",
+            "composites"
+          ],
+          "one_line": "In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order "
         }
       ],
       "rising_topics": [
         {
-          "topic": "ml-interatomic-potentials",
-          "count": 8
-        },
-        {
           "topic": "batteries",
-          "count": 7
+          "count": 16
         },
         {
-          "topic": "composites",
-          "count": 5
+          "topic": "thermal-materials",
+          "count": 14
         },
         {
-          "topic": "solar-pv",
-          "count": 5
+          "topic": "ml-interatomic-potentials",
+          "count": 13
         },
         {
           "topic": "superconductors",
-          "count": 4
+          "count": 11
+        },
+        {
+          "topic": "composites",
+          "count": 10
         }
       ],
-      "text": "Weekly Letter 2026-W52: 24 papers ranked. Top picks: #1 Predictive model of polymer reaction kinetics and coagulation behavior in seeded emulsion co- and ter-polymerizations; #2 Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation; #3 Quality Analysis of Battery Degradation Models with Real Battery Aging Experiment Data. Active topics: ml-interatomic-potentials (8), batteries (7), composites (5), solar-pv (5), superconductors (4).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #2 Agentic quantum chemistry for predicting ultrafast molecular observables; #3 Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration. Active topics: batteries (16), thermal-materials (14), ml-interatomic-potentials (13), superconductors (11), composites (10).",
       "issue_number": 1
     }
   ]

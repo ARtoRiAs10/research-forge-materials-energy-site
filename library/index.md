@@ -2,7 +2,7 @@
 
 ## Datasets mentioned
 
-- MATH (1 papers)
+- MATH (4 papers)
 
 ## Tool stack
 

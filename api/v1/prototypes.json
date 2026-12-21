@@ -2,21 +2,21 @@
   "domain": "materials-energy",
   "prototypes": [
     {
-      "slug": "2203-04642",
-      "paper_id": "2203.04642",
-      "title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
-      "template": "battery_degradation",
+      "slug": "2612-30567",
+      "paper_id": "2612.30567",
+      "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
+      "template": "crystal_featurization",
       "status": "not_attempted",
       "difficulty": 4,
-      "potential": 4,
-      "readme": "# Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation\n\n- **Paper:** [2203.04642](https://arxiv.org/abs/2203.04642v1)\n- **Prototype template:** `battery_degradation` — Battery Degradation Model\n- **Generated:** 2026-12-21T06:51:25.291233+00:00\n\n## What\n\nEmpirical capacity-fade model with cycle counting, tested for monotonicity and limiting cases (zero cycles, high temperature acceleration).\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic capacity-fade trajectory with SEI-growth square-root-of-time term.\n- Constant-current cycling at fixed temperature.\n- No thermal runaway or mechanical degradation modelling.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic data — not for battery management or safety decisions.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2203.04642\n- URL: https://arxiv.org/abs/2203.04642v1\n- Version/date: 2022-03-09\n- Report date: 2026-12-21T06:51:25.871766+00:00\n- Prototype commit: 4195eac\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized. (https://arxiv.org/abs/2203.04642v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_zero_cycles_full_capacity | Limiting case: at zero cycles capacity equals nominal Q0 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_capacity_monotonically_decreases | Capacity decreases monotonically with cycle count and never goes negative | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_higher_temperature_accelerates_fade | Higher temperature yields lower capacity at the same cycle count | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_square_root_growth_at_short_cycles | At small cycle counts the sqrt term dominates and matches a/b scaling | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_end_of_life_threshold | End-of-life cycle count is positive and SoH there is near the threshold | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.395 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642\n- code_commit=4195eac\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real battery cycling dataset not downloaded; synthetic fade model used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
+      "potential": 3,
+      "readme": "# Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice\n\n- **Paper:** [2612.30567](https://arxiv.org/abs/2612.30567v1)\n- **Prototype template:** `crystal_featurization` — Crystal-Structure Featurization Pipeline\n- **Generated:** 2026-12-21T14:39:02.196070+00:00\n\n## What\n\nPure-Python featurization of toy crystal structures (composition fractions, coordination statistics, lattice-volume proxy) with tests for permutation invariance and normalization.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Toy structures defined by element fractions and lattice constants.\n- Features are permutation-invariant over atom ordering.\n- No symmetry-group detection or DFT validation.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic structures — not for discovery claims.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.30567\n- URL: https://arxiv.org/abs/2612.30567v1\n- Version/date: 2026-12-18\n- Report date: 2026-12-21T14:39:03.809062+00:00\n- Prototype commit: 505d4a4\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals. (https://arxiv.org/abs/2612.30567v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_featurization_is_permutation_invariant | Reordering atoms/elements yields identical features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_fractions_sum_to_one_and_bounds | Element fractions sum to one and volume per atom is positive | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_vector_dimensions_track_element_count | Feature vector grows with the number of distinct elements | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_invalid_structures_rejected | Missing elements or non-positive lattice constants are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.988 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567\n- code_commit=505d4a4\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real crystal structures not downloaded; toy structures used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
       "report_json": {
-        "paper_id": "2203.04642",
+        "paper_id": "2612.30567",
         "report_version": "1.0",
-        "paper_title": "Electrical Vehicle Fleet Routing Accounting for Dynamic Battery Degradation",
-        "paper_url": "https://arxiv.org/abs/2203.04642v1",
-        "paper_version": "2022-03-09",
+        "paper_title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
+        "paper_url": "https://arxiv.org/abs/2612.30567v1",
+        "paper_version": "2026-12-18",
         "overall_verdict": "NOT ATTEMPTED",
         "confidence": "Medium",
         "confidence_reasons": [
@@ -26,10 +26,10 @@
         "claims": [
           {
             "id": "C1",
-            "text": "The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized.",
+            "text": "Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals.",
             "metric": "qualitative result",
-            "paper_value": "The increasing uptake of electrical vehicles (EVs) has increased the awareness of battery degradation costs and how they can be minimized.",
-            "paper_source": "https://arxiv.org/abs/2203.04642v1",
+            "paper_value": "Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals.",
+            "paper_source": "https://arxiv.org/abs/2612.30567v1",
             "conditions": "abstract only",
             "in_scope": false,
             "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
@@ -45,14 +45,14 @@
         ],
         "deviations": [],
         "environment": {
-          "os": "Linux 7.0.0-1013-oracle",
-          "python": "3.12.3",
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
           "packages": {
             "numpy": "2.5.5",
             "pytest": "9.2.0",
             "pydantic": "2.14.4"
           },
-          "hardware": "x86_64; CPUs=2",
+          "hardware": "x86_64; CPUs=4",
           "seeds": [
             0,
             1,
@@ -61,267 +61,7 @@
             4
           ],
           "dataset_versions": {},
-          "total_runtime_s": 0.395,
-          "cost_usd": 0.0,
-          "lock_file_hash": "",
-          "container_image": ""
-        },
-        "tests": [
-          {
-            "name": "test_zero_cycles_full_capacity",
-            "what_it_checks": "Limiting case: at zero cycles capacity equals nominal Q0",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_capacity_monotonically_decreases",
-            "what_it_checks": "Capacity decreases monotonically with cycle count and never goes negative",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_higher_temperature_accelerates_fade",
-            "what_it_checks": "Higher temperature yields lower capacity at the same cycle count",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_square_root_growth_at_short_cycles",
-            "what_it_checks": "At small cycle counts the sqrt term dominates and matches a/b scaling",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_end_of_life_threshold",
-            "what_it_checks": "End-of-life cycle count is positive and SoH there is near the threshold",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "determinism_check",
-            "what_it_checks": "Same seed and inputs produce identical measurements",
-            "status": "PASS",
-            "command": "python benchmark.py --out results/measurements.repeat.json",
-            "evidence_paths": [
-              "logs/validation.log",
-              "results/measurements.json"
-            ]
-          }
-        ],
-        "missing_inputs": [
-          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
-          "Official reference code was not executed.",
-          "Real battery cycling dataset not downloaded; synthetic fade model used.",
-          "NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
-        ],
-        "how_to_reproduce": [
-          "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642",
-          "PYTHONPATH=src python -m pytest tests -q",
-          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-        ],
-        "reproduction_commands_verified": true,
-        "limitations": [
-          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
-          "The paper's full datasets, compute budget and proprietary details were not available.",
-          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
-          "Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
-        ],
-        "application_notes": [
-          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
-          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
-        ],
-        "provenance": [
-          "prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642",
-          "code_commit=4195eac",
-          "generated_by=research-forge reproduction auditor",
-          "llm_provider=mock (no cost)"
-        ],
-        "excluded": false,
-        "exclusion_reason": "",
-        "generated_at": "2026-12-21T06:51:25.871766Z",
-        "code_commit": "4195eac",
-        "generator_version": "research-forge-reproduction/1.0"
-      },
-      "validation": {
-        "paper_id": "2203.04642",
-        "prototype_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_zero_cycles_full_capacity",
-            "passed": true,
-            "detail": "Limiting case: at zero cycles capacity equals nominal Q0"
-          },
-          {
-            "name": "test_capacity_monotonically_decreases",
-            "passed": true,
-            "detail": "Capacity decreases monotonically with cycle count and never goes negative"
-          },
-          {
-            "name": "test_higher_temperature_accelerates_fade",
-            "passed": true,
-            "detail": "Higher temperature yields lower capacity at the same cycle count"
-          },
-          {
-            "name": "test_square_root_growth_at_short_cycles",
-            "passed": true,
-            "detail": "At small cycle counts the sqrt term dominates and matches a/b scaling"
-          },
-          {
-            "name": "test_end_of_life_threshold",
-            "passed": true,
-            "detail": "End-of-life cycle count is positive and SoH there is near the threshold"
-          },
-          {
-            "name": "determinism_check",
-            "passed": true,
-            "detail": "Same seed and inputs produce identical measurements"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.395,
-        "log_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642/logs/validation.log",
-        "ran_at": "2026-12-21T06:51:25.875534Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "\"\"\"Empirical capacity-fade model with SEI-growth square-root term and Arrhenius temperature factor.\nSynthetic data only — educational prototype; not for battery management or safety decisions.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\nQ0 = 3.0          # nominal capacity, Ah\nA0 = 0.0005       # SEI fade coefficient at T_ref\nB_LIN = 0.00002   # linear fade per cycle\nT_REF = 298.15    # K\nE_A = 20000.0     # J/mol\nR_GAS = 8.314\n\n\ndef fade_rate_constant(temp_k=T_REF, a0=A0, e_a=E_A):\n    return a0 * math.exp(-e_a / R_GAS * (1.0 / temp_k - 1.0 / T_REF))\n\n\ndef capacity(cycles, temp_k=T_REF, q0=Q0):\n    \"\"\"Capacity after `cycles` cycles: Q = Q0 * (1 - a(T)*sqrt(n) - b*n), floored at 0.\"\"\"\n    if cycles < 0:\n        raise ValueError(\"cycles must be non-negative\")\n    a = fade_rate_constant(temp_k) / A0 * A0\n    fade = a * math.sqrt(cycles) + B_LIN * cycles\n    return max(0.0, q0 * (1.0 - fade))\n\n\ndef state_of_health(cycles, temp_k=T_REF, q0=Q0):\n    return capacity(cycles, temp_k, q0) / q0\n\n\ndef end_of_life_cycles(threshold=0.8, temp_k=T_REF):\n    \"\"\"First cycle count where SoH falls below threshold (bisection).\"\"\"\n    lo, hi = 0, 200000\n    if state_of_health(hi, temp_k) > threshold:\n        return hi\n    while lo + 1 < hi:\n        mid = (lo + hi) // 2\n        if state_of_health(mid, temp_k) > threshold:\n            lo = mid\n        else:\n            hi = mid\n    return hi\n",
-      "tests_code": "import sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_zero_cycles_full_capacity():\n    \"\"\"Limiting case: at zero cycles capacity equals nominal Q0\"\"\"\n    assert abs(method.capacity(0) - method.Q0) < 1e-12\n    assert method.state_of_health(0) == 1.0\n\n\ndef test_capacity_monotonically_decreases():\n    \"\"\"Capacity decreases monotonically with cycle count and never goes negative\"\"\"\n    caps = [method.capacity(n) for n in (0, 100, 500, 1000, 5000)]\n    assert all(a >= b for a, b in zip(caps, caps[1:]))\n    assert all(c >= 0 for c in caps)\n\n\ndef test_higher_temperature_accelerates_fade():\n    \"\"\"Higher temperature yields lower capacity at the same cycle count\"\"\"\n    assert method.capacity(500, temp_k=318.15) < method.capacity(500, temp_k=298.15)\n    assert abs(method.fade_rate_constant(298.15) - method.A0) < 1e-15\n\n\ndef test_square_root_growth_at_short_cycles():\n    \"\"\"At small cycle counts the sqrt term dominates and matches a/b scaling\"\"\"\n    q0, q1, q2 = method.capacity(0), method.capacity(1), method.capacity(4)\n    drop1, drop2 = q0 - q1, q0 - q2\n    assert abs(drop2 / drop1 - 2.0) < 0.15\n\n\ndef test_end_of_life_threshold():\n    \"\"\"End-of-life cycle count is positive and SoH there is near the threshold\"\"\"\n    n = method.end_of_life_cycles(0.8)\n    assert n > 0\n    assert method.state_of_health(n) <= 0.8 + 1e-6\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    cap500 = method.capacity(500)\n    eol = method.end_of_life_cycles(0.8)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"capacity_after_500_cycles_Ah\": {\"mean\": cap500, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"capacity\", \"capacity fade\"], \"evidence\": \"results/measurements.json\"},\n               \"end_of_life_cycles_80pct\": {\"mean\": eol, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"cycle life\", \"end of life\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"zero_cycle_limit\", \"passed\": abs(method.capacity(0) - method.Q0) < 1e-12}],\n           \"missing_inputs\": [\"Real battery cycling dataset not downloaded; synthetic fade model used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
-      "requirements": "numpy>=2.0\npytest>=8.0\n",
-      "run_commands": [
-        "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2203-04642",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
-      "slug": "2008-02466",
-      "paper_id": "2008.02466",
-      "title": "Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4",
-      "template": "crystal_featurization",
-      "status": "not_attempted",
-      "difficulty": 3,
-      "potential": 4,
-      "readme": "# Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4\n\n- **Paper:** [2008.02466](https://arxiv.org/abs/2008.02466v1)\n- **Prototype template:** `crystal_featurization` — Crystal-Structure Featurization Pipeline\n- **Generated:** 2026-12-21T06:51:25.894281+00:00\n\n## What\n\nPure-Python featurization of toy crystal structures (composition fractions, coordination statistics, lattice-volume proxy) with tests for permutation invariance and normalization.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Atomically thin binary 2-dimensional (2D) semiconductors exhibit diverse physical properties depending on their composition, structure and thickness.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Toy structures defined by element fractions and lattice constants.\n- Features are permutation-invariant over atom ordering.\n- No symmetry-group detection or DFT validation.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic structures — not for discovery claims.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2008.02466\n- URL: https://arxiv.org/abs/2008.02466v1\n- Version/date: 2020-08-06\n- Report date: 2026-12-21T06:51:26.309051+00:00\n- Prototype commit: 4195eac\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 1.31 (https://arxiv.org/abs/2008.02466v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_featurization_is_permutation_invariant | Reordering atoms/elements yields identical features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_fractions_sum_to_one_and_bounds | Element fractions sum to one and volume per atom is positive | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_vector_dimensions_track_element_count | Feature vector grows with the number of distinct elements | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_invalid_structures_rejected | Missing elements or non-positive lattice constants are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.401 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466\n- code_commit=4195eac\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real crystal structures not downloaded; toy structures used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
-      "report_json": {
-        "paper_id": "2008.02466",
-        "report_version": "1.0",
-        "paper_title": "Structural and optical properties of single- and few-layer magnetic semiconductor CrPS4",
-        "paper_url": "https://arxiv.org/abs/2008.02466v1",
-        "paper_version": "2020-08-06",
-        "overall_verdict": "NOT ATTEMPTED",
-        "confidence": "Medium",
-        "confidence_reasons": [
-          "One or more paper claims are out of scope for the toy/property-level prototype."
-        ],
-        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "claims": [
-          {
-            "id": "C1",
-            "text": "Optical absorption determined by reflectance contrast was dominated by d-d type transitions localized at Cr3+ ions, which was also responsible for the major photoluminescence peak at 1.31 eV.",
-            "metric": "reported value",
-            "paper_value": "1.31",
-            "paper_source": "https://arxiv.org/abs/2008.02466v1",
-            "conditions": "dataset=unspecified",
-            "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
-            "tolerance_rule": "",
-            "measured_mean": null,
-            "measured_std": null,
-            "n_runs": 0,
-            "delta": null,
-            "verdict": "NOT ATTEMPTED",
-            "evidence_paths": [],
-            "notes": ""
-          }
-        ],
-        "deviations": [],
-        "environment": {
-          "os": "Linux 7.0.0-1013-oracle",
-          "python": "3.12.3",
-          "packages": {
-            "numpy": "2.5.5",
-            "pytest": "9.2.0",
-            "pydantic": "2.14.4"
-          },
-          "hardware": "x86_64; CPUs=2",
-          "seeds": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ],
-          "dataset_versions": {},
-          "total_runtime_s": 0.401,
+          "total_runtime_s": 0.988,
           "cost_usd": 0.0,
           "lock_file_hash": "",
           "container_image": ""
@@ -385,7 +125,7 @@
           "NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
         ],
         "how_to_reproduce": [
-          "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466",
+          "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567",
           "PYTHONPATH=src python -m pytest tests -q",
           "PYTHONPATH=src python benchmark.py --out results/measurements.json"
         ],
@@ -401,20 +141,20 @@
           "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
         ],
         "provenance": [
-          "prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466",
-          "code_commit=4195eac",
+          "prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567",
+          "code_commit=505d4a4",
           "generated_by=research-forge reproduction auditor",
           "llm_provider=mock (no cost)"
         ],
         "excluded": false,
         "exclusion_reason": "",
-        "generated_at": "2026-12-21T06:51:26.309051Z",
-        "code_commit": "4195eac",
+        "generated_at": "2026-12-21T14:39:03.809062Z",
+        "code_commit": "505d4a4",
         "generator_version": "research-forge-reproduction/1.0"
       },
       "validation": {
-        "paper_id": "2008.02466",
-        "prototype_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466",
+        "paper_id": "2612.30567",
+        "prototype_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567",
         "status": "not_attempted",
         "checks": [
           {
@@ -484,9 +224,9 @@
         ],
         "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
         "seed": 0,
-        "duration_seconds": 0.401,
-        "log_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466/logs/validation.log",
-        "ran_at": "2026-12-21T06:51:26.312423Z"
+        "duration_seconds": 0.988,
+        "log_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567/logs/validation.log",
+        "ran_at": "2026-12-21T14:39:03.812702Z"
       },
       "files": [
         "README.md",
@@ -501,27 +241,27 @@
       "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    f = method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.64})\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"nacl_volume_per_atom_A3\": {\"mean\": f[\"volume_per_atom\"], \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"volume per atom\"], \"evidence\": \"results/measurements.json\"},\n               \"nacl_mean_atomic_mass\": {\"mean\": f[\"mean_atomic_mass\"], \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"mean atomic mass\", \"atomic mass\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"permutation_invariance\", \"passed\": method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.64}) == method.featurize({\"elements\": {\"Cl\": 1, \"Na\": 1}, \"a\": 5.64})}],\n           \"missing_inputs\": [\"Real crystal structures not downloaded; toy structures used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
-        "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2008-02466",
+        "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30567",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
     },
     {
-      "slug": "2201-04929",
-      "paper_id": "2201.04929",
-      "title": "Improving VAE based molecular representations for compound property prediction",
+      "slug": "2612-30432",
+      "paper_id": "2612.30432",
+      "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
       "template": "property_predictor",
       "status": "not_attempted",
       "difficulty": 4,
       "potential": 4,
-      "readme": "# Improving VAE based molecular representations for compound property prediction\n\n- **Paper:** [2201.04929](https://arxiv.org/abs/2201.04929v3)\n- **Prototype template:** `property_predictor` — Property Predictor (Materials Project-style)\n- **Generated:** 2026-12-21T06:51:26.325739+00:00\n\n## What\n\nComposition-descriptor ridge regression for synthetic formation-energy/band-gap prediction, evaluated with a held-out split and baseline comparison.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in the representations learned by variational autoencoders.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic dataset mimicking Materials Project composition-property relationships.\n- Composition-based descriptors only; no crystal graph.\n- Random held-out split; grouped splits should be used for real materials families.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic data — verify against real Materials Project data before research use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Improving VAE based molecular representations for compound property prediction\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2201.04929\n- URL: https://arxiv.org/abs/2201.04929v3\n- Version/date: 2022-05-19\n- Report date: 2026-12-21T06:51:27.013305+00:00\n- Prototype commit: 4195eac\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in th (https://arxiv.org/abs/2201.04929v3) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_compositions_are_valid_fractions | Composition fractions are non-negative and sum to one | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_dimensions_and_zero_limit | Feature matrix has fractions + pairwise products; zero fractions give zero features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_property_predictor_beats_mean_baseline | Held-out R^2 is high and exceeds the mean baseline | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.675 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929\n- code_commit=4195eac\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real Materials Project data not downloaded; synthetic compositions used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
+      "readme": "# Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration\n\n- **Paper:** [2612.30432](https://arxiv.org/abs/2612.30432v1)\n- **Prototype template:** `property_predictor` — Property Predictor (Materials Project-style)\n- **Generated:** 2026-12-21T14:39:03.819946+00:00\n\n## What\n\nComposition-descriptor ridge regression for synthetic formation-energy/band-gap prediction, evaluated with a held-out split and baseline comparison.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic dataset mimicking Materials Project composition-property relationships.\n- Composition-based descriptors only; no crystal graph.\n- Random held-out split; grouped splits should be used for real materials families.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic data — verify against real Materials Project data before research use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.30432\n- URL: https://arxiv.org/abs/2612.30432v1\n- Version/date: 2026-12-18\n- Report date: 2026-12-21T14:39:04.727569+00:00\n- Prototype commit: 505d4a4\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order  (https://arxiv.org/abs/2612.30432v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_compositions_are_valid_fractions | Composition fractions are non-negative and sum to one | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_dimensions_and_zero_limit | Feature matrix has fractions + pairwise products; zero fractions give zero features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_property_predictor_beats_mean_baseline | Held-out R^2 is high and exceeds the mean baseline | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.896 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432\n- code_commit=505d4a4\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real Materials Project data not downloaded; synthetic compositions used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
       "report_json": {
-        "paper_id": "2201.04929",
+        "paper_id": "2612.30432",
         "report_version": "1.0",
-        "paper_title": "Improving VAE based molecular representations for compound property prediction",
-        "paper_url": "https://arxiv.org/abs/2201.04929v3",
-        "paper_version": "2022-05-19",
+        "paper_title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+        "paper_url": "https://arxiv.org/abs/2612.30432v1",
+        "paper_version": "2026-12-18",
         "overall_verdict": "NOT ATTEMPTED",
         "confidence": "Medium",
         "confidence_reasons": [
@@ -531,10 +271,10 @@
         "claims": [
           {
             "id": "C1",
-            "text": "In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in the representations learned by variational autoencoders.",
+            "text": "In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme.",
             "metric": "qualitative result",
-            "paper_value": "In this work we propose a simple method to improve chemical property prediction performance of machine learning models by incorporating additional information on correlated molecular descriptors in th",
-            "paper_source": "https://arxiv.org/abs/2201.04929v3",
+            "paper_value": "In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order ",
+            "paper_source": "https://arxiv.org/abs/2612.30432v1",
             "conditions": "abstract only",
             "in_scope": false,
             "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
@@ -550,14 +290,14 @@
         ],
         "deviations": [],
         "environment": {
-          "os": "Linux 7.0.0-1013-oracle",
-          "python": "3.12.3",
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
           "packages": {
             "numpy": "2.5.5",
             "pytest": "9.2.0",
             "pydantic": "2.14.4"
           },
-          "hardware": "x86_64; CPUs=2",
+          "hardware": "x86_64; CPUs=4",
           "seeds": [
             0,
             1,
@@ -566,7 +306,7 @@
             4
           ],
           "dataset_versions": {},
-          "total_runtime_s": 0.675,
+          "total_runtime_s": 0.896,
           "cost_usd": 0.0,
           "lock_file_hash": "",
           "container_image": ""
@@ -620,7 +360,7 @@
           "NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
         ],
         "how_to_reproduce": [
-          "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929",
+          "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432",
           "PYTHONPATH=src python -m pytest tests -q",
           "PYTHONPATH=src python benchmark.py --out results/measurements.json"
         ],
@@ -636,20 +376,20 @@
           "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
         ],
         "provenance": [
-          "prototype_path=/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929",
-          "code_commit=4195eac",
+          "prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432",
+          "code_commit=505d4a4",
           "generated_by=research-forge reproduction auditor",
           "llm_provider=mock (no cost)"
         ],
         "excluded": false,
         "exclusion_reason": "",
-        "generated_at": "2026-12-21T06:51:27.013305Z",
-        "code_commit": "4195eac",
+        "generated_at": "2026-12-21T14:39:04.727569Z",
+        "code_commit": "505d4a4",
         "generator_version": "research-forge-reproduction/1.0"
       },
       "validation": {
-        "paper_id": "2201.04929",
-        "prototype_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929",
+        "paper_id": "2612.30432",
+        "prototype_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432",
         "status": "not_attempted",
         "checks": [
           {
@@ -714,9 +454,9 @@
         ],
         "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
         "seed": 0,
-        "duration_seconds": 0.675,
-        "log_path": "/home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929/logs/validation.log",
-        "ran_at": "2026-12-21T06:51:27.016640Z"
+        "duration_seconds": 0.896,
+        "log_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432/logs/validation.log",
+        "ran_at": "2026-12-21T14:39:04.730755Z"
       },
       "files": [
         "README.md",
@@ -731,7 +471,7 @@
       "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    X, y = method.make_dataset(n=200, seed=0)\n    F = method.features(X)\n    tr, te = slice(0, 150), slice(150, 200)\n    pred = method.predict(method.fit_ridge(F[tr], y[tr]), F[te])\n    r2 = method.r_squared(y[te], pred)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"heldout_r2\": {\"mean\": r2, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"r2\", \"formation energy\", \"property prediction\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"heldout_r2_above_0.85\", \"passed\": r2 > 0.85}],\n           \"missing_inputs\": [\"Real Materials Project data not downloaded; synthetic compositions used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
-        "cd /home/ubuntu/main_GA/research/domains/materials-energy/prototypes/2201-04929",
+        "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-30432",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
