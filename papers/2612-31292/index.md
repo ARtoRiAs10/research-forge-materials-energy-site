@@ -4,7 +4,7 @@
 - Authors: Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay, Kuntal Ghosh, Christopher Knight, Emine Kucukbenli, Gregory A. Voth
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.2931
+- Rank: #44 · Score: 0.2894
 - Topics: ML Interatomic Potentials
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yu Jin, Bokang Hou, Zhenling Wang, Jiace Sun, Xing Zhang, Sandeep Sharma, Garnet Kin-Lic Chan, Huanchen Zhai, Timothy C. Berkelbach
 - Published: 2026-12-17 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3093
+- Rank: #30 · Score: 0.3057
 - Topics: ML Interatomic Potentials
 
 ## Abstract

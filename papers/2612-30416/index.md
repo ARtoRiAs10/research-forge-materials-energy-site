@@ -4,7 +4,7 @@
 - Authors: Cyril Guedj
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3112
+- Rank: #27 · Score: 0.3075
 - Topics: Composites, Solar/PV
 
 ## Abstract

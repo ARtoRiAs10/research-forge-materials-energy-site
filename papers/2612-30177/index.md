@@ -4,7 +4,7 @@
 - Authors: Ivan Kurniawan, Yoshio Miura, Keisuke Masuda
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3158
+- Rank: #24 · Score: 0.3122
 - Topics: Batteries
 
 ## Abstract

@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration · Research Forge — Materials &amp; Energy</title>
+  <meta name="description" content="Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-materials-energy-site">
+  <link rel="stylesheet" href="/research-forge-materials-energy-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-materials-energy-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-materials-energy-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-materials-energy-site/prototypes/2612-33914/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-materials-energy-site/" aria-label="Research Forge — Materials &amp; Energy home">
+      <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+      <span>Research Forge — Materials &amp; Energy</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-materials-energy-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+        <a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-materials-energy-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><span aria-hidden="true">/</span><span>2612-33914</span></nav>
+  <p class="kicker"><i></i>Template <code>crystal_featurization</code><span class="status st-not_attempted">not_attempted</span></p>
+  <h1>A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration</h1>
+  <p class="dek">Property-level prototype with passing verification tests, a seeded benchmark artifact and an audited reproduction report.</p>
+  <div class="mast-foot">
+    <dl class="ticker">
+      <div><dt>Difficulty</dt><dd>1/5</dd></div>
+      <div><dt>Potential</dt><dd>5/5</dd></div>
+      <div><dt>Tests</dt><dd>5</dd></div>
+      <div><dt>Verdict</dt><dd style="font-size:20px;padding-top:6px">NOT ATTEMPTED</dd></div>
+    </dl>
+    <div class="kit">
+      <a class="btn pri" href="/research-forge-materials-energy-site/papers/2612-33914/">Paper page →</a>
+      <a class="btn" href="/research-forge-materials-energy-site/prototypes/2612-33914/index.md">Markdown twin</a>
+    </div>
+  </div>
+</section>
+<section class="w twocol">
+  <div class="prose">
+    <div class="warnbox">This prototype is an educational / toy-scale reproduction. Read <code>REPRODUCTION_REPORT.md</code> below before relying on any number. Reports are generated from <code>reproduction_report.json</code> and pass automated honesty checks before publication.</div>
+    
+    <h2 id="implementation">Implementation</h2>
+    <div class="impl-meta"><span class="tag">crystal_featurization</span><span class="status st-not_attempted">not_attempted</span><span class="chip">5 verification tests</span></div>
+    <details class="codebox" open>
+      <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>&quot;&quot;&quot;Pure-Python featurization of toy crystal structures.
+Synthetic structures only — educational prototype; not for discovery claims.
+&quot;&quot;&quot;
+from __future__ import annotations
+
+# Approximate atomic masses (amu) for a small illustrative element subset
+ATOMIC_MASS = {
+    &quot;H&quot;: 1.008, &quot;Li&quot;: 6.94, &quot;C&quot;: 12.011, &quot;N&quot;: 14.007, &quot;O&quot;: 15.999, &quot;Na&quot;: 22.990,
+    &quot;Mg&quot;: 24.305, &quot;Al&quot;: 26.982, &quot;Si&quot;: 28.085, &quot;P&quot;: 30.974, &quot;S&quot;: 32.06, &quot;Cl&quot;: 35.45,
+    &quot;K&quot;: 39.098, &quot;Ca&quot;: 40.078, &quot;Fe&quot;: 55.845, &quot;Co&quot;: 58.933, &quot;Ni&quot;: 58.693, &quot;Cu&quot;: 63.546,
+    &quot;Zn&quot;: 65.38, &quot;Ga&quot;: 69.723, &quot;As&quot;: 74.922, &quot;Se&quot;: 78.971, &quot;Ag&quot;: 107.868, &quot;Cd&quot;: 112.414,
+    &quot;In&quot;: 114.818, &quot;Sn&quot;: 118.710, &quot;Te&quot;: 127.60, &quot;Ba&quot;: 137.327, &quot;Ti&quot;: 47.867, &quot;V&quot;: 50.942,
+}
+
+
+def normalize_structure(structure):
+    &quot;&quot;&quot;Represent a toy structure as sorted (element, count) pairs plus lattice constant.&quot;&quot;&quot;
+    counts = structure.get(&quot;elements&quot;, {})
+    pairs = sorted((str(el), int(n)) for el, n in counts.items() if int(n) &gt; 0)
+    a = float(structure.get(&quot;a&quot;, 1.0))
+    if a &lt;= 0 or not pairs:
+        raise ValueError(&quot;structure needs positive lattice constant and at least one element&quot;)
+    return pairs, a
+
+
+def featurize(structure):
+    &quot;&quot;&quot;Permutation-invariant composition and lattice features.&quot;&quot;&quot;
+    pairs, a = normalize_structure(structure)
+    total = sum(n for _el, n in pairs)
+    fractions = [n / total for _el, n in pairs]
+    elements = [el for el, _n in pairs]
+    mean_mass = sum(ATOMIC_MASS.get(el, 0.0) * n for el, n in pairs) / total
+    volume_per_atom = a**3 / total
+    return {
+        &quot;elements&quot;: elements,
+        &quot;fractions&quot;: fractions,
+        &quot;mean_atomic_mass&quot;: mean_mass,
+        &quot;volume_per_atom&quot;: volume_per_atom,
+        &quot;n_elements&quot;: len(pairs),
+        &quot;n_atoms&quot;: total,
+        &quot;feature_vector&quot;: [*fractions, mean_mass, volume_per_atom, float(len(pairs))],
+    }
+
+
+def similarity(s1, s2):
+    &quot;&quot;&quot;Cosine-style dot product of sorted feature vectors (same element ordering assumed).&quot;&quot;&quot;
+    f1 = featurize(s1)[&quot;feature_vector&quot;]
+    f2 = featurize(s2)[&quot;feature_vector&quot;]
+    if len(f1) != len(f2):
+        return 0.0
+    return sum(a * b for a, b in zip(f1, f2, strict=True))
+</code></pre>
+    </details>
+    
+    <details class="codebox">
+      <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_featurization_is_permutation_invariant():
+    &quot;&quot;&quot;Reordering atoms/elements yields identical features&quot;&quot;&quot;
+    s1 = {&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64}
+    s2 = {&quot;elements&quot;: {&quot;Cl&quot;: 1, &quot;Na&quot;: 1}, &quot;a&quot;: 5.64}
+    assert method.featurize(s1) == method.featurize(s2)
+
+
+def test_fractions_sum_to_one_and_bounds():
+    &quot;&quot;&quot;Element fractions sum to one and volume per atom is positive&quot;&quot;&quot;
+    f = method.featurize({&quot;elements&quot;: {&quot;Li&quot;: 2, &quot;O&quot;: 3, &quot;Co&quot;: 1}, &quot;a&quot;: 8.0})
+    assert abs(sum(f[&quot;fractions&quot;]) - 1.0) &lt; 1e-12
+    assert f[&quot;volume_per_atom&quot;] &gt; 0
+    assert f[&quot;mean_atomic_mass&quot;] &gt; 0
+    assert f[&quot;n_atoms&quot;] == 6 and f[&quot;n_elements&quot;] == 3
+
+
+def test_feature_vector_dimensions_track_element_count():
+    &quot;&quot;&quot;Feature vector grows with the number of distinct elements&quot;&quot;&quot;
+    f1 = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.6})
+    f2 = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1, &quot;O&quot;: 1}, &quot;a&quot;: 5.6})
+    assert len(f2[&quot;feature_vector&quot;]) == len(f1[&quot;feature_vector&quot;]) + 1
+
+
+def test_invalid_structures_rejected():
+    &quot;&quot;&quot;Missing elements or non-positive lattice constants are rejected&quot;&quot;&quot;
+    for bad in ({&quot;elements&quot;: {}, &quot;a&quot;: 5.0}, {&quot;elements&quot;: {&quot;Na&quot;: 1}, &quot;a&quot;: 0.0}):
+        try:
+            method.featurize(bad)
+            assert False, &quot;expected ValueError&quot;
+        except ValueError:
+            pass
+</code></pre>
+    </details>
+    
+    
+    <details class="codebox">
+      <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    f = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64})
+    out = {&quot;deterministic&quot;: True, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;nacl_volume_per_atom_A3&quot;: {&quot;mean&quot;: f[&quot;volume_per_atom&quot;], &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;volume per atom&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;},
+               &quot;nacl_mean_atomic_mass&quot;: {&quot;mean&quot;: f[&quot;mean_atomic_mass&quot;], &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;mean atomic mass&quot;, &quot;atomic mass&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;permutation_invariance&quot;, &quot;passed&quot;: method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64}) == method.featurize({&quot;elements&quot;: {&quot;Cl&quot;: 1, &quot;Na&quot;: 1}, &quot;a&quot;: 5.64})}],
+           &quot;missing_inputs&quot;: [&quot;Real crystal structures not downloaded; toy structures used.&quot;]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+    </details>
+    
+    
+    <h2>README</h2>
+    <pre class="md"># A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration
+
+- **Paper:** [2612.33914](https://arxiv.org/abs/2612.33914v1)
+- **Prototype template:** `crystal_featurization` — Crystal-Structure Featurization Pipeline
+- **Generated:** 2026-12-22T15:16:02.051619+00:00
+
+## What
+
+Pure-Python featurization of toy crystal structures (composition fractions, coordination statistics, lattice-volume proxy) with tests for permutation invariance and normalization.
+
+Pipeline summary of the paper (original wording, from the abstract only):
+
+&gt; On two machine-learned interatomic potentials, Riemannian climbing-image nudged elastic bands reach 52/54 certified index-1 saddles with 0.56x (SOAP) to 0.71x (ACE) the Cartesian force calls, against 12/18 concerted saddles for Cartesian bands.
+
+## Why
+
+This prototype re-implements the core mathematical or algorithmic mechanism at
+toy / property-test scale so that its behaviour can be tested against analytic
+limits. It is **not** a full-scale reproduction of the paper&#39;s experiments.
+
+## How
+
+```bash
+PYTHONPATH=src python -m pytest tests -q
+PYTHONPATH=src python benchmark.py --out results/measurements.json
+```
+
+Open `demo.ipynb` for a notebook walkthrough. Results are written to
+`results/measurements.json`; verification logs to `logs/validation.log`; the
+audited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.
+
+## Assumptions
+
+- Toy structures defined by element fractions and lattice constants.
+- Features are permutation-invariant over atom ordering.
+- No symmetry-group detection or DFT validation.
+
+
+## Tool stack (domain)
+
+pymatgen, ASE, matminer, PyTorch Geometric
+
+## Notices
+
+- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.
+- Educational prototype on synthetic structures — not for discovery claims.
+
+
+## Reproduction status
+
+See `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts
+and pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.
+</pre>
+    <h2 id="reproduction-report">Reproduction Report</h2>
+    <pre class="md"># Reproduction Report: A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration
+
+## 0. Summary
+
+Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.
+
+## 1. Metadata
+
+- Paper id: 2612.33914
+- URL: https://arxiv.org/abs/2612.33914v1
+- Version/date: 2026-12-21
+- Report date: 2026-12-22T15:16:03.518614+00:00
+- Prototype commit: f38008e
+- Generator: research-forge-reproduction/1.0
+- Report JSON: reproduction_report.json (report_version 1.0)
+
+## 2. Scope
+
+Claims in scope and out of scope (see table in section 3). &quot;Reproduction&quot; here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.
+
+- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C3 [OUT OF SCOPE] reported value (x): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C4 [OUT OF SCOPE] reported value (x): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C5 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C6 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+
+## 3. Results vs Paper
+
+| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |
+|---|---|---|---|---|---|---|---|
+| C1 | reported value | [PAPER] 52 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C2 | reported value | [PAPER] 54 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C3 | reported value (x) | [PAPER] 0.56 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C4 | reported value (x) | [PAPER] 0.71 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C5 | reported value | [PAPER] 12 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C6 | reported value | [PAPER] 18 (https://arxiv.org/abs/2612.33914v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+
+No figure is generated for a claim with no measured value.
+
+## 4. Verification Tests
+
+| Test | What it checks | Result | Command |
+|---|---|---|---|
+| test_featurization_is_permutation_invariant | Reordering atoms/elements yields identical features | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_fractions_sum_to_one_and_bounds | Element fractions sum to one and volume per atom is positive | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_feature_vector_dimensions_track_element_count | Feature vector grows with the number of distinct elements | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_invalid_structures_rejected | Missing elements or non-positive lattice constants are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |
+| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |
+
+## 5. Implementation Fidelity
+
+| Item | Status | Note |
+|---|---|---|
+| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |
+| Official reference code | Not compared | No reference code was executed in this run |
+
+## 6. Deviations Log
+
+- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.
+
+## 7. Failure &amp; Discrepancy Analysis
+
+- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.
+
+## 8. Experimental Environment
+
+- OS: Linux 7.0.0-1024-azure
+- Python: 3.12.16
+- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
+- Hardware: x86_64; CPUs=4
+- Seeds: [0, 1, 2, 3, 4]
+- Total runtime: 0.872 s; approximate cost: $0.00
+
+## 9. How to Reproduce
+
+```bash
+cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-33914
+PYTHONPATH=src python -m pytest tests -q
+PYTHONPATH=src python benchmark.py --out results/measurements.json
+```
+
+Commands were verified by execution.
+
+## 10. Limitations &amp; Threats to Validity
+
+- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.
+- The paper&#39;s full datasets, compute budget and proprietary details were not available.
+- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.
+- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.
+
+## 11. Application Notes
+
+- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.
+- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.
+
+## 12. Provenance &amp; Audit Trail
+
+- prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-33914
+- code_commit=f38008e
+- generated_by=research-forge reproduction auditor
+- llm_provider=mock (no cost)
+- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.
+- Missing input: Official reference code was not executed.
+- Missing input: Real crystal structures not downloaded; toy structures used.
+- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.
+</pre>
+  </div>
+  <aside class="side">
+    
+    <div class="card">
+      <h3>Audit summary</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Overall verdict</dt><dd>NOT ATTEMPTED</dd></div>
+        <div><dt>Confidence</dt><dd>Medium</dd></div>
+        <div><dt>Claims scoped</dt><dd>6</dd></div>
+        <div><dt>Verification tests</dt><dd>5</dd></div>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>Files</h3>
+      <ul class="tlist">
+        <li><code>README.md</code></li><li><code>benchmark.py</code></li><li><code>demo.ipynb</code></li><li><code>requirements.txt</code></li><li><code>src/method.py</code></li><li><code>tests/test_method.py</code></li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-materials-energy-site/">
+          <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+          <span>Research Forge — Materials &amp; Energy</span>
+        </a>
+        <p>Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.</p>
+        <p class="muted">Week 2026-W52 · 120 papers · 7 topics · 4 prototypes · 5 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Code Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-materials-energy-site/library/">Datasets &amp; tools</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a><a href="/research-forge-materials-energy-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-materials-energy-site/assets/site.js" defer></script>
+</body>
+</html>

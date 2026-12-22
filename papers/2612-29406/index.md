@@ -4,7 +4,7 @@
 - Authors: Nikhil Kodali, Soham Bhandary, Debasmita Bhoumik, Dhinakaran Vinayagamurthy, Phani Motamarri
 - Published: 2026-12-17 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3017
+- Rank: #37 · Score: 0.2981
 - Topics: Composites, Superconductors
 
 ## Abstract

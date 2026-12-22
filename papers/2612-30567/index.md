@@ -4,7 +4,7 @@
 - Authors: Nan Tang, Yulia Gritsenko, Kenta Kimura, Subhro Bhattacharjee, Akito Sakai, Mingxuan Fu, Hikaru Takeda, Huiyuan Man, Kento Sugawara, Yosuke Matsumoto, Yasuyuki Shimura, Jiajia Wen, Collin Broholm, Hiroshi Sawa, Masashi Takigawa, Toshiro Sakakibara, Sergei Zherlitsyn, Joachim Wosnitza, Roderich Moessner, Satoru Nakatsuji
 - Published: 2026-12-18 · Venue: Nature Physics 19, 92-98 (2023)
 - Citations: 27 (0 influential)
-- Rank: #1 · Score: 0.4254
+- Rank: #1 · Score: 0.4217
 - Topics: Batteries
 
 ## Abstract

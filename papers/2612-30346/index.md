@@ -4,7 +4,7 @@
 - Authors: Alexandre Sac-Morane, Maria Olarte-Garzon, Jean-Michel Pereira, Philipp Braun
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.2939
+- Rank: #43 · Score: 0.2903
 - Topics: Composites, Thermal Materials
 
 ## Abstract

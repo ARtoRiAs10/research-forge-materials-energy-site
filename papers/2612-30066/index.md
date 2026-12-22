@@ -4,7 +4,7 @@
 - Authors: Shuang Hu, Ruoyu Wang, Yuxiang Gao, Hongyu Wu, Fengyu Xie, Zhicheng Zhong
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3027
+- Rank: #35 · Score: 0.2991
 - Topics: ML Interatomic Potentials, Thermal Materials, Solar/PV
 
 ## Abstract

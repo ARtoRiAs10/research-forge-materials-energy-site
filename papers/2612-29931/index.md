@@ -4,7 +4,7 @@
 - Authors: Bocheng Yu, Otkur Omar, Jing Meng, Yanran Yang, Zengyao Wang, Zhenmeng Jiang, Lunhua He, Huaile Lu, Wu Xie, Yang Xu, Qingfeng Zhan, Jie Ma, Shang Gao, Toni Shiroka, Tian Shang
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3236
+- Rank: #20 · Score: 0.3199
 - Topics: Solar/PV
 
 ## Abstract

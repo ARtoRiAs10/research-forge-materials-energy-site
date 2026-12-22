@@ -4,7 +4,7 @@
 - Authors: Ben Durham, Matt Probert, Phil Hasnip
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.2954
+- Rank: #42 · Score: 0.2917
 - Topics: Thermal Materials, Solar/PV
 
 ## Abstract

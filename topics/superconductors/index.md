@@ -2,14 +2,24 @@
 
 Superconducting materials, critical temperature, pairing.
 
-- [Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization](/research-forge-materials-energy-site/papers/2612-29406/index.md) — score 0.302
+- [Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization](/research-forge-materials-energy-site/papers/2612-29406/index.md) — score 0.298
 - [Hydride Cycle Synthesis and SHS Hydrogenation of Ti-Zr-Hf-Sc Alloys: Effect of Sc Addition on Phase Formation](/research-forge-materials-energy-site/papers/2612-29584/index.md) — score 0.267
 - [Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films](/research-forge-materials-energy-site/papers/2612-29588/index.md) — score 0.265
 - [Bond-resolved lattice dynamics across the $α\rightarrowω\rightarrowβ$ structural transitions of zirconium probed by EXAFS](/research-forge-materials-energy-site/papers/2612-29825/index.md) — score 0.266
 - [Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi$_{2}$Te$_{4}$/In$_{2}$Se$_{3}$ Heterostructures](/research-forge-materials-energy-site/papers/2612-30205/index.md) — score 0.264
 - [Orbital relaxation sets the regimes of Gilbert damping](/research-forge-materials-energy-site/papers/2612-30339/index.md) — score 0.275
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/papers/2612-30432/index.md) — score 0.360
-- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.391
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/papers/2612-30432/index.md) — score 0.356
+- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.388
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-materials-energy-site/papers/2612-30632/index.md) — score 0.279
 - [Quantum kinetic theory for the ultrafast dynamics of superconductors](/research-forge-materials-energy-site/papers/2612-30705/index.md) — score 0.279
 - [Evidence-Guided Scientific Agents for Molecular Photophysics](/research-forge-materials-energy-site/papers/2612-31142/index.md) — score 0.277
+- [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.406
+- [Machine-Learned Polymorph Energetics and Phase Selection in Hafnia](/research-forge-materials-energy-site/papers/2612-34090/index.md) — score 0.295
+- [Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density](/research-forge-materials-energy-site/papers/2612-34325/index.md) — score 0.334
+- [Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material CdI2](/research-forge-materials-energy-site/papers/2612-34441/index.md) — score 0.285
+- [MAGMATOMIX/UMD: a parallel package for the analysis of molecular-dynamics simulations of melts and fluids](/research-forge-materials-energy-site/papers/2612-34484/index.md) — score 0.298
+- [Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity](/research-forge-materials-energy-site/papers/2612-34567/index.md) — score 0.323
+- [A reduced-cost relativistic EA-EOM-CCSD(T)(a)* method based on projected state-specific frozen natural spinors](/research-forge-materials-energy-site/papers/2612-34928/index.md) — score 0.299
+- [Periodic Multiconfiguration Self-Consistent Field](/research-forge-materials-energy-site/papers/2612-35152/index.md) — score 0.301
+- [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](/research-forge-materials-energy-site/papers/2612-35441/index.md) — score 0.336
+- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-materials-energy-site/papers/2612-35451/index.md) — score 0.337

@@ -1,4 +1,6 @@
 # Prototypes — Materials & Energy
 
 - [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/prototypes/2612-30567/index.md) — template `crystal_featurization` · status **not_attempted**
+- [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/prototypes/2612-33914/index.md) — template `crystal_featurization` · status **not_attempted**
 - [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/prototypes/2612-30432/index.md) — template `property_predictor` · status **not_attempted**
+- [Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study](/research-forge-materials-energy-site/prototypes/2612-33718/index.md) — template `property_predictor` · status **not_attempted**
