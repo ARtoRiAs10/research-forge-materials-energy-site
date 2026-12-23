@@ -587,6 +587,289 @@
       ]
     },
     {
+      "slug": "2612-37058",
+      "paper_id": "2612.37058",
+      "title": "From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber",
+      "template": "crystal_featurization",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 4,
+      "readme": "# From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber\n\n- **Paper:** [2612.37058](https://arxiv.org/abs/2612.37058v1)\n- **Prototype template:** `crystal_featurization` — Crystal-Structure Featurization Pipeline\n- **Generated:** 2026-12-23T15:06:39.005124+00:00\n\n## What\n\nPure-Python featurization of toy crystal structures (composition fractions, coordination statistics, lattice-volume proxy) with tests for permutation invariance and normalization.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Here, we explore the configurational phase space of lead-free AB$\\mathrm{I}_4$ double iodide salts (A = Ag, Cu; B = Bi, Sb, In) through high-throughput first-principles calculations and diffraction-based classification of 80 crystal structure prototypes.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Toy structures defined by element fractions and lattice constants.\n- Features are permutation-invariant over atom ordering.\n- No symmetry-group detection or DFT validation.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic structures — not for discovery claims.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37058\n- URL: https://arxiv.org/abs/2612.37058v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T15:06:40.374308+00:00\n- Prototype commit: 52ecc42\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 80 (https://arxiv.org/abs/2612.37058v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 200 (https://arxiv.org/abs/2612.37058v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 350 (https://arxiv.org/abs/2612.37058v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_featurization_is_permutation_invariant | Reordering atoms/elements yields identical features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_fractions_sum_to_one_and_bounds | Element fractions sum to one and volume per atom is positive | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_vector_dimensions_track_element_count | Feature vector grows with the number of distinct elements | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_invalid_structures_rejected | Missing elements or non-positive lattice constants are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.815 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058\n- code_commit=52ecc42\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real crystal structures not downloaded; toy structures used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
+      "report_json": {
+        "paper_id": "2612.37058",
+        "report_version": "1.0",
+        "paper_title": "From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber",
+        "paper_url": "https://arxiv.org/abs/2612.37058v1",
+        "paper_version": "2026-12-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Here, we explore the configurational phase space of lead-free AB$\\mathrm{I}_4$ double iodide salts (A = Ag, Cu; B = Bi, Sb, In) through high-throughput first-principles calculations and diffraction-ba",
+            "metric": "reported value",
+            "paper_value": "80",
+            "paper_source": "https://arxiv.org/abs/2612.37058v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "CuBi$\\mathrm{I}_4$ is a notable exception: its efficiency saturates at an absorber thickness of about 200~nm and exceeds that of Cs$_2$AgBi$_2$I$_9$ below about 350~nm, making it a candidate thin-film",
+            "metric": "reported value",
+            "paper_value": "200",
+            "paper_source": "https://arxiv.org/abs/2612.37058v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "CuBi$\\mathrm{I}_4$ is a notable exception: its efficiency saturates at an absorber thickness of about 200~nm and exceeds that of Cs$_2$AgBi$_2$I$_9$ below about 350~nm, making it a candidate thin-film",
+            "metric": "reported value",
+            "paper_value": "350",
+            "paper_source": "https://arxiv.org/abs/2612.37058v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.815,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_featurization_is_permutation_invariant",
+            "what_it_checks": "Reordering atoms/elements yields identical features",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_fractions_sum_to_one_and_bounds",
+            "what_it_checks": "Element fractions sum to one and volume per atom is positive",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_feature_vector_dimensions_track_element_count",
+            "what_it_checks": "Feature vector grows with the number of distinct elements",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_invalid_structures_rejected",
+            "what_it_checks": "Missing elements or non-positive lattice constants are rejected",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real crystal structures not downloaded; toy structures used.",
+          "NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058",
+          "code_commit=52ecc42",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-23T15:06:40.374308Z",
+        "code_commit": "52ecc42",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.37058",
+        "prototype_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_featurization_is_permutation_invariant",
+            "passed": true,
+            "detail": "Reordering atoms/elements yields identical features"
+          },
+          {
+            "name": "test_fractions_sum_to_one_and_bounds",
+            "passed": true,
+            "detail": "Element fractions sum to one and volume per atom is positive"
+          },
+          {
+            "name": "test_feature_vector_dimensions_track_element_count",
+            "passed": true,
+            "detail": "Feature vector grows with the number of distinct elements"
+          },
+          {
+            "name": "test_invalid_structures_rejected",
+            "passed": true,
+            "detail": "Missing elements or non-positive lattice constants are rejected"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.815,
+        "log_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058/logs/validation.log",
+        "ran_at": "2026-12-23T15:06:40.377872Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Pure-Python featurization of toy crystal structures.\nSynthetic structures only — educational prototype; not for discovery claims.\n\"\"\"\nfrom __future__ import annotations\n\n# Approximate atomic masses (amu) for a small illustrative element subset\nATOMIC_MASS = {\n    \"H\": 1.008, \"Li\": 6.94, \"C\": 12.011, \"N\": 14.007, \"O\": 15.999, \"Na\": 22.990,\n    \"Mg\": 24.305, \"Al\": 26.982, \"Si\": 28.085, \"P\": 30.974, \"S\": 32.06, \"Cl\": 35.45,\n    \"K\": 39.098, \"Ca\": 40.078, \"Fe\": 55.845, \"Co\": 58.933, \"Ni\": 58.693, \"Cu\": 63.546,\n    \"Zn\": 65.38, \"Ga\": 69.723, \"As\": 74.922, \"Se\": 78.971, \"Ag\": 107.868, \"Cd\": 112.414,\n    \"In\": 114.818, \"Sn\": 118.710, \"Te\": 127.60, \"Ba\": 137.327, \"Ti\": 47.867, \"V\": 50.942,\n}\n\n\ndef normalize_structure(structure):\n    \"\"\"Represent a toy structure as sorted (element, count) pairs plus lattice constant.\"\"\"\n    counts = structure.get(\"elements\", {})\n    pairs = sorted((str(el), int(n)) for el, n in counts.items() if int(n) > 0)\n    a = float(structure.get(\"a\", 1.0))\n    if a <= 0 or not pairs:\n        raise ValueError(\"structure needs positive lattice constant and at least one element\")\n    return pairs, a\n\n\ndef featurize(structure):\n    \"\"\"Permutation-invariant composition and lattice features.\"\"\"\n    pairs, a = normalize_structure(structure)\n    total = sum(n for _el, n in pairs)\n    fractions = [n / total for _el, n in pairs]\n    elements = [el for el, _n in pairs]\n    mean_mass = sum(ATOMIC_MASS.get(el, 0.0) * n for el, n in pairs) / total\n    volume_per_atom = a**3 / total\n    return {\n        \"elements\": elements,\n        \"fractions\": fractions,\n        \"mean_atomic_mass\": mean_mass,\n        \"volume_per_atom\": volume_per_atom,\n        \"n_elements\": len(pairs),\n        \"n_atoms\": total,\n        \"feature_vector\": [*fractions, mean_mass, volume_per_atom, float(len(pairs))],\n    }\n\n\ndef similarity(s1, s2):\n    \"\"\"Cosine-style dot product of sorted feature vectors (same element ordering assumed).\"\"\"\n    f1 = featurize(s1)[\"feature_vector\"]\n    f2 = featurize(s2)[\"feature_vector\"]\n    if len(f1) != len(f2):\n        return 0.0\n    return sum(a * b for a, b in zip(f1, f2, strict=True))\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_featurization_is_permutation_invariant():\n    \"\"\"Reordering atoms/elements yields identical features\"\"\"\n    s1 = {\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.64}\n    s2 = {\"elements\": {\"Cl\": 1, \"Na\": 1}, \"a\": 5.64}\n    assert method.featurize(s1) == method.featurize(s2)\n\n\ndef test_fractions_sum_to_one_and_bounds():\n    \"\"\"Element fractions sum to one and volume per atom is positive\"\"\"\n    f = method.featurize({\"elements\": {\"Li\": 2, \"O\": 3, \"Co\": 1}, \"a\": 8.0})\n    assert abs(sum(f[\"fractions\"]) - 1.0) < 1e-12\n    assert f[\"volume_per_atom\"] > 0\n    assert f[\"mean_atomic_mass\"] > 0\n    assert f[\"n_atoms\"] == 6 and f[\"n_elements\"] == 3\n\n\ndef test_feature_vector_dimensions_track_element_count():\n    \"\"\"Feature vector grows with the number of distinct elements\"\"\"\n    f1 = method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.6})\n    f2 = method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1, \"O\": 1}, \"a\": 5.6})\n    assert len(f2[\"feature_vector\"]) == len(f1[\"feature_vector\"]) + 1\n\n\ndef test_invalid_structures_rejected():\n    \"\"\"Missing elements or non-positive lattice constants are rejected\"\"\"\n    for bad in ({\"elements\": {}, \"a\": 5.0}, {\"elements\": {\"Na\": 1}, \"a\": 0.0}):\n        try:\n            method.featurize(bad)\n            assert False, \"expected ValueError\"\n        except ValueError:\n            pass\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    f = method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.64})\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"nacl_volume_per_atom_A3\": {\"mean\": f[\"volume_per_atom\"], \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"volume per atom\"], \"evidence\": \"results/measurements.json\"},\n               \"nacl_mean_atomic_mass\": {\"mean\": f[\"mean_atomic_mass\"], \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"mean atomic mass\", \"atomic mass\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"permutation_invariance\", \"passed\": method.featurize({\"elements\": {\"Na\": 1, \"Cl\": 1}, \"a\": 5.64}) == method.featurize({\"elements\": {\"Cl\": 1, \"Na\": 1}, \"a\": 5.64})}],\n           \"missing_inputs\": [\"Real crystal structures not downloaded; toy structures used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37058",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-30432",
       "paper_id": "2612.30432",
       "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
@@ -1099,6 +1382,293 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-33718",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-37287",
+      "paper_id": "2612.37287",
+      "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+      "template": "property_predictor",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 4,
+      "readme": "# Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing\n\n- **Paper:** [2612.37287](https://arxiv.org/abs/2612.37287v1)\n- **Prototype template:** `property_predictor` — Property Predictor (Materials Project-style)\n- **Generated:** 2026-12-23T15:06:40.387639+00:00\n\n## What\n\nComposition-descriptor ridge regression for synthetic formation-energy/band-gap prediction, evaluated with a held-out split and baseline comparison.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic dataset mimicking Materials Project composition-property relationships.\n- Composition-based descriptors only; no crystal graph.\n- Random held-out split; grouped splits should be used for real materials families.\n\n\n## Tool stack (domain)\n\npymatgen, ASE, matminer, PyTorch Geometric\n\n## Notices\n\n- Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n- Educational prototype on synthetic data — verify against real Materials Project data before research use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37287\n- URL: https://arxiv.org/abs/2612.37287v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T15:06:41.238023+00:00\n- Prototype commit: 52ecc42\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 715 (https://arxiv.org/abs/2612.37287v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 920 (https://arxiv.org/abs/2612.37287v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 100 (https://arxiv.org/abs/2612.37287v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value | [PAPER] 485 (https://arxiv.org/abs/2612.37287v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_compositions_are_valid_fractions | Composition fractions are non-negative and sum to one | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_dimensions_and_zero_limit | Feature matrix has fractions + pairwise products; zero fractions give zero features | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_property_predictor_beats_mean_baseline | Held-out R^2 is high and exceeds the mean baseline | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.84 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287\n- code_commit=52ecc42\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real Materials Project data not downloaded; synthetic compositions used.\n- Missing input: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use.\n",
+      "report_json": {
+        "paper_id": "2612.37287",
+        "report_version": "1.0",
+        "paper_title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+        "paper_url": "https://arxiv.org/abs/2612.37287v1",
+        "paper_version": "2026-12-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull.",
+            "metric": "reported value",
+            "paper_value": "715",
+            "paper_source": "https://arxiv.org/abs/2612.37287v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull.",
+            "metric": "reported value",
+            "paper_value": "920",
+            "paper_source": "https://arxiv.org/abs/2612.37287v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull.",
+            "metric": "reported value",
+            "paper_value": "100",
+            "paper_source": "https://arxiv.org/abs/2612.37287v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "After filtering the candidates for novelty against four major databases and recomputing all convex hulls with density functional theory, we found 485 novel binary and ternary structures that lie below",
+            "metric": "reported value",
+            "paper_value": "485",
+            "paper_source": "https://arxiv.org/abs/2612.37287v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.84,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_compositions_are_valid_fractions",
+            "what_it_checks": "Composition fractions are non-negative and sum to one",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_feature_dimensions_and_zero_limit",
+            "what_it_checks": "Feature matrix has fractions + pairwise products; zero fractions give zero features",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_property_predictor_beats_mean_baseline",
+            "what_it_checks": "Held-out R^2 is high and exceeds the mean baseline",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real Materials Project data not downloaded; synthetic compositions used.",
+          "NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational materials prototype on synthetic data — verify against real datasets before research or engineering use."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287",
+          "code_commit=52ecc42",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-23T15:06:41.238023Z",
+        "code_commit": "52ecc42",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.37287",
+        "prototype_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_compositions_are_valid_fractions",
+            "passed": true,
+            "detail": "Composition fractions are non-negative and sum to one"
+          },
+          {
+            "name": "test_feature_dimensions_and_zero_limit",
+            "passed": true,
+            "detail": "Feature matrix has fractions + pairwise products; zero fractions give zero features"
+          },
+          {
+            "name": "test_property_predictor_beats_mean_baseline",
+            "passed": true,
+            "detail": "Held-out R^2 is high and exceeds the mean baseline"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.84,
+        "log_path": "/home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287/logs/validation.log",
+        "ran_at": "2026-12-23T15:06:41.241259Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Composition-descriptor ridge predictor for a Materials-Project-style synthetic dataset.\nSynthetic data only — educational prototype; verify on real Materials Project data before research use.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nELEMENTS = [\"Li\", \"O\", \"Fe\", \"P\", \"Co\"]\nWEIGHTS = np.array([-1.8, -1.2, -0.5, -1.5, -0.9])\n\n\ndef make_dataset(n=160, seed=0):\n    \"\"\"Random compositions (fractions sum to 1) and synthetic formation energy.\"\"\"\n    rng = np.random.default_rng(seed)\n    raw = rng.dirichlet(np.ones(len(ELEMENTS)), size=n)\n    # toy nonlinear target: linear mixing plus interaction term and noise\n    target = raw @ WEIGHTS + 0.8 * raw[:, 0] * raw[:, 1] + rng.normal(0, 0.05, n)\n    return raw, target\n\n\ndef features(fractions):\n    f = np.asarray(fractions, dtype=float)\n    if f.ndim == 1:\n        f = f[None, :]\n    # include fractions and pairwise products\n    products = []\n    for i in range(f.shape[1]):\n        for j in range(i + 1, f.shape[1]):\n            products.append((f[:, i] * f[:, j])[:, None])\n    return np.hstack([f] + products)\n\n\ndef fit_ridge(X, y, lam=1e-3):\n    Xb = np.column_stack([X, np.ones(len(X))])\n    reg = np.eye(Xb.shape[1]) * lam; reg[-1, -1] = 0.0\n    return np.linalg.solve(Xb.T @ Xb + reg, Xb.T @ np.asarray(y))\n\n\ndef predict(coeffs, X):\n    return np.column_stack([X, np.ones(len(X))]) @ coeffs\n\n\ndef r_squared(y_true, y_pred):\n    ss_res = float(np.sum((np.asarray(y_true) - np.asarray(y_pred)) ** 2))\n    ss_tot = float(np.sum((np.asarray(y_true) - np.mean(y_true)) ** 2))\n    return 1.0 - ss_res / max(ss_tot, 1e-12)\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_compositions_are_valid_fractions():\n    \"\"\"Composition fractions are non-negative and sum to one\"\"\"\n    X, y = method.make_dataset(seed=0)\n    assert np.all(X >= 0)\n    assert np.allclose(X.sum(axis=1), 1.0, atol=1e-9)\n    assert len(X) == len(y)\n\n\ndef test_feature_dimensions_and_zero_limit():\n    \"\"\"Feature matrix has fractions + pairwise products; zero fractions give zero features\"\"\"\n    X, _y = method.make_dataset(seed=0)\n    F = method.features(X)\n    assert F.shape == (len(X), 5 + 10)\n    F0 = method.features(np.zeros((1, 5)))\n    assert np.allclose(F0, 0.0)\n    coeffs = method.fit_ridge(method.features(X), np.zeros(len(X)))\n    pred0 = method.predict(coeffs, F0)\n    assert abs(float(pred0[0]) - coeffs[-1]) < 1e-9\n\n\ndef test_property_predictor_beats_mean_baseline():\n    \"\"\"Held-out R^2 is high and exceeds the mean baseline\"\"\"\n    X, y = method.make_dataset(n=200, seed=0)\n    tr, te = slice(0, 150), slice(150, 200)\n    F = method.features(X)\n    coeffs = method.fit_ridge(F[tr], y[tr])\n    pred = method.predict(coeffs, F[te])\n    r2 = method.r_squared(y[te], pred)\n    base = method.r_squared(y[te], np.full(len(y[te]), np.mean(y[tr])))\n    assert r2 > 0.85 and r2 > base\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    X, y = method.make_dataset(n=200, seed=0)\n    F = method.features(X)\n    tr, te = slice(0, 150), slice(150, 200)\n    pred = method.predict(method.fit_ridge(F[tr], y[tr]), F[te])\n    r2 = method.r_squared(y[te], pred)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"heldout_r2\": {\"mean\": r2, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"r2\", \"formation energy\", \"property prediction\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"heldout_r2_above_0.85\", \"passed\": r2 > 0.85}],\n           \"missing_inputs\": [\"Real Materials Project data not downloaded; synthetic compositions used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-materials-energy-site/research-forge-materials-energy-site/source/prototypes/2612-37287",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

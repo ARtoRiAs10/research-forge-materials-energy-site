@@ -4,7 +4,7 @@
 - Authors: Laura Femmer, Lukas Köbbing, Juliane Heitkämper, Sibylle Riedel, Devran Cay, Zhirong Zhao-Karger, Piotr de Silva, Juan Maria García-Lastra, Birger Horstmann
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3074
+- Rank: #38 · Score: 0.3038
 - Topics: Batteries, Composites, ML Interatomic Potentials
 
 ## Abstract

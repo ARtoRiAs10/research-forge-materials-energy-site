@@ -4,7 +4,7 @@
 - Authors: Adway Gupta, Cody Milne, Arunima K. Singh
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3024
+- Rank: #45 · Score: 0.2987
 - Topics: ML Interatomic Potentials
 
 ## Abstract

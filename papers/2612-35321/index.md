@@ -4,7 +4,7 @@
 - Authors: Sri Maddukuri, Pinar Akcora, Sinan Keten
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3317
+- Rank: #14 · Score: 0.3279
 - Topics: Composites, ML Interatomic Potentials
 
 ## Abstract

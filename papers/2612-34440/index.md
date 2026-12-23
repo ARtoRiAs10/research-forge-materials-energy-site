@@ -4,7 +4,7 @@
 - Authors: Haozhou Cai, Jian Wu, Weiyi Pan
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3209
+- Rank: #24 · Score: 0.3171
 - Topics: Batteries
 
 ## Abstract

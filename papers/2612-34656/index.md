@@ -4,7 +4,7 @@
 - Authors: Vikas Tiwari, Rishu, Vishwas Tiwari, Tarak Karmakar
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.2998
+- Rank: #49 · Score: 0.2960
 - Topics: ML Interatomic Potentials
 
 ## Abstract

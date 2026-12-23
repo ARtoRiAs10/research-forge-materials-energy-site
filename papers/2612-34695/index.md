@@ -4,7 +4,7 @@
 - Authors: Zhexue Chen, Hongwei Ni, Nansen Chen, Bin Gui, Dongxue Chen
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3078
+- Rank: #36 · Score: 0.3040
 - Topics: Thermal Materials
 
 ## Abstract

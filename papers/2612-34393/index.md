@@ -4,7 +4,7 @@
 - Authors: Tao Xia, Qiangqiang Gu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3175
+- Rank: #30 · Score: 0.3137
 - Topics: Composites, Thermal Materials
 
 ## Abstract

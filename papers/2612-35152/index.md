@@ -4,7 +4,7 @@
 - Authors: Bhavnesh Jangid, Matthew R. Hermes, Laura Gagliardi
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3009
+- Rank: #47 · Score: 0.2971
 - Topics: Superconductors, ML Interatomic Potentials
 
 ## Abstract

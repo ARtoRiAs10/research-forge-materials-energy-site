@@ -4,7 +4,7 @@
 - Authors: Xinyang Pan, Shi Yin, Zujian Dai, Lixin He
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3286
+- Rank: #16 · Score: 0.3249
 - Topics: Composites
 
 ## Abstract

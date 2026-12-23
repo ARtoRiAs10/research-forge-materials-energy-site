@@ -4,7 +4,7 @@
 - Authors: Rohit Goswami
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.4058
+- Rank: #4 · Score: 0.4020
 - Topics: ML Interatomic Potentials, Superconductors
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yuan Tian, Thomas P. Devereaux, Richard T. Scalettar, Sergey Y. Savrasov
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3129
+- Rank: #32 · Score: 0.3091
 - Topics: Thermal Materials
 
 ## Abstract

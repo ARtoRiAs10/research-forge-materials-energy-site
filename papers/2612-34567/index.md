@@ -4,7 +4,7 @@
 - Authors: Davide Mitoli, Jefferson Maul, Alessandro Erba
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3227
+- Rank: #23 · Score: 0.3190
 - Topics: Thermal Materials, Superconductors, ML Interatomic Potentials
 
 ## Abstract

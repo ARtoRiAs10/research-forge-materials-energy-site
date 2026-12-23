@@ -4,7 +4,7 @@
 - Authors: Md Habibur Rahman, Yi Yang, Brian DeCost, Arun Mannodi-Kanakkithodi
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3026
+- Rank: #44 · Score: 0.2990
 - Topics: Solar/PV, ML Interatomic Potentials, Thermal Materials
 
 ## Abstract

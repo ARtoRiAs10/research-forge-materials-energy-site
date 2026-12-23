@@ -4,7 +4,7 @@
 - Authors: Haobo Wang, Fan Zheng
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3100
+- Rank: #35 · Score: 0.3064
 - Topics: ML Interatomic Potentials
 
 ## Abstract

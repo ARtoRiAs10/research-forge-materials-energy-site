@@ -4,7 +4,7 @@
 - Authors: Alfredo Fiorentino, Timo Reents, Filippo Montorsi, Enrico Drigo, Giovanni Pizzi, Federico Grasselli, Nicola Marzari
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3061
+- Rank: #40 · Score: 0.3024
 - Topics: ML Interatomic Potentials, Solar/PV
 
 ## Abstract
