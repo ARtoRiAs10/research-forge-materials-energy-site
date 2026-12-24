@@ -2,7 +2,8 @@
 
 ## Datasets mentioned
 
-- MATH (21 papers)
+- MATH (30 papers)
+- C4 (1 papers)
 - SEM (1 papers)
 - The (1 papers)
 

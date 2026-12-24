@@ -4,7 +4,7 @@
 - Authors: Iaroslav Lutsyk, Maciej Rogala, Karol Szalowski, Pawel Krukowski, Michal Piskorski, Witold Kozlowski, Wojciech Rys, Dorota A. Kowalczyk, Johannes Binder, Andrzej Wysmolek, Yuji Kuwahara, Tomasz Sobol, Barbara Wolanin, Edyta Beyer, Magda Szczepanik, Anna Mandziak, Krzysztof Matlak, Sylwia Smarzewska, Martin Gmitra, Pawel J. Kowalczyk, Pawel Dabrowski
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3246
+- Rank: #30 · Score: 0.3211
 - Topics: Batteries, ML Interatomic Potentials
 
 ## Abstract

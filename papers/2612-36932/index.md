@@ -4,7 +4,7 @@
 - Authors: Sebastian George, Viktor Djurberg, Fridrik Magnus, Alpha T. N'Diaye, Parul Rani, Jitendra Saha, Gabriella Andersson
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3149
+- Rank: #44 · Score: 0.3112
 - Topics: Superconductors, Composites
 
 ## Abstract

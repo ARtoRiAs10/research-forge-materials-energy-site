@@ -9,7 +9,7 @@
         "batteries"
       ],
       "abstract": "Crystal structures with degenerate electronic orbitals are unstable towards lattice distortions that lift the degeneracy. While these Jahn-Teller distortions have profound effects on magnetism, they are typically unaffected by the onset of magnetic ordering because of a separation in energy scales. Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the mi",
-      "score": 0.41815,
+      "score": 0.414612,
       "citations": 27
     },
     {
@@ -21,7 +21,7 @@
         "batteries"
       ],
       "abstract": "Hydroxide ions move through water largely by proton transfer, but successive transfers often cancel one another. Such cancellation may matter most where water is scarce, as in concentrated alkaline electrolytes and poorly hydrated anion-exchange membranes (AEMs), where hydroxide diffusion slows sharply. It is unclear how much of this slowdown comes from less frequent transfers and how much from st",
-      "score": 0.413932,
+      "score": 0.410227,
       "citations": 0
     },
     {
@@ -33,7 +33,7 @@
         "catalysis"
       ],
       "abstract": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment. This is particularly relevant for adsorption of molecules on surfaces, where the opposing requirements imposed by molecules and solids challenge the reliability of DFAs. However, assessments of DFAs for ",
-      "score": 0.402803,
+      "score": 0.39904,
       "citations": 0
     },
     {
@@ -45,7 +45,31 @@
         "superconductors"
       ],
       "abstract": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularize",
-      "score": 0.402014,
+      "score": 0.398309,
+      "citations": 0
+    },
+    {
+      "id": "2612.38734",
+      "title": "Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure",
+      "url": "/research-forge-materials-energy-site/papers/2612-38734/",
+      "topics": [
+        "superconductors",
+        "composites"
+      ],
+      "abstract": "The construction of the Coulomb matrix is a major cost of quantum chemical computations of large molecules. Its exact four-center integral evaluation quickly becomes prohibitively expensive for large systems, making approximate schemes such as density fitting, multipole expansions, or grid-based approximations necessary. Inspired by classical Particle-Mesh Ewald, I present Hermite-Density Mesh Ewa",
+      "score": 0.39393,
+      "citations": 0
+    },
+    {
+      "id": "2612.39074",
+      "title": "When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation",
+      "url": "/research-forge-materials-energy-site/papers/2612-39074/",
+      "topics": [
+        "composites",
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "Diffusion coefficients from density functional theory (DFT) depend exponentially on the exchange-correlation functional, yet this dependence is rarely followed into a predicted microstructure. We compute the Si impurity diffusivity in fcc Al with the five-frequency model and two functionals, PBE and PBEsol. Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in la",
+      "score": 0.384375,
       "citations": 0
     },
     {
@@ -57,7 +81,18 @@
         "superconductors"
       ],
       "abstract": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical description of the measurement. Here we introduce Agentic Ultrafast Quantum Chemistry (AUQChem), a reusable skill tree that we developed to gui",
-      "score": 0.384137,
+      "score": 0.380599,
+      "citations": 0
+    },
+    {
+      "id": "2612.39749",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "/research-forge-materials-energy-site/papers/2612-39749/",
+      "topics": [
+        "composites"
+      ],
+      "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selec",
+      "score": 0.376647,
       "citations": 0
     },
     {
@@ -68,7 +103,7 @@
         "composites"
       ],
       "abstract": "The variational optimization of molecule-specific vibrational coordinates and their use in downstream tasks require differentiable software for the construction of the underlying rotational-vibrational Hamiltonians. This is hindered by the fact that many existing potential energy surfaces and kinetic energy operators are implemented in programming languages with little support for automatic differ",
-      "score": 0.375993,
+      "score": 0.372287,
       "citations": 0
     },
     {
@@ -79,8 +114,19 @@
         "solar-pv"
       ],
       "abstract": "Cation disorder in ternary metal halides complicates the determination of their crystal structures and obscures the relationship between composition, coordination chemistry, and optoelectronic properties. Here, we explore the configurational phase space of lead-free AB$\\mathrm{I}_4$ double iodide salts (A = Ag, Cu; B = Bi, Sb, In) through high-throughput first-principles calculations and diffracti",
-      "score": 0.366402,
+      "score": 0.362639,
       "citations": 0
+    },
+    {
+      "id": "2612.39644",
+      "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
+      "url": "/research-forge-materials-energy-site/papers/2612-39644/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "Reliable reference electrodes (REs) are essential for accurate electrochemical measurements in extreme environments, including space missions, polar regions, and cryogenic systems. The electrolyte in conventional aqueous reference electrodes typically freezes under these conditions, rendering them unusable. To address this gap, we report on the development and validation of a custom Ag/AgCl | 5.49",
+      "score": 0.356957,
+      "citations": 2
     },
     {
       "id": "2612.30432",
@@ -92,7 +138,19 @@
         "composites"
       ],
       "abstract": "Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this wor",
-      "score": 0.352655,
+      "score": 0.349117,
+      "citations": 0
+    },
+    {
+      "id": "2612.38903",
+      "title": "Boundary mechanics and transport laws of multicomponent membranes",
+      "url": "/research-forge-materials-energy-site/papers/2612-38903/",
+      "topics": [
+        "composites",
+        "superconductors"
+      ],
+      "abstract": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions. We formulate these elements in one constitutive-independent variational framework. Conserved surface density gives the dilution law $δρ=-ρ(\\nabla_iξ^i-Jψ)$, the normal coefficient $\\mathcal E_{n,ρ}+Jρ\\mathcal E_ρ$, and the tangential chemical force $-ρ\\nabla_sμ_{\\rm chem}$. T",
+      "score": 0.344201,
       "citations": 0
     },
     {
@@ -103,7 +161,18 @@
         "ml-interatomic-potentials"
       ],
       "abstract": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of",
-      "score": 0.346053,
+      "score": 0.342348,
+      "citations": 0
+    },
+    {
+      "id": "2612.39362",
+      "title": "Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks",
+      "url": "/research-forge-materials-energy-site/papers/2612-39362/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms. In this work, we present a low-scaling RPA implementation for finite systems within the numeric atom-centered orbital framework based on the space-time method and the real-space resolution of the i",
+      "score": 0.338382,
       "citations": 0
     },
     {
@@ -116,90 +185,18 @@
         "ml-interatomic-potentials"
       ],
       "abstract": "Lead-free inorganic halide perovskites are attracting growing interest as solar absorbers. Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$. Unstrained Ca$_{3}$BiBr$_{3}$ has a direct PBE band gap o",
-      "score": 0.341824,
+      "score": 0.338175,
       "citations": 0
     },
     {
-      "id": "2612.35451",
-      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-      "url": "/research-forge-materials-energy-site/papers/2612-35451/",
+      "id": "2612.39368",
+      "title": "Symplectic Kernel Polynomial Method for Large Polaritonic Systems",
+      "url": "/research-forge-materials-energy-site/papers/2612-39368/",
       "topics": [
-        "batteries",
-        "catalysis",
-        "ml-interatomic-potentials",
-        "superconductors"
-      ],
-      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting ho",
-      "score": 0.333275,
-      "citations": 0
-    },
-    {
-      "id": "2612.35441",
-      "title": "SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy",
-      "url": "/research-forge-materials-energy-site/papers/2612-35441/",
-      "topics": [
-        "superconductors"
-      ],
-      "abstract": "Self-driving laboratories (SDLs) produce materials in large batches and require fast, automated characterization to match their high throughput. Scanning electron microscopy (SEM) is a popular and fundamental technique for surface morphology analysis, making autonomous SEM an attractive solution for high-throughput characterization. However, because focus and astigmatism must be tuned before every",
-      "score": 0.332198,
-      "citations": 0
-    },
-    {
-      "id": "2612.34325",
-      "title": "Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density",
-      "url": "/research-forge-materials-energy-site/papers/2612-34325/",
-      "topics": [
-        "superconductors"
-      ],
-      "abstract": "Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asy",
-      "score": 0.330577,
-      "citations": 0
-    },
-    {
-      "id": "2612.35321",
-      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
-      "url": "/research-forge-materials-energy-site/papers/2612-35321/",
-      "topics": [
-        "composites",
         "ml-interatomic-potentials"
       ],
-      "abstract": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silica, that the loop graft fraction $λ_{\\mathrm{loop}}",
-      "score": 0.327946,
-      "citations": 0
-    },
-    {
-      "id": "2612.37703",
-      "title": "Economised open path integrals for nuclear momentum distributions",
-      "url": "/research-forge-materials-energy-site/papers/2612-37703/",
-      "topics": [
-        "composites",
-        "ml-interatomic-potentials"
-      ],
-      "abstract": "We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are determined by jointly fitting its harmonic mean-square radius of gyration and end-to-end variance over the range of physical frequencies of the system of interest. The construction retains the open-chain normal-mode transfo",
-      "score": 0.326527,
-      "citations": 0
-    },
-    {
-      "id": "2612.33916",
-      "title": "NextHAM-V2: Accurate and Symmetry-Exact Hamiltonian Learning for Quantum Responses across the Periodic Table",
-      "url": "/research-forge-materials-energy-site/papers/2612-33916/",
-      "topics": [
-        "composites"
-      ],
-      "abstract": "Machine-learned Hamiltonians can accelerate electronic-structure calculations, but accurate real-space Hamiltonian matrix elements alone do not guarantee reliable predictions of quantum responses. We introduce NextHAM-V2, a physics-informed Transformer that embeds inversion parity into local-frame $SO(2)$ operators. This establishes a bijective reparameterization of all symmetry-allowed directiona",
-      "score": 0.324856,
-      "citations": 0
-    },
-    {
-      "id": "2612.30477",
-      "title": "Thickness-Dependent Oxidation of 1T-TaS2",
-      "url": "/research-forge-materials-energy-site/papers/2612-30477/",
-      "topics": [
-        "batteries",
-        "ml-interatomic-potentials"
-      ],
-      "abstract": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC. By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior. Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accomp",
-      "score": 0.324592,
+      "abstract": "Simulating molecular disorder and multimode light-matter coupling often requires large polaritonic models for which direct symplectic diagonalization is computationally prohibitive. In this work, we introduce the Symplectic Kernel Polynomial Method (Symp-KPM) to efficiently compute spectral observables, such as projected local densities of states (LDOSs) and generalized participation ratios (GPRs)",
+      "score": 0.335944,
       "citations": 0
     },
     {
@@ -214,14 +211,14 @@
       "citations": 0
     },
     {
-      "id": "2612.36487",
-      "title": "Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn",
-      "url": "/research-forge-materials-energy-site/papers/2612-36487/",
+      "id": "2612.38605",
+      "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+      "url": "/research-forge-materials-energy-site/papers/2612-38605/",
       "topics": [
         "ml-interatomic-potentials"
       ],
-      "abstract": "The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect. Electron doping at the Mn site effectively perturbs the kagome lattice symmetry in Mn$_3$Sn. Here, we utilize this effect to tailor AHE in Mn$_{3-x}$Co$_x$Sn single crystals. Pristine Mn$_3$Sn crystals",
-      "score": 0.321793,
+      "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate ",
+      "score": 0.332642,
       "citations": 0
     },
     {
@@ -236,14 +233,17 @@
       "citations": 0
     },
     {
-      "id": "2612.34819",
-      "title": "Sevenfold symmetry in real and reciprocal space",
-      "url": "/research-forge-materials-energy-site/papers/2612-34819/",
+      "id": "2612.35451",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "url": "/research-forge-materials-energy-site/papers/2612-35451/",
       "topics": [
-        "thermal-materials"
+        "batteries",
+        "catalysis",
+        "ml-interatomic-potentials",
+        "superconductors"
       ],
-      "abstract": "While fivefold symmetries have been extensively investigated in both real and reciprocal space, the exploration of sevenfold symmetry presents significantly greater challenges. Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method. In reci",
-      "score": 0.321391,
+      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting ho",
+      "score": 0.329569,
       "citations": 0
     },
     {
@@ -258,14 +258,14 @@
       "citations": 0
     },
     {
-      "id": "2612.37287",
-      "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
-      "url": "/research-forge-materials-energy-site/papers/2612-37287/",
+      "id": "2612.35441",
+      "title": "SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy",
+      "url": "/research-forge-materials-energy-site/papers/2612-35441/",
       "topics": [
-        "thermal-materials"
+        "superconductors"
       ],
-      "abstract": "Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallic",
-      "score": 0.320591,
+      "abstract": "Self-driving laboratories (SDLs) produce materials in large batches and require fast, automated characterization to match their high throughput. Scanning electron microscopy (SEM) is a popular and fundamental technique for surface morphology analysis, making autonomous SEM an attractive solution for high-throughput characterization. However, because focus and astigmatism must be tuned before every",
+      "score": 0.328492,
       "citations": 0
     },
     {
@@ -281,14 +281,16 @@
       "citations": 0
     },
     {
-      "id": "2612.34181",
-      "title": "Ab initio learning of electronic ground states and responses",
-      "url": "/research-forge-materials-energy-site/papers/2612-34181/",
+      "id": "2612.38284",
+      "title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
+      "url": "/research-forge-materials-energy-site/papers/2612-38284/",
       "topics": [
-        "ml-interatomic-potentials"
+        "ml-interatomic-potentials",
+        "thermal-materials",
+        "composites"
       ],
-      "abstract": "Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and co",
-      "score": 0.320589,
+      "abstract": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling. Understanding the structure and dynamics of antimonene polymorphs is of broad interest for diverse applications, including sensing, optoelectronics and energy storage. But despite the potential applications, there is scarcity of",
+      "score": 0.327122,
       "citations": 0
     },
     {
@@ -304,15 +306,14 @@
       "citations": 0
     },
     {
-      "id": "2612.36320",
-      "title": "Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
-      "url": "/research-forge-materials-energy-site/papers/2612-36320/",
+      "id": "2612.34325",
+      "title": "Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density",
+      "url": "/research-forge-materials-energy-site/papers/2612-34325/",
       "topics": [
-        "thermal-materials",
         "superconductors"
       ],
-      "abstract": "We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \\times 10^{-4}\\,Ω\\cdot\\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100",
-      "score": 0.320404,
+      "abstract": "Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asy",
+      "score": 0.326872,
       "citations": 0
     },
     {
@@ -328,16 +329,14 @@
       "citations": 0
     },
     {
-      "id": "2612.34567",
-      "title": "Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity",
-      "url": "/research-forge-materials-energy-site/papers/2612-34567/",
+      "id": "2612.38666",
+      "title": "Crystal Handedness Controls Spin Textures and Nonlinear Hall Responses in C40 HfSn$_2$",
+      "url": "/research-forge-materials-energy-site/papers/2612-38666/",
       "topics": [
-        "thermal-materials",
-        "superconductors",
-        "ml-interatomic-potentials"
+        "composites"
       ],
-      "abstract": "First-principles simulations of multiquantum infrared (IR) spectra in crystalline solids remain challenging: double-harmonic treatments miss overtones and combination bands, Brillouin-zone-sampled one-loop Green's-function approaches place two-phonon satellites at unshifted sums of fundamentals while omitting three-quantum excitations, and variational $Γ$-point configuration-interaction schemes sc",
-      "score": 0.318952,
+      "abstract": "Structural chirality provides a route to controlling electronic spin textures and transport responses, although different physical responses can exhibit distinct dependencies on crystal handedness. Here, we investigate the hexagonal C40 family of TMX$_2$ compounds, focusing on HfSn$_2$ as an experimentally realized representative. Using first-principles calculations, we identify a predominantly ra",
+      "score": 0.326143,
       "citations": 0
     },
     {
@@ -352,14 +351,16 @@
       "citations": 0
     },
     {
-      "id": "2612.34440",
-      "title": "Spin-helix geometry governs the Edelstein effect in p-wave magnets",
-      "url": "/research-forge-materials-energy-site/papers/2612-34440/",
+      "id": "2612.38567",
+      "title": "Geometric frustration of octahedral tilting in CsPbI3",
+      "url": "/research-forge-materials-energy-site/papers/2612-38567/",
       "topics": [
-        "batteries"
+        "catalysis",
+        "solar-pv",
+        "superconductors"
       ],
-      "abstract": "Coplanar spin helices can host odd-parity $p$-wave magnetism, whose momentum-antisymmetric spin splitting enables a nonrelativistic Edelstein effect. How helix geometry controls the Edelstein tensor $χ$, however, remains unclear. Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality g",
-      "score": 0.317104,
+      "abstract": "Octahedral tilting in halide perovskites is commonly treated as a superposition of independent lattice instabilities. Here we show that it is a geometrically frustrated problem. Corner sharing imposes an exact constraint on neighbouring octahedra: a single tilt axis admits a solution in which the tilt angle is locked to the lattice ratio $a/2d$, but when three axes tilt simultaneously every bond a",
+      "score": 0.326069,
       "citations": 0
     },
     {
@@ -374,14 +375,14 @@
       "citations": 0
     },
     {
-      "id": "2612.34822",
-      "title": "Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions",
-      "url": "/research-forge-materials-energy-site/papers/2612-34822/",
+      "id": "2612.38492",
+      "title": "Symmetry-Exact Wannier Functions and Band Topology",
+      "url": "/research-forge-materials-energy-site/papers/2612-38492/",
       "topics": [
-        "batteries"
+        "superconductors"
       ],
-      "abstract": "We present a set of techniques to improve the performance of auxiliary field quantum Monte Carlo (AFQMC) for large molecular systems using trial states derived from coupled cluster singles and doubles (CCSD). By compressing the doubles amplitudes, we reduce the computational cost scaling from $O(N^5)$ to $O(N^4)$ per sample, where $N$ is the system size. Sampling the local energy contributions fur",
-      "score": 0.316378,
+      "abstract": "Maximally localized Wannier functions provide an exact mapping of the extended Bloch states of a crystal into localized orbitals, with broad applications to chemical analysis, topological properties, model Hamiltonians, and high-accuracy interpolations. However, they are not bound to respect crystal symmetries; this is a major shortcoming for electronic and topological analysis. Here, we show how ",
+      "score": 0.324785,
       "citations": 0
     },
     {
@@ -396,14 +397,15 @@
       "citations": 0
     },
     {
-      "id": "2612.29931",
-      "title": "Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9",
-      "url": "/research-forge-materials-energy-site/papers/2612-29931/",
+      "id": "2612.35321",
+      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
+      "url": "/research-forge-materials-energy-site/papers/2612-35321/",
       "topics": [
-        "solar-pv"
+        "composites",
+        "ml-interatomic-potentials"
       ],
-      "abstract": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets. Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques. In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangu",
-      "score": 0.31635,
+      "abstract": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silica, that the loop graft fraction $λ_{\\mathrm{loop}}",
+      "score": 0.324241,
       "citations": 0
     },
     {
@@ -418,17 +420,15 @@
       "citations": 0
     },
     {
-      "id": "2612.36891",
-      "title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
-      "url": "/research-forge-materials-energy-site/papers/2612-36891/",
+      "id": "2612.37703",
+      "title": "Economised open path integrals for nuclear momentum distributions",
+      "url": "/research-forge-materials-energy-site/papers/2612-37703/",
       "topics": [
-        "ml-interatomic-potentials",
-        "batteries",
-        "thermal-materials",
-        "solar-pv"
+        "composites",
+        "ml-interatomic-potentials"
       ],
-      "abstract": "Accurately capturing long-range electrostatic interactions remains a persistent challenge for machine-learned interatomic potentials (MLIPs). We address this by augmenting the Graph Atomic Cluster Expansion (GRACE) architecture with an explicit long-range electrostatic contribution motivated by the connection between Born effective charges, dielectric screening, and the dipolar response of polar m",
-      "score": 0.315639,
+      "abstract": "We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are determined by jointly fitting its harmonic mean-square radius of gyration and end-to-end variance over the range of physical frequencies of the system of interest. The construction retains the open-chain normal-mode transfo",
+      "score": 0.322764,
       "citations": 0
     },
     {
@@ -443,15 +443,14 @@
       "citations": 0
     },
     {
-      "id": "2612.36932",
-      "title": "Magnetic structure and switching in amorphous Sm$_{0.17}$Co$_{0.83}$/Tb$_{x}$Co$_{1-x}$ bilayer films",
-      "url": "/research-forge-materials-energy-site/papers/2612-36932/",
+      "id": "2612.38909",
+      "title": "Quantum Chemical Diagnostics for Reactive Atmospheric Intermediates",
+      "url": "/research-forge-materials-energy-site/papers/2612-38909/",
       "topics": [
-        "superconductors",
-        "composites"
+        "catalysis"
       ],
-      "abstract": "We investigate the magnetic properties of amorphous bilayers consisting of ferrimagnetic Tb$_x$Co$_{1-x}$ ($x=0.18$--$0.26$, thickness 5--20 nm), deposited on top of a 20 nm thick layer of ferromagnetic Sm$_{0.17}$Co$_{0.83}$, with uniaxial in-plane anisotropy. Magneto-optical Kerr effect measurements show that the bilayers have an effective uniaxial in-plane magnetic anisotropy below a critical T",
-      "score": 0.314921,
+      "abstract": "Diagnostics to assess the single- or multi-reference character along entire reaction pathways are analyzed for four different Criegee Intermediates (CIs). The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character. Comparisons of CCSD(T) and CASPT2 reaction energe",
+      "score": 0.321976,
       "citations": 0
     },
     {
@@ -466,14 +465,14 @@
       "citations": 0
     },
     {
-      "id": "2612.36268",
-      "title": "Altermagnetic Canalization of Light",
-      "url": "/research-forge-materials-energy-site/papers/2612-36268/",
+      "id": "2612.33916",
+      "title": "NextHAM-V2: Accurate and Symmetry-Exact Hamiltonian Learning for Quantum Responses across the Periodic Table",
+      "url": "/research-forge-materials-energy-site/papers/2612-33916/",
       "topics": [
-        "batteries"
+        "composites"
       ],
-      "abstract": "A waveguide confines light to its own real-space structure. Canalization lifts this spatial constraint by guiding light using momentum-space structure, where band geometry steers the beam, enabling light to be guided at any position in the bulk. Here we show that an altermagnetic photonic crystal exhibits \\emph{altermagnetic canalization}, in which light of opposite helicities is canalized along t",
-      "score": 0.314249,
+      "abstract": "Machine-learned Hamiltonians can accelerate electronic-structure calculations, but accurate real-space Hamiltonian matrix elements alone do not guarantee reliable predictions of quantum responses. We introduce NextHAM-V2, a physics-informed Transformer that embeds inversion parity into local-frame $SO(2)$ operators. This establishes a bijective reparameterization of all symmetry-allowed directiona",
+      "score": 0.321151,
       "citations": 0
     },
     {
@@ -488,15 +487,15 @@
       "citations": 0
     },
     {
-      "id": "2612.34393",
-      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
-      "url": "/research-forge-materials-energy-site/papers/2612-34393/",
+      "id": "2612.30477",
+      "title": "Thickness-Dependent Oxidation of 1T-TaS2",
+      "url": "/research-forge-materials-energy-site/papers/2612-30477/",
       "topics": [
-        "composites",
-        "thermal-materials"
+        "batteries",
+        "ml-interatomic-potentials"
       ],
-      "abstract": "Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill",
-      "score": 0.313729,
+      "abstract": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC. By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior. Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accomp",
+      "score": 0.321054,
       "citations": 0
     },
     {
@@ -511,14 +510,15 @@
       "citations": 0
     },
     {
-      "id": "2612.35506",
-      "title": "Compressed coupled-cluster representation for antisymmetric functions",
-      "url": "/research-forge-materials-energy-site/papers/2612-35506/",
+      "id": "2612.38745",
+      "title": "Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\\mathrm{In_2Se_3}$",
+      "url": "/research-forge-materials-energy-site/papers/2612-38745/",
       "topics": [
+        "batteries",
         "thermal-materials"
       ],
-      "abstract": "Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order c",
-      "score": 0.310455,
+      "abstract": "The Mexican-hat potential energy surface (PES), a paradigmatic model for spontaneous symmetry breaking, governs fundamental physics across vast scales from the cosmological inflation to the emergence of Higgs and Goldstone bosons. In condensed matter physics, this energy landscape underpins macroscopic ordered states such as superfluidity, superconductivity, and Bose-Einstein condensation. The Mex",
+      "score": 0.319577,
       "citations": 0
     },
     {
@@ -533,14 +533,14 @@
       "citations": 0
     },
     {
-      "id": "2612.34524",
-      "title": "Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2",
-      "url": "/research-forge-materials-energy-site/papers/2612-34524/",
+      "id": "2612.36487",
+      "title": "Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn",
+      "url": "/research-forge-materials-energy-site/papers/2612-36487/",
       "topics": [
-        "thermal-materials"
+        "ml-interatomic-potentials"
       ],
-      "abstract": "The kagome ferromagnet Co$_3$Sn$_2$S$_2$ is a magnetic Weyl semimetal whose Weyl points exist only because of the exchange splitting, so that the nature of its Curie transition decides the fate of its topology. We study the electrons near the Curie temperature $T_C$ with a three-dimensional kagome tight-binding model of the Co band at the Fermi level, fitted to the local-density approximation and ",
-      "score": 0.309091,
+      "abstract": "The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect. Electron doping at the Mn site effectively perturbs the kagome lattice symmetry in Mn$_3$Sn. Here, we utilize this effect to tailor AHE in Mn$_{3-x}$Co$_x$Sn single crystals. Pristine Mn$_3$Sn crystals",
+      "score": 0.31803,
       "citations": 0
     },
     {
@@ -555,14 +555,14 @@
       "citations": 0
     },
     {
-      "id": "2612.36853",
-      "title": "Scaling Hessian Interatomic Potentials via Self-Distillation",
-      "url": "/research-forge-materials-energy-site/papers/2612-36853/",
+      "id": "2612.34819",
+      "title": "Sevenfold symmetry in real and reciprocal space",
+      "url": "/research-forge-materials-energy-site/papers/2612-34819/",
       "topics": [
-        "ml-interatomic-potentials"
+        "thermal-materials"
       ],
-      "abstract": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Yet no method combines accuracy, speed, and chemical breadth. Semiempirical methods are fast yet inaccurate, whereas automatic differentiation of foundation potentials reaches density functional theory (DFT) accuracy but scales poorly with ",
-      "score": 0.308908,
+      "abstract": "While fivefold symmetries have been extensively investigated in both real and reciprocal space, the exploration of sevenfold symmetry presents significantly greater challenges. Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method. In reci",
+      "score": 0.317686,
       "citations": 0
     },
     {
@@ -577,14 +577,14 @@
       "citations": 0
     },
     {
-      "id": "2612.30177",
-      "title": "Addendum: Theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes",
-      "url": "/research-forge-materials-energy-site/papers/2612-30177/",
+      "id": "2612.34181",
+      "title": "Ab initio learning of electronic ground states and responses",
+      "url": "/research-forge-materials-energy-site/papers/2612-34181/",
       "topics": [
-        "batteries"
+        "ml-interatomic-potentials"
       ],
-      "abstract": "In a recent publication (Kurniawan I et al 2025 J. Phys. D: Appl. Phys. 58 465302), we proposed that the large tunneling magnetoresistance (TMR) of hcp-Co/h-BN/hcp-Co(0001) junctions originates from resonant tunneling of surface states of the Co electrodes, distinct from bulk coherent tunneling and interfacial resonant tunneling. Here we provide a simple picture of this mechanism. By decoupling th",
-      "score": 0.308584,
+      "abstract": "Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and co",
+      "score": 0.316884,
       "citations": 0
     },
     {
@@ -596,6 +596,17 @@
       ],
       "abstract": "We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC) theory and illustrate how CBO extensions of truncated methods like Moller-Plesset (MP) perturbation theory and different flavours of the random phase approximation (RPA) break this property. To this end, we concentrate on the spin-restricted CBO-CC approach with doubles excitations (CBO-RCCD) and identify all origin-d",
       "score": 0.269335,
+      "citations": 0
+    },
+    {
+      "id": "2612.37287",
+      "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+      "url": "/research-forge-materials-energy-site/papers/2612-37287/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallic",
+      "score": 0.316828,
       "citations": 0
     },
     {
@@ -618,6 +629,18 @@
       ],
       "abstract": "In this work, we model the spectrum of the weakly bound $^{162}$Dy$_2$ molecules in the presence of an external magnetic field. Their energies and multi-channel eigenfunctions are calculated using the Mapped Fourier Grid Hamiltonian method, well-suited for rovibrational levels of very large amplitude. The long-range Dy-Dy interactions are modeled using updated values of the anisotropic $C_6$ coeff",
       "score": 0.268629,
+      "citations": 0
+    },
+    {
+      "id": "2612.36320",
+      "title": "Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
+      "url": "/research-forge-materials-energy-site/papers/2612-36320/",
+      "topics": [
+        "thermal-materials",
+        "superconductors"
+      ],
+      "abstract": "We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \\times 10^{-4}\\,Ω\\cdot\\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100",
+      "score": 0.316641,
       "citations": 0
     },
     {
@@ -654,6 +677,17 @@
       "citations": 0
     },
     {
+      "id": "2612.38855",
+      "title": "Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier",
+      "url": "/research-forge-materials-energy-site/papers/2612-38855/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "This work investigates, for the first time, the feasibility of employing quantum dots $(QDs)$ as the active medium in photonic phase shifters. The electrorefraction effect in $InAs/In(Ga)As$ $QDs$ using non-intentionally doped $(NID)$ and p-doped barriers was investigated to compare their performance for photonic phase shifters. The study indicates that the combination of the quantum-confined Star",
+      "score": 0.315458,
+      "citations": 0
+    },
+    {
       "id": "2612.30416",
       "title": "Achieving picometric accuracy with the S-Dirac reconstruction method",
       "url": "/research-forge-materials-energy-site/papers/2612-30416/",
@@ -686,6 +720,19 @@
       ],
       "abstract": "Atomic defects in two-dimensional materials can create new functionality or degrade performance in conventional applications. These changes depend on the host chemistry, local coordination, and defect configuration, an interplay that only a dataset spanning these variables systematically can capture. We therefore present the Defects in MX2 (DMX) database, comprising roughly 600 defective configura",
       "score": 0.26802,
+      "citations": 0
+    },
+    {
+      "id": "2612.34567",
+      "title": "Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity",
+      "url": "/research-forge-materials-energy-site/papers/2612-34567/",
+      "topics": [
+        "thermal-materials",
+        "superconductors",
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "First-principles simulations of multiquantum infrared (IR) spectra in crystalline solids remain challenging: double-harmonic treatments miss overtones and combination bands, Brillouin-zone-sampled one-loop Green's-function approaches place two-phonon satellites at unshifted sums of fundamentals while omitting three-quantum excitations, and variational $Γ$-point configuration-interaction schemes sc",
+      "score": 0.315247,
       "citations": 0
     },
     {
@@ -726,6 +773,17 @@
       "citations": 0
     },
     {
+      "id": "2612.34440",
+      "title": "Spin-helix geometry governs the Edelstein effect in p-wave magnets",
+      "url": "/research-forge-materials-energy-site/papers/2612-34440/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "Coplanar spin helices can host odd-parity $p$-wave magnetism, whose momentum-antisymmetric spin splitting enables a nonrelativistic Edelstein effect. How helix geometry controls the Edelstein tensor $χ$, however, remains unclear. Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality g",
+      "score": 0.313399,
+      "citations": 0
+    },
+    {
       "id": "2612.36703",
       "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
       "url": "/research-forge-materials-energy-site/papers/2612-36703/",
@@ -756,6 +814,17 @@
       ],
       "abstract": "Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals. Here we introduce Crystal Society, a site-resolved dual representation built on a periodic crystal graph. Each atom's simulation index links deterministic geometric measurements to a chemical observation written by a lightweight language model. Bonded atoms exchange these observations.",
       "score": 0.266512,
+      "citations": 0
+    },
+    {
+      "id": "2612.29931",
+      "title": "Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9",
+      "url": "/research-forge-materials-energy-site/papers/2612-29931/",
+      "topics": [
+        "solar-pv"
+      ],
+      "abstract": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets. Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques. In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangu",
+      "score": 0.312812,
       "citations": 0
     },
     {
@@ -790,6 +859,17 @@
       ],
       "abstract": "Photoinduced ultrafast structural rearrangements in molecular systems remain difficult to observe because transient isomers often evolve on femtosecond timescales with identical spectral signatures. Here, we combine time-resolved x-ray absorption and photoelectron spectroscopy using an x-ray free-electron laser with ab initio molecular dynamics and multireference electronic structure calculations ",
       "score": 0.266104,
+      "citations": 0
+    },
+    {
+      "id": "2612.34822",
+      "title": "Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions",
+      "url": "/research-forge-materials-energy-site/papers/2612-34822/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "We present a set of techniques to improve the performance of auxiliary field quantum Monte Carlo (AFQMC) for large molecular systems using trial states derived from coupled cluster singles and doubles (CCSD). By compressing the doubles amplitudes, we reduce the computational cost scaling from $O(N^5)$ to $O(N^4)$ per sample, where $N$ is the system size. Sampling the local energy contributions fur",
+      "score": 0.312673,
       "citations": 0
     },
     {
@@ -830,6 +910,20 @@
       "citations": 0
     },
     {
+      "id": "2612.36891",
+      "title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
+      "url": "/research-forge-materials-energy-site/papers/2612-36891/",
+      "topics": [
+        "ml-interatomic-potentials",
+        "batteries",
+        "thermal-materials",
+        "solar-pv"
+      ],
+      "abstract": "Accurately capturing long-range electrostatic interactions remains a persistent challenge for machine-learned interatomic potentials (MLIPs). We address this by augmenting the Graph Atomic Cluster Expansion (GRACE) architecture with an explicit long-range electrostatic contribution motivated by the connection between Born effective charges, dielectric screening, and the dipolar response of polar m",
+      "score": 0.311876,
+      "citations": 0
+    },
+    {
       "id": "2612.36021",
       "title": "Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks",
       "url": "/research-forge-materials-energy-site/papers/2612-36021/",
@@ -865,6 +959,18 @@
       "citations": 0
     },
     {
+      "id": "2612.39471",
+      "title": "Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins",
+      "url": "/research-forge-materials-energy-site/papers/2612-39471/",
+      "topics": [
+        "thermal-materials",
+        "superconductors"
+      ],
+      "abstract": "Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations. Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemente",
+      "score": 0.311348,
+      "citations": 0
+    },
+    {
       "id": "2612.37576",
       "title": "Ferroelectric hysteresis measurements: the good, the bad, the ugly",
       "url": "/research-forge-materials-energy-site/papers/2612-37576/",
@@ -896,6 +1002,18 @@
       ],
       "abstract": "Ultrashort light pulses can control material properties by redistributing angular momentum among orbital, spin and lattice degrees of freedom, but the microscopic pathways governing ultrafast angular momentum transfer from electronic spins to the lattice remain unclear. Here we identify transient loop currents as an active bridge previously overlooked because of orbital quenching at equilibrium. R",
       "score": 0.26533,
+      "citations": 0
+    },
+    {
+      "id": "2612.36932",
+      "title": "Magnetic structure and switching in amorphous Sm$_{0.17}$Co$_{0.83}$/Tb$_{x}$Co$_{1-x}$ bilayer films",
+      "url": "/research-forge-materials-energy-site/papers/2612-36932/",
+      "topics": [
+        "superconductors",
+        "composites"
+      ],
+      "abstract": "We investigate the magnetic properties of amorphous bilayers consisting of ferrimagnetic Tb$_x$Co$_{1-x}$ ($x=0.18$--$0.26$, thickness 5--20 nm), deposited on top of a 20 nm thick layer of ferromagnetic Sm$_{0.17}$Co$_{0.83}$, with uniaxial in-plane anisotropy. Magneto-optical Kerr effect measurements show that the bilayers have an effective uniaxial in-plane magnetic anisotropy below a critical T",
+      "score": 0.311158,
       "citations": 0
     },
     {
@@ -935,6 +1053,17 @@
       "citations": 0
     },
     {
+      "id": "2612.36268",
+      "title": "Altermagnetic Canalization of Light",
+      "url": "/research-forge-materials-energy-site/papers/2612-36268/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "A waveguide confines light to its own real-space structure. Canalization lifts this spatial constraint by guiding light using momentum-space structure, where band geometry steers the beam, enabling light to be guided at any position in the bulk. Here we show that an altermagnetic photonic crystal exhibits \\emph{altermagnetic canalization}, in which light of opposite helicities is canalized along t",
+      "score": 0.310486,
+      "citations": 0
+    },
+    {
       "id": "2612.35400",
       "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
       "url": "/research-forge-materials-energy-site/papers/2612-35400/",
@@ -968,6 +1097,18 @@
       "citations": 0
     },
     {
+      "id": "2612.34393",
+      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+      "url": "/research-forge-materials-energy-site/papers/2612-34393/",
+      "topics": [
+        "composites",
+        "thermal-materials"
+      ],
+      "abstract": "Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill",
+      "score": 0.310024,
+      "citations": 0
+    },
+    {
       "id": "2612.37180",
       "title": "Deterministic multiferroics via Higgs-like trilinear coupling",
       "url": "/research-forge-materials-energy-site/papers/2612-37180/",
@@ -998,6 +1139,17 @@
       ],
       "abstract": "Weak single-ion anisotropy can stabilize a finite-temperature transition in a two-dimensional Heisenberg ferromagnet even when the anisotropy energy is orders of magnitude smaller than the exchange energy. We use Monte Carlo simulations to map the phase diagram of the classical square-lattice model for both easy-axis and easy-plane anisotropy and combine with analytical estimates that we derive. B",
       "score": 0.264374,
+      "citations": 0
+    },
+    {
+      "id": "2612.35506",
+      "title": "Compressed coupled-cluster representation for antisymmetric functions",
+      "url": "/research-forge-materials-energy-site/papers/2612-35506/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order c",
+      "score": 0.306749,
       "citations": 0
     },
     {
@@ -1035,6 +1187,17 @@
       "citations": 0
     },
     {
+      "id": "2612.34524",
+      "title": "Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2",
+      "url": "/research-forge-materials-energy-site/papers/2612-34524/",
+      "topics": [
+        "thermal-materials"
+      ],
+      "abstract": "The kagome ferromagnet Co$_3$Sn$_2$S$_2$ is a magnetic Weyl semimetal whose Weyl points exist only because of the exchange splitting, so that the nature of its Curie transition decides the fate of its topology. We study the electrons near the Curie temperature $T_C$ with a three-dimensional kagome tight-binding model of the Co band at the Fermi level, fitted to the local-density approximation and ",
+      "score": 0.305386,
+      "citations": 0
+    },
+    {
       "id": "2612.36130",
       "title": "FEM simulations of large-strain viscoplastic flow and strain-induced phase transformation under high pressure in a dynamic rotational diamond anvil cell",
       "url": "/research-forge-materials-energy-site/papers/2612-36130/",
@@ -1069,6 +1232,17 @@
       "citations": 0
     },
     {
+      "id": "2612.36853",
+      "title": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+      "url": "/research-forge-materials-energy-site/papers/2612-36853/",
+      "topics": [
+        "ml-interatomic-potentials"
+      ],
+      "abstract": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Yet no method combines accuracy, speed, and chemical breadth. Semiempirical methods are fast yet inaccurate, whereas automatic differentiation of foundation potentials reaches density functional theory (DFT) accuracy but scales poorly with ",
+      "score": 0.305145,
+      "citations": 0
+    },
+    {
       "id": "2612.34656",
       "title": "MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters",
       "url": "/research-forge-materials-energy-site/papers/2612-34656/",
@@ -1099,6 +1273,17 @@
       ],
       "abstract": "hBN is a promising surface for hosting single emitters, particularly for quantum sensing applications. Here, we show that it is possible to isolate single graphene quantum dots, quantum emitters with high fluorescence quantum yield and dipole moment, at the surface of hexagonal Boron Nitride. Their optical properties are investigated both at room and cryogenic temperatures. Linewidths close to the",
       "score": 0.263185,
+      "citations": 0
+    },
+    {
+      "id": "2612.30177",
+      "title": "Addendum: Theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes",
+      "url": "/research-forge-materials-energy-site/papers/2612-30177/",
+      "topics": [
+        "batteries"
+      ],
+      "abstract": "In a recent publication (Kurniawan I et al 2025 J. Phys. D: Appl. Phys. 58 465302), we proposed that the large tunneling magnetoresistance (TMR) of hcp-Co/h-BN/hcp-Co(0001) junctions originates from resonant tunneling of surface states of the Co electrodes, distinct from bulk coherent tunneling and interfacial resonant tunneling. Here we provide a simple picture of this mechanism. By decoupling th",
+      "score": 0.305046,
       "citations": 0
     },
     {
@@ -1858,6 +2043,402 @@
       "abstract": "Even though the spin Hall effect is an established means of generating spin currents, the conventional definition of spin current is not conserved. More recent formulations of a conserved spin current show gauge-dependence, are formulated for Abelian cases or applied under a set of narrow assumptions. Here we derive a gauge-invariant expression for the conserved spin current from a spin shift vect",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "2612.38212",
+      "title": "Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy",
+      "url": "/research-forge-materials-energy-site/papers/2612-38212/",
+      "topics": [],
+      "abstract": "GaAsPBi is a novel semiconductor that can broaden the bandgap range of III-V compounds, but its growth on GaAs(001) by molecular beam epitaxy is complicated by the presence of Bi. To avoid the nucleation of Bi droplets, the growth temperature must be low (<400°C), resulting in GaAsPBi films with poor photoluminescent yields. It is shown here that while post-growth annealing of GaAsPBi improves its",
+      "score": 0.0,
+      "citations": 1
+    },
+    {
+      "id": "2612.38313",
+      "title": "Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy",
+      "url": "/research-forge-materials-energy-site/papers/2612-38313/",
+      "topics": [],
+      "abstract": "Active learning in autonomous experiments usually relies on a fixed parameter space and model, limiting discovery when important factors lie outside that space. In particular, it is often difficult to incorporate different parameters into a single space or to fuse heterogeneous parameter spaces. To address this limitation, we develop a multimodal learning framework that incorporates multiple heter",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38345",
+      "title": "Spectroscopic evidence for spin-triplet p_z-wave superconductivity in K2Cr3As3",
+      "url": "/research-forge-materials-energy-site/papers/2612-38345/",
+      "topics": [],
+      "abstract": "Intrinsic spin-triplet p-wave superconductivity provides a fundamental setting for topological superconductivity, yet compelling experimental realizations remain exceedingly rare. The quasi-one-dimensional superconductor K2Cr3As3 has emerged as a prominent candidate, with converging experimental signatures of spin-triplet pairing, but its superconducting order-parameter symmetry has remained unres",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38357",
+      "title": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison with particle simulation of an antibody",
+      "url": "/research-forge-materials-energy-site/papers/2612-38357/",
+      "topics": [],
+      "abstract": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. In the model of paper I, aggregates have moving boundaries, grow at a rate proportional to the density of monomers in contact with them, and merge according to the theory of Collins and Kimball. Here we determine those parameters that follow from the atomic structure of the antib",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38411",
+      "title": "Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles",
+      "url": "/research-forge-materials-energy-site/papers/2612-38411/",
+      "topics": [],
+      "abstract": "Low temperature sintering technology is becoming a key enabler for materials processing and advanced packaging, and its multiple low temperature densification mechanisms are delivering significant performance improvements and process innovations in the metallurgy, ceramics, and semiconductor industries. In this study, we employed the hydrothermal reduction method to reduce the silver carboxylate p",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38471",
+      "title": "Spin-wave-driven skyrmions in $d$-wave altermagnets",
+      "url": "/research-forge-materials-energy-site/papers/2612-38471/",
+      "topics": [],
+      "abstract": "Altermagnets offer a promising platform for spintronics by combining a net compensated magnetization while showing features of net-magnetization magnets in particular crystallographic directions. Here, we investigate the dynamics of spin-wave-driven skyrmions in a $d$-wave altermagnet. We show that the anisotropic magnetic stiffness leads to distinct magnons on the two magnetic sublattices with di",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38647",
+      "title": "Ultrastrong Coupling of Two-Dimensional Plasmons to Charge-Density-Wave Excitations in Monolayer TaSe$_2$ and NbSe$_2$",
+      "url": "/research-forge-materials-energy-site/papers/2612-38647/",
+      "topics": [],
+      "abstract": "Charge-density-wave (CDW) order reconstructs the low-energy electronic structure of metallic monolayers and creates interband transitions in the mid-infrared, where two-dimensional (2D) plasmons reside. Using first-principles current--current linear response calculations, we show that in monolayer 1H-TaSe$_2$ and 1H-NbSe$_2$ these CDW-induced transitions hybridize with the intrinsic 2D plasmon int",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38686",
+      "title": "Analytical Resonance Raman Spectra from Damped Response Theory: From Molecules to Plasmonic Systems",
+      "url": "/research-forge-materials-energy-site/papers/2612-38686/",
+      "topics": [],
+      "abstract": "We present the analytical formulation and implementation of Resonance Raman (RR) intensities within damped response theory at the time-dependent density functional theory level, in the short-time approximation. The nuclear derivatives of the complex polarizability are obtained without solving any response equation for the nuclear displacements, so that only three first-order and six static second-",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38708",
+      "title": "Suppression of laser damage in Th:CaF$_2$ for solid-state nuclear clocks",
+      "url": "/research-forge-materials-energy-site/papers/2612-38708/",
+      "topics": [],
+      "abstract": "Sustained optical interrogation of solid-state $^{229}$Th:CaF$_2$ nuclear clocks can generate absorptive color centers in the host crystal, progressively attenuating the 148.4 nm clock signal. Here we characterize irradiation-induced transmission loss in $^{232}$Th-doped and undoped VUV-grade CaF$_2$ crystals between 80 K and 300 K under broadband vacuum ultraviolet (D$_2$ lamp) and 297 nm continu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38746",
+      "title": "Relativistic recoil corrections for the helium atom from no-pair Dirac-Coulomb-Breit computations",
+      "url": "/research-forge-materials-energy-site/papers/2612-38746/",
+      "topics": [],
+      "abstract": "We formulate the nuclear recoil correction for atoms as a relativistic diagonal Born-Oppenheimer correction (DBOC) to the clamped-nucleus electronic energy. Starting from an $(N+1)$-fermion no-pair Dirac-Coulomb-Breit (DCB) Hamiltonian, we apply a Foldy-Wouthuysen transformation to the nucleus and retain terms up to first order in the electron-to-nucleus mass ratio, $m/M$. The nuclear-spin-indepen",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38791",
+      "title": "Enhanced Electric-Field Effect on Half-metallicity in Antiferromagnet CrPS4",
+      "url": "/research-forge-materials-energy-site/papers/2612-38791/",
+      "topics": [],
+      "abstract": "Half-metallicty (HM) in two-dimensional (2D) A-type antiferromagnet (AFM) bilayers can be obtained by perpendicular electric fields via spin-dependent band alignment, which activates the great potential of AFM. However, recent experiments on bilayer A-type antiferromagnet CrPS4 revealed that, the electric-field-induced energy level shift may not suffice to create a semiconductor (SM)-to-HM transit",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38849",
+      "title": "Rydberg excitons in shape-controlled Cu$_2$O microcrystals grown by hydrothermal reduction",
+      "url": "/research-forge-materials-energy-site/papers/2612-38849/",
+      "topics": [],
+      "abstract": "Rydberg excitons in cuprous oxide (Cu$_2$O) are extraordinary quantum objects that reach micron sizes and require extremely pure crystals, which so far are mostly natural and rare. Synthetic routes currently rely on oxidation of copper or growth above 1000 $^\\circ$C, and the resulting crystals must be cut, thinned and polished, or remain bound to a substrate with little control over their shape. W",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38883",
+      "title": "From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3",
+      "url": "/research-forge-materials-energy-site/papers/2612-38883/",
+      "topics": [],
+      "abstract": "Ion implantation can drive unconventional phase transformations in wide-bandgap oxides, yet the atomic-scale mechanisms linking defect formation to polymorph stability remain poorly understood. In this work Ni implantation into beta-Ga2O3 produces an epitaxial cubic gamma-phase containing a dense network of {100} antiphase boundaries (APBs). Combining multi-zone-axis transmission electron microsco",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38893",
+      "title": "Ab initio study of collective dynamics in molten CuCl",
+      "url": "/research-forge-materials-energy-site/papers/2612-38893/",
+      "topics": [],
+      "abstract": "We report ab initio simulations and analysis of collective dynamics in molten CuCl at 773 K. Static and dynamic properties are compared from simulations with two different treatments of the exchange-correlation effects in the density functional theory-Kohn-Sham equations: by the generalized gradient approximation PBE and by a hybrid functional with screened exact exchange HSE06. Electron density o",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38925",
+      "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+      "url": "/research-forge-materials-energy-site/papers/2612-38925/",
+      "topics": [],
+      "abstract": "We report the electronic properties of an anionic Au 6p honeycomb realized in the layered intermetallic compound BaAu2. X-ray photoemission spectroscopy and first-principles calculations support substantial charge transfer from Ba to Au. The bands near the Fermi level are predominantly derived from Au 6p orbitals, in contrast to the 6s-6p-hybridized bands of elemental Au. Calculations without spin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38968",
+      "title": "Amplification and self-oscillation of surface acoustic waves driven by antimagnons",
+      "url": "/research-forge-materials-energy-site/papers/2612-38968/",
+      "topics": [],
+      "abstract": "Antimagnons are the negative-energy spin waves of a magnet that spin-orbit torque holds against its field, and the torque sustains them as an incoherent gas. We show that a surface acoustic wave (SAW) turns this gas into a wave-vector-selective and field-tunable source of acoustic gain. The SAW branch crosses the inverted antimagnon dispersion at exactly one wave vector, so the magnetoelastic coup",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.38986",
+      "title": "All-electron reconstruction for multireference calculations in plane-wave DFT",
+      "url": "/research-forge-materials-energy-site/papers/2612-38986/",
+      "topics": [],
+      "abstract": "Quantum embedding methods provide an effective framework for describing strongly correlated localized states, such as defects in solids. A key requirement of these approaches is the construction of an accurate local many-body Hamiltonian. In this work, we develop a general framework for constructing all-electron Hamiltonians in a localized Wannier-like basis directly from plane-wave density-functi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39015",
+      "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+      "url": "/research-forge-materials-energy-site/papers/2612-39015/",
+      "topics": [],
+      "abstract": "Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties. In our Fusion of Molecular Experts (FoME) framework, one LLM per property generates azobenzene-based",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39038",
+      "title": "Tailoring Ni2+ and Cr3+ Luminescence through Spinel Compositional Engineering for Near-Infrared Thermometry",
+      "url": "/research-forge-materials-energy-site/papers/2612-39038/",
+      "topics": [],
+      "abstract": "Near-infrared luminescence offers significant potential for remote temperature sensing due to reduced light scattering and improved signal penetration in optically complex media. Combining luminescent ions emitting in well-separated spectral regions is particularly attractive, as it enables independent signal detection and opens opportunities for ratiometric temperature imaging. Among ionic combin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39057",
+      "title": "Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature",
+      "url": "/research-forge-materials-energy-site/papers/2612-39057/",
+      "topics": [],
+      "abstract": "Light-based imaging or communication schemes are ultimately constrained by the stochastic nature of light, which exists in discrete units of energy known as photons. Fluctuations in detected photon numbers manifest as shot noise and represent the classical lower bound for intensity noise. This limit can be overcome by deterministic single-photon sources through the generation of a regular stream o",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39112",
+      "title": "Fast multi-GPU time integration for finite-difference and finite-element micromagnetics: stray-field extrapolation and a matrix-free implicit solver in JAX",
+      "url": "/research-forge-materials-energy-site/papers/2612-39112/",
+      "topics": [],
+      "abstract": "We present two time-integration methods for GPU micromagnetics and their implementation in jaxmag, a JAX framework with a finite-difference (FD, FFT stray field) and a finite-element (FE, fast-multipole-method (FMM) stray field) backend behind one Python interface. First, for explicit integration the stray field is evaluated once per attempted Dormand-Prince 5(4) step and extrapolated linearly acr",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39161",
+      "title": "Interfacial control of polar distortions in a ferromagnetic metal",
+      "url": "/research-forge-materials-energy-site/papers/2612-39161/",
+      "topics": [],
+      "abstract": "Interfacial structural coupling in oxide heterostructures provides a route to controlling polar symmetry breaking within a metal. Here, we grow epitaxial superlattices of metallic SrRuO$_3$ and insulating SrTiO$_3$ with varying constituent layer thicknesses, with SQUID magnetometry confirming ferromagnetic ordering at low temperatures. Atomic-resolution scanning transmission electron microscopy re",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39220",
+      "title": "Picosecond photoelastic response to terahertz coherent phonons in kagome semimetal Mn$_3$Sn",
+      "url": "/research-forge-materials-energy-site/papers/2612-39220/",
+      "topics": [],
+      "abstract": "Ultrafast approaches for manipulating magnonic and spintronic responses enable the control of spin dynamics on intrinsic timescales, opening routes to information processing beyond limits of conventional electronics. Kagome semimetals with topologically nontrivial band structures and unconventional antiferromagnetic phases provide a promising platform for modulating spin-related properties in the ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39244",
+      "title": "Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis",
+      "url": "/research-forge-materials-energy-site/papers/2612-39244/",
+      "topics": [],
+      "abstract": "Post-buckling drives slender solids from smooth global waves near onset to localized curvature, wrinkling patterns, snap-back, or kink bands. Capturing this progression along a chosen equilibrium branch requires a displacement field whose spatial scales adapt with load. We present Buckling-PIKAN, an energy-based Kolmogorov-Arnold network built on trainable sinusoidal edge functions whose frequenci",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39246",
+      "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+      "url": "/research-forge-materials-energy-site/papers/2612-39246/",
+      "topics": [],
+      "abstract": "Stationary random fields commonly used in stochastic phase-field fracture models cannot represent the depth-dependent material statistics associated with surface damage in brittle solids. This work extends the stochastic phase-field cohesive zone model by introducing a zoned, non-stationary, cross-correlated random field for tensile strength and fracture energy. Partition-of-unity weight functions",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39296",
+      "title": "Confined spin-kink spectra in quasi-one-dimensional antiferromagnets SrCo$_{2}$V$_{2}$O$_{8}$ and BaCo$_{2}$V$_{2}$O$_{8}$",
+      "url": "/research-forge-materials-energy-site/papers/2612-39296/",
+      "topics": [],
+      "abstract": "Confined spin kinks in quasi-one-dimensional (1D) antiferromagnets enable the study of emergent symmetries, most prominently the integrable $E_8$ quantum field theory. However, it remains unclear to what extent sharp spectral modes in real materials arise from integrable $E_8$ physics or are shaped by microscopic non-integrable confined spin kinks. Using a projected two-domain-wall description, we",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39340",
+      "title": "A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials",
+      "url": "/research-forge-materials-energy-site/papers/2612-39340/",
+      "topics": [],
+      "abstract": "Structural analysis and design with triply periodic minimal surface (TPMS) metamaterials require closed-form effective properties of the unit cell. Published expressions, however, cover only a few types and a single parent material, are assessed by fitting metrics alone, and do not ensure that together they describe a valid cubic material. This work proposes a unified homogenization framework base",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39349",
+      "title": "A connectivity-aware multiscale framework for thermal design of TPMS lattice structures",
+      "url": "/research-forge-materials-energy-site/papers/2612-39349/",
+      "topics": [],
+      "abstract": "Structural analysis and design with triply periodic minimal surface (TPMS) metamaterials require closed-form effective properties of the unit cell. Published expressions, however, cover only a few types and a single parent material, are assessed by fitting metrics alone, and do not ensure that together they describe a valid cubic material. This work proposes a unified homogenization framework base",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39387",
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "url": "/research-forge-materials-energy-site/papers/2612-39387/",
+      "topics": [],
+      "abstract": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that langua",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39421",
+      "title": "Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting",
+      "url": "/research-forge-materials-energy-site/papers/2612-39421/",
+      "topics": [],
+      "abstract": "Chiral materials with strong chiroptical and electronic responses are of considerable interest for applications in sensing, spintronics, photonics, quantum technologies, and asymmetric catalysis. Meniscus-guided deposition, a scalable coating process, produces chiral fiber assemblies across biological, polymer, and nanocrystal systems and has yielded exceptionally strong chiroptical responses in n",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39495",
+      "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+      "url": "/research-forge-materials-energy-site/papers/2612-39495/",
+      "topics": [],
+      "abstract": "Superconducting radio-frequency (SRF) cavities are critical components of particle accelerators whose performance relies, in part, on their ability to expel magnetic flux during the superconducting transition. Flux expulsion can be enhanced through high-temperature annealing, although the required temperature depends on the material. In this study, we investigate a cavity with a low residual resis",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39506",
+      "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
+      "url": "/research-forge-materials-energy-site/papers/2612-39506/",
+      "topics": [],
+      "abstract": "Bulk NbOCl$_2$ is a polar and chiral van der Waals ferroelectric whose handedness is selected by its in-plane polarization, and which coexists at room temperature with a centrosymmetric antipolar phase. How this chirality is expressed in the angular momentum of its phonons, and what controls it, remain open. We use first-principles harmonic lattice dynamics with two exchange-correlation and disper",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39542",
+      "title": "A relativistic origin of chirality",
+      "url": "/research-forge-materials-energy-site/papers/2612-39542/",
+      "topics": [],
+      "abstract": "Chirality is a fundamental concept and plays a central role in physics, chemistry and biology. In crystals, chirality is commonly associated with the spatial arrangement of atoms or magnetic moments. Here we show that chirality can also have a relativistic origin. Spin--orbit coupling, a relativistic interaction with no intrinsic handedness, can induce electronic chirality in a collinear magnet wh",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39552",
+      "title": "Wilson Loops of the Paramagnetic Velocity in Density Functional Theory",
+      "url": "/research-forge-materials-energy-site/papers/2612-39552/",
+      "topics": [],
+      "abstract": "We show that real-space topology enters the exchange-correlation (xc) energy in current-density functional theory. We prove that the density and the complete family of Wilson loops determine the paramagnetic current up to gauge, establishing an exact gauge-invariant representation of the xc functional on both simply and multiply connected domains. On the punctured plane we compare two states with ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39559",
+      "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+      "url": "/research-forge-materials-energy-site/papers/2612-39559/",
+      "topics": [],
+      "abstract": "Olivine LiNiPO$_4$ could store about 850 Wh kg$^{-1}$, the highest of the phosphate olivines, because its Ni$^{2+}$/Ni$^{3+}$ redox couple lies near 5.1 V. This voltage is above the oxidation limit of common carbonate electrolytes, so the Ni capacity cannot be used in practice. Replacing part of the Ni with another transition metal can lower the voltage, but it can also cost capacity, raise the mi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39561",
+      "title": "Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect",
+      "url": "/research-forge-materials-energy-site/papers/2612-39561/",
+      "topics": [],
+      "abstract": "We study stress relaxation in an elastoplastic model of an amorphous solid under mechanical deformations by shear strain. We find that under a change of the strain loading, the stress response can exhibit non-monotonic behavior, familiar from the Kovacs effect for the volume relaxation of polymer melts under variation of temperature. We formulate a mean-field version of our elastoplastic plastic m",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39621",
+      "title": "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
+      "url": "/research-forge-materials-energy-site/papers/2612-39621/",
+      "topics": [],
+      "abstract": "Heterogeneous integration of polycrystalline diamond (PCD) is limited by the fine-grained, defect-rich nucleation layer at the film-substrate interface. This study examines how progressive etching of the nucleation side of freestanding PCD membranes (PCDms) affects the grain structure exposed for bonding and the electrical properties of the resulting heterointerfaces. Boron-doped PCDms are release",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39641",
+      "title": "Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles",
+      "url": "/research-forge-materials-energy-site/papers/2612-39641/",
+      "topics": [],
+      "abstract": "Magnetic ordering in ZnFe$_{2}$O$_{4}$ plays a crucial role in its physical properties, such as intrinsic magnetic moment and transition temperature. Microcrystalline ZnFe$_{2}$O$_{4}$ exhibits antiferromagnetic ordering, while in the nanocrystalline counterpart this order is disturbed, resulting in enhanced magnetic moment and a shift in the transition temperature. The nanocrystalline sample also",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39666",
+      "title": "Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials",
+      "url": "/research-forge-materials-energy-site/papers/2612-39666/",
+      "topics": [],
+      "abstract": "Engineering flat bands by hybridizing electronic pockets through the stacking and twisting of two-dimensional materials has seen remarkable progress in recent years. Thus far, the main focus has been on small twist angles and stacks of either identical materials or materials with the same symmetries and very similar band structures, most notably twisted multi-layer graphene or twisted transition m",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39684",
+      "title": "Clogging-free particle separation in a deterministic lateral displacement device",
+      "url": "/research-forge-materials-energy-site/papers/2612-39684/",
+      "topics": [],
+      "abstract": "The deterministic lateral displacement (DLD) method has demonstrated high efficiency in separating colloids and bio-cells across a wide range of sizes -- from nanometers to millimeters -- as well as shapes and flexibilities. Despite its outstanding advantages, such as continuous operation, high throughput, and enhanced resolution, the drawback of clogging remains a major challenge that restricts t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39695",
+      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+      "url": "/research-forge-materials-energy-site/papers/2612-39695/",
+      "topics": [],
+      "abstract": "Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39711",
+      "title": "Surface spin currents and the magnetoelectric effect",
+      "url": "/research-forge-materials-energy-site/papers/2612-39711/",
+      "topics": [],
+      "abstract": "A generalization of the spin current model of the polarization formation due to the spin current is suggested. The generalization appears via account of additional relativistic effects. One term appears in addition to combination of two factors $P^μ =\\fracγ{c}\\varepsilon^{μαβ}J^{αβ}$, where $P^μ$ is the electric polarization vector, $J^{αβ}$ is the spin current second rank tensor, $γ$ is the gyrom",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39718",
+      "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+      "url": "/research-forge-materials-energy-site/papers/2612-39718/",
+      "topics": [],
+      "abstract": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.39730",
+      "title": "Small polaron challenges in first-principles diagrammatic Monte Carlo",
+      "url": "/research-forge-materials-energy-site/papers/2612-39730/",
+      "topics": [],
+      "abstract": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here, we derive a sum rule for the imaginary-time evolution of sampled projection amplitudes. For the co",
+      "score": 0.0,
+      "citations": 0
     }
   ],
   "topics": [
@@ -1923,9 +2504,21 @@
       "status": "not_attempted"
     },
     {
+      "slug": "2612-38903",
+      "title": "Boundary mechanics and transport laws of multicomponent membranes",
+      "url": "/research-forge-materials-energy-site/prototypes/2612-38903/",
+      "status": "not_attempted"
+    },
+    {
       "slug": "2612-33718",
       "title": "Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study",
       "url": "/research-forge-materials-energy-site/prototypes/2612-33718/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2612-38284",
+      "title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
+      "url": "/research-forge-materials-energy-site/prototypes/2612-38284/",
       "status": "not_attempted"
     },
     {

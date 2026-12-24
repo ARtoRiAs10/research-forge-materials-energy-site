@@ -4,7 +4,7 @@
 - Authors: Christos Tyrpenou, Mikaël Kepenekian, George Volonakis
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3664
+- Rank: #10 · Score: 0.3626
 - Topics: Solar/PV
 
 ## Abstract

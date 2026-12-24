@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boundary mechanics and transport laws of multicomponent membranes · Research Forge — Materials &amp; Energy</title>
+  <meta name="description" content="Boundary mechanics and transport laws of multicomponent membranes — A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions. We formulate these elements in one …">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-materials-energy-site">
+  <link rel="stylesheet" href="/research-forge-materials-energy-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-materials-energy-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-materials-energy-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-materials-energy-site/papers/2612-38903/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-materials-energy-site/" aria-label="Research Forge — Materials &amp; Energy home">
+      <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+      <span>Research Forge — Materials &amp; Energy</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-materials-energy-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a><a href="/research-forge-materials-energy-site/library/">Library</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a>
+        <a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-materials-energy-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-materials-energy-site/papers/">Papers</a><span aria-hidden="true">/</span><span>2612.38903</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><a href="/research-forge-materials-energy-site/topics/composites/">Composites</a><span>Rank #13</span></p>
+  <h1>Boundary mechanics and transport laws of multicomponent membranes</h1>
+  <p class="dek">A composition-dependent gradient matrix and the internal cofactor line flux connect this boundary mechanics to multicomponent interfaces and domain models.</p>
+  <p class="authors">Hao Wu</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/2612.38903v1" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/2612.38903v1" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-materials-energy-site/papers/2612-38903/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-materials-energy-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week 2026-W52 · rank #13 · score 0.3442 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions. We formulate these elements in one constitutive-independent variational framework. Conserved surface density gives the dilution law $δρ=-ρ(&#92;nabla_iξ^i-Jψ)$, the normal coefficient $&#92;mathcal E_{n,ρ}+Jρ&#92;mathcal E_ρ$, and the tangential chemical force $-ρ&#92;nabla_sμ_{&#92;rm chem}$. This separates material dilution from a fixed composition fraction and global area control from local incompressibility. Joint normal, tangential, and composition variations on a free edge produce four natural conditions for edge moment, normal force, composition flux, and conormal force. The polynomial cofactor retains Gaussian-rigidity contributions at cylindrical and other singular-curvature edges. For an open patch, the pressure-volume variation contains explicit edge terms associated with fixed caps or movable auxiliary surfaces. Uniform sphere and cylinder reductions, composition-multiplier elimination, fixed-total chain rules, and a uniform-dilation identity provide exact algebraic consequences of the augmented energy. A composition-dependent gradient matrix and the internal cofactor line flux connect this boundary mechanics to multicomponent interfaces and domain models.</p>
+      
+
+      
+      
+      <h2>Structured summary</h2>
+      <div class="warnbox">Generated by the pipeline from the abstract with model <code>mock-summarizer-v1</code> · confidence 0.708 · original wording · every key number carries a source link. <strong>1 claim(s) flagged for weak support.</strong></div>
+      <dl class="kv">
+        <dt>Problem</dt><dd>A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions.</dd>
+        <dt>Method</dt><dd>We formulate these elements in one constitutive-independent variational framework.</dd>
+        <dt>Key result</dt><dd>A composition-dependent gradient matrix and the internal cofactor line flux connect this boundary mechanics to multicomponent interfaces and domain models.</dd>
+        <dt>Claimed novelty</dt><dd>Novelty is not explicitly claimed in the abstract.</dd>
+        <dt>Assumptions</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Limitations</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Datasets</dt><dd>MATH</dd>
+        <dt>Equations (LaTeX)</dt><dd><ul><li><code>δρ=-ρ(&#92;nabla_iξ^i-Jψ)</code></li><li><code>&#92;mathcal E_{n,ρ}+Jρ&#92;mathcal E_ρ</code></li><li><code>-ρ&#92;nabla_sμ_{&#92;rm chem}</code></li></ul></dd>
+      </dl>
+      
+      <h3>Flagged unsupported claims</h3><ul><li>claimed_novelty: little lexical support in abstract</li></ul>
+      
+
+      
+      <h2 id="implementation">Implementation</h2>
+      <p style="font-size:14.5px;color:var(--muted)">A runnable, property-tested prototype was generated for this paper by the pipeline. Source code, tests, benchmark and the audited reproduction report are shown below and on the prototype page.</p>
+      <div class="impl-meta">
+        <span class="tag">crystal_featurization</span>
+        <span class="status st-not_attempted">not_attempted</span>
+        <span class="chip">5 verification tests</span><span class="chip">verdict: NOT ATTEMPTED</span>
+      </div>
+      
+      <details class="codebox" open>
+        <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Pure-Python featurization of toy crystal structures.
+Synthetic structures only — educational prototype; not for discovery claims.
+&quot;&quot;&quot;
+from __future__ import annotations
+
+# Approximate atomic masses (amu) for a small illustrative element subset
+ATOMIC_MASS = {
+    &quot;H&quot;: 1.008, &quot;Li&quot;: 6.94, &quot;C&quot;: 12.011, &quot;N&quot;: 14.007, &quot;O&quot;: 15.999, &quot;Na&quot;: 22.990,
+    &quot;Mg&quot;: 24.305, &quot;Al&quot;: 26.982, &quot;Si&quot;: 28.085, &quot;P&quot;: 30.974, &quot;S&quot;: 32.06, &quot;Cl&quot;: 35.45,
+    &quot;K&quot;: 39.098, &quot;Ca&quot;: 40.078, &quot;Fe&quot;: 55.845, &quot;Co&quot;: 58.933, &quot;Ni&quot;: 58.693, &quot;Cu&quot;: 63.546,
+    &quot;Zn&quot;: 65.38, &quot;Ga&quot;: 69.723, &quot;As&quot;: 74.922, &quot;Se&quot;: 78.971, &quot;Ag&quot;: 107.868, &quot;Cd&quot;: 112.414,
+    &quot;In&quot;: 114.818, &quot;Sn&quot;: 118.710, &quot;Te&quot;: 127.60, &quot;Ba&quot;: 137.327, &quot;Ti&quot;: 47.867, &quot;V&quot;: 50.942,
+}
+
+
+def normalize_structure(structure):
+    &quot;&quot;&quot;Represent a toy structure as sorted (element, count) pairs plus lattice constant.&quot;&quot;&quot;
+    counts = structure.get(&quot;elements&quot;, {})
+    pairs = sorted((str(el), int(n)) for el, n in counts.items() if int(n) &gt; 0)
+    a = float(structure.get(&quot;a&quot;, 1.0))
+    if a &lt;= 0 or not pairs:
+        raise ValueError(&quot;structure needs positive lattice constant and at least one element&quot;)
+    return pairs, a
+
+
+def featurize(structure):
+    &quot;&quot;&quot;Permutation-invariant composition and lattice features.&quot;&quot;&quot;
+    pairs, a = normalize_structure(structure)
+    total = sum(n for _el, n in pairs)
+    fractions = [n / total for _el, n in pairs]
+    elements = [el for el, _n in pairs]
+    mean_mass = sum(ATOMIC_MASS.get(el, 0.0) * n for el, n in pairs) / total
+    volume_per_atom = a**3 / total
+    return {
+        &quot;elements&quot;: elements,
+        &quot;fractions&quot;: fractions,
+        &quot;mean_atomic_mass&quot;: mean_mass,
+        &quot;volume_per_atom&quot;: volume_per_atom,
+        &quot;n_elements&quot;: len(pairs),
+        &quot;n_atoms&quot;: total,
+        &quot;feature_vector&quot;: [*fractions, mean_mass, volume_per_atom, float(len(pairs))],
+    }
+
+
+def similarity(s1, s2):
+    &quot;&quot;&quot;Cosine-style dot product of sorted feature vectors (same element ordering assumed).&quot;&quot;&quot;
+    f1 = featurize(s1)[&quot;feature_vector&quot;]
+    f2 = featurize(s2)[&quot;feature_vector&quot;]
+    if len(f1) != len(f2):
+        return 0.0
+    return sum(a * b for a, b in zip(f1, f2, strict=True))
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_featurization_is_permutation_invariant():
+    &quot;&quot;&quot;Reordering atoms/elements yields identical features&quot;&quot;&quot;
+    s1 = {&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64}
+    s2 = {&quot;elements&quot;: {&quot;Cl&quot;: 1, &quot;Na&quot;: 1}, &quot;a&quot;: 5.64}
+    assert method.featurize(s1) == method.featurize(s2)
+
+
+def test_fractions_sum_to_one_and_bounds():
+    &quot;&quot;&quot;Element fractions sum to one and volume per atom is positive&quot;&quot;&quot;
+    f = method.featurize({&quot;elements&quot;: {&quot;Li&quot;: 2, &quot;O&quot;: 3, &quot;Co&quot;: 1}, &quot;a&quot;: 8.0})
+    assert abs(sum(f[&quot;fractions&quot;]) - 1.0) &lt; 1e-12
+    assert f[&quot;volume_per_atom&quot;] &gt; 0
+    assert f[&quot;mean_atomic_mass&quot;] &gt; 0
+    assert f[&quot;n_atoms&quot;] == 6 and f[&quot;n_elements&quot;] == 3
+
+
+def test_feature_vector_dimensions_track_element_count():
+    &quot;&quot;&quot;Feature vector grows with the number of distinct elements&quot;&quot;&quot;
+    f1 = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.6})
+    f2 = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1, &quot;O&quot;: 1}, &quot;a&quot;: 5.6})
+    assert len(f2[&quot;feature_vector&quot;]) == len(f1[&quot;feature_vector&quot;]) + 1
+
+
+def test_invalid_structures_rejected():
+    &quot;&quot;&quot;Missing elements or non-positive lattice constants are rejected&quot;&quot;&quot;
+    for bad in ({&quot;elements&quot;: {}, &quot;a&quot;: 5.0}, {&quot;elements&quot;: {&quot;Na&quot;: 1}, &quot;a&quot;: 0.0}):
+        try:
+            method.featurize(bad)
+            assert False, &quot;expected ValueError&quot;
+        except ValueError:
+            pass
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    f = method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64})
+    out = {&quot;deterministic&quot;: True, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;nacl_volume_per_atom_A3&quot;: {&quot;mean&quot;: f[&quot;volume_per_atom&quot;], &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;volume per atom&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;},
+               &quot;nacl_mean_atomic_mass&quot;: {&quot;mean&quot;: f[&quot;mean_atomic_mass&quot;], &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;mean atomic mass&quot;, &quot;atomic mass&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;permutation_invariance&quot;, &quot;passed&quot;: method.featurize({&quot;elements&quot;: {&quot;Na&quot;: 1, &quot;Cl&quot;: 1}, &quot;a&quot;: 5.64}) == method.featurize({&quot;elements&quot;: {&quot;Cl&quot;: 1, &quot;Na&quot;: 1}, &quot;a&quot;: 5.64})}],
+           &quot;missing_inputs&quot;: [&quot;Real crystal structures not downloaded; toy structures used.&quot;]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+      </details>
+      
+      <div class="runrow"><strong>Run it</strong><code>cd 2612-38903 &amp;&amp; PYTHONPATH=src python -m pytest tests -q &amp;&amp; PYTHONPATH=src python benchmark.py --out results/measurements.json</code></div>
+      <p><a class="btn pri" href="/prototypes/2612-38903/">Open full prototype &amp; reproduction report →</a></p>
+      
+
+      
+      
+      <h2>Buildability analysis</h2>
+      <div class="ratings">
+        <div class="rating"><span class="big">4/5</span><strong>Reproducibility difficulty</strong><p>baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (crystal_featurization); +1: no reported numeric results in the abstract</p></div>
+        <div class="rating"><span class="big">5/5</span><strong>Application potential</strong><p>baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: aligned with a practical prototype template (crystal_featurization); +1: practical cues: efficient, control</p></div>
+      </div>
+      <dl class="kv">
+        <dt>Method family</dt><dd>crystal_featurization</dd>
+        <dt>Algorithm steps</dt><dd><ol><li>We formulate these elements in one constitutive-independent variational framework.</li></ol></dd>
+        <dt>Inputs</dt><dd>paper abstract and metadata; dataset: MATH; toy/synthetic inputs per template crystal_featurization</dd>
+        <dt>Outputs</dt><dd>measured properties / benchmark results; REPRODUCTION_REPORT.md</dd>
+        <dt>Compute needs</dt><dd>CPU-sufficient prototype; original compute not fully specified in the abstract.</dd>
+        <dt>Datasets</dt><dd>MATH</dd>
+        
+        
+      </dl>
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2026-12-23</dd></div>
+        <div><dt>Rank</dt><dd>#13 · 0.3442</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 2612.38903v1</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+        <li>
+          <div class="frow"><span>recency</span><b>0.246</b></div>
+          <div class="bar"><i style="width: 24.6%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">age 1d, half-life 45d</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>citation velocity</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0.0 cites/yr, 0 total</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>author signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0% match to configured author signals</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>venue signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">venue=unknown</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>code data</span><b>0.045</b></div>
+          <div class="bar"><i style="width: 4.5%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">code=False, datasets=1</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>domain relevance</span><b>0.053</b></div>
+          <div class="bar"><i style="width: 5.3%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0 keyword hits, embedding similarity to 11 seeds</p>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="card">
+      <h3>Topics</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-materials-energy-site/topics/composites/">Composites</a><span style="font:600 11px var(--mono);color:var(--muted)">0.4</span></div><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-materials-energy-site/topics/superconductors/">Superconductors</a><span style="font:600 11px var(--mono);color:var(--muted)">0.2</span></div>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Prototype &amp; report</h3>
+      <p style="font-size:13px;color:var(--muted)">Template <code>crystal_featurization</code></p>
+      <p><span class="status st-not_attempted">not_attempted</span></p>
+      <a class="btn" href="/research-forge-materials-energy-site/prototypes/2612-38903/">Open prototype &amp; reproduction report →</a>
+    </div>
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/2612.38903v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-materials-energy-site/">
+          <img class="mark" src="/research-forge-materials-energy-site/assets/logos/materials-energy.svg" alt="" width="28" height="28">
+          <span>Research Forge — Materials &amp; Energy</span>
+        </a>
+        <p>Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.</p>
+        <p class="muted">Week 2026-W52 · 239 papers · 7 topics · 8 prototypes · 9 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-materials-energy-site/papers/">Papers</a><a href="/research-forge-materials-energy-site/topics/">Topics</a><a href="/research-forge-materials-energy-site/radar/">Code Radar</a><a href="/research-forge-materials-energy-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-materials-energy-site/library/">Datasets &amp; tools</a><a href="/research-forge-materials-energy-site/issues/">Weekly Letter</a><a href="/research-forge-materials-energy-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-materials-energy-site/llms.txt">llms.txt</a><a href="/research-forge-materials-energy-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-materials-energy-site/api/v1/index.json">JSON API</a><a href="/research-forge-materials-energy-site/feed.xml">RSS</a><a href="/research-forge-materials-energy-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-materials-energy-site/assets/site.js" defer></script>
+</body>
+</html>

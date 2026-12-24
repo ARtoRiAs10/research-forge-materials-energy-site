@@ -4,7 +4,7 @@
 - Authors: Shubhankar Paul, Dipak Sahu, Bharti, Jayanta Mandal, Chanchal Sow
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3218
+- Rank: #32 · Score: 0.3180
 - Topics: ML Interatomic Potentials
 
 ## Abstract

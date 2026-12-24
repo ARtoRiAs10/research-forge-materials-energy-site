@@ -4,7 +4,7 @@
 - Authors: Parmith Utsho, Manik Ibrahim, Purbita Mahalder
 - Published: 2026-12-20 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3418
+- Rank: #16 · Score: 0.3382
 - Topics: Solar/PV, Composites, ML Interatomic Potentials
 
 ## Abstract

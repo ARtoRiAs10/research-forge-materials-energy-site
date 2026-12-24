@@ -4,7 +4,7 @@
 - Authors: Andreas Burger, Nikolaj Rønne, Luca Thiede, Austin H. Cheng, Abdulrahman Aldossary, Nandita Vijaykumar, Varinia Bernales, Arghya Bhowmik, Tejs Vegge, Alán Aspuru-Guzik
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3089
+- Rank: #49 · Score: 0.3051
 - Topics: ML Interatomic Potentials
 
 ## Abstract

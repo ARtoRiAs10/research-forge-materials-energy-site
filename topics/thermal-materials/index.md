@@ -18,16 +18,21 @@ Thermal conductivity, heat storage, thermoelectrics.
 - [Matsubara Quantum Instanton Theory](/research-forge-materials-energy-site/papers/2612-31304/index.md) — score 0.263
 - [Machine-Learned Polymorph Energetics and Phase Selection in Hafnia](/research-forge-materials-energy-site/papers/2612-34090/index.md) — score 0.295
 - [Modeling hydrogen isotope retention in irradiated tungsten with trapping states and size-resolved vacancy cluster populations](/research-forge-materials-energy-site/papers/2612-34113/index.md) — score 0.298
-- [Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](/research-forge-materials-energy-site/papers/2612-34393/index.md) — score 0.314
+- [Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](/research-forge-materials-energy-site/papers/2612-34393/index.md) — score 0.310
 - [Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material CdI2](/research-forge-materials-energy-site/papers/2612-34441/index.md) — score 0.285
-- [Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2](/research-forge-materials-energy-site/papers/2612-34524/index.md) — score 0.309
-- [Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity](/research-forge-materials-energy-site/papers/2612-34567/index.md) — score 0.319
+- [Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2](/research-forge-materials-energy-site/papers/2612-34524/index.md) — score 0.305
+- [Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity](/research-forge-materials-energy-site/papers/2612-34567/index.md) — score 0.315
 - [Robust production of cubic boron arsenide (c-BAs)](/research-forge-materials-energy-site/papers/2612-34695/index.md) — score 0.304
-- [Sevenfold symmetry in real and reciprocal space](/research-forge-materials-energy-site/papers/2612-34819/index.md) — score 0.321
+- [Sevenfold symmetry in real and reciprocal space](/research-forge-materials-energy-site/papers/2612-34819/index.md) — score 0.318
 - [Automated crystal orientation tomography reveals buried grains and 3D twin architectures in dense polycrystals](/research-forge-materials-energy-site/papers/2612-34973/index.md) — score 0.289
 - [Charting the electronic structure of experimentally known inorganic crystals](/research-forge-materials-energy-site/papers/2612-34988/index.md) — score 0.296
-- [Compressed coupled-cluster representation for antisymmetric functions](/research-forge-materials-energy-site/papers/2612-35506/index.md) — score 0.310
+- [Compressed coupled-cluster representation for antisymmetric functions](/research-forge-materials-energy-site/papers/2612-35506/index.md) — score 0.307
 - [Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks](/research-forge-materials-energy-site/papers/2612-36021/index.md) — score 0.300
-- [Ultrahigh Gain ($β\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing](/research-forge-materials-energy-site/papers/2612-36320/index.md) — score 0.320
-- [Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges](/research-forge-materials-energy-site/papers/2612-36891/index.md) — score 0.316
-- [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](/research-forge-materials-energy-site/papers/2612-37287/index.md) — score 0.321
+- [Ultrahigh Gain ($β\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing](/research-forge-materials-energy-site/papers/2612-36320/index.md) — score 0.317
+- [Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges](/research-forge-materials-energy-site/papers/2612-36891/index.md) — score 0.312
+- [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](/research-forge-materials-energy-site/papers/2612-37287/index.md) — score 0.317
+- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.327
+- [Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$](/research-forge-materials-energy-site/papers/2612-38745/index.md) — score 0.320
+- [Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier](/research-forge-materials-energy-site/papers/2612-38855/index.md) — score 0.315
+- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-materials-energy-site/papers/2612-39362/index.md) — score 0.338
+- [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-materials-energy-site/papers/2612-39471/index.md) — score 0.311

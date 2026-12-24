@@ -4,7 +4,7 @@
 - Authors: Angela Rittsteuer, Anton Bochkarev, Tobias Hilpert, Bernhard Schmiedmayer, Ralf Drautz, Georg Kresse
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3156
+- Rank: #42 · Score: 0.3119
 - Topics: ML Interatomic Potentials, Batteries, Thermal Materials, Solar/PV
 
 ## Abstract

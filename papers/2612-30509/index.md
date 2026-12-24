@@ -4,7 +4,7 @@
 - Authors: Federico Vismarra, Antonio Picón, Sebastian Mai, Marc Alias-Rodriguez, David Cesar, Leticia González, Hans Jakob Wörner, James P. Cryan
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3841
+- Rank: #7 · Score: 0.3806
 - Topics: ML Interatomic Potentials, Superconductors
 
 ## Abstract

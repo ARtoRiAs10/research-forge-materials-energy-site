@@ -4,7 +4,7 @@
 - Authors: Cyril Guedj
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3214
+- Rank: #33 · Score: 0.3177
 - Topics: Thermal Materials
 
 ## Abstract

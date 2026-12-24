@@ -2,15 +2,15 @@
 
 > Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
 
-Week: 2026-W52 · Papers: 179 · Prototypes: 6 · Topics: 7
+Week: 2026-W52 · Papers: 239 · Prototypes: 8 · Topics: 7
 
 ## Top picks
 
-- [1. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.418
-- [2. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.414
-- [3. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.403
-- [4. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.402
-- [5. Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.384
+- [1. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.415
+- [2. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.410
+- [3. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.399
+- [4. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.398
+- [5. Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-materials-energy-site/papers/2612-38734/index.md) — score 0.394
 
 ## Pages
 
