@@ -4,7 +4,7 @@
 - Authors: Tianyu Zhang, Roy Liu, Tong Su, Yongqiang Cheng, Zhantao Chen
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3169
+- Rank: #44 · Score: 0.3132
 - Topics: ML Interatomic Potentials
 
 ## Abstract

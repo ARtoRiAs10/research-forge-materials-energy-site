@@ -4,7 +4,7 @@
 - Authors: Jorge Cardenas-Gamboa, Iñigo Robredo-Magro, Jonathan Alaria, Matthew J. Rosseinsky, Claudia Felser, Jeroen van den Brink, Maia G. Vergniory
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3261
+- Rank: #32 · Score: 0.3224
 - Topics: Composites
 
 ## Abstract

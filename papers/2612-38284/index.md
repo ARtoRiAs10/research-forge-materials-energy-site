@@ -4,7 +4,7 @@
 - Authors: Partha Sarathi Dutta, Aditya Koneru, Adil Muhammed, Sukriti Manna, Henry Chan, Troy Loeffler, Kiran Sasikumar, Subramanian KRS Sankaranarayanan
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3271
+- Rank: #29 · Score: 0.3234
 - Topics: ML Interatomic Potentials, Thermal Materials, Composites
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Francisco A. Delesma, Moritz Leucke, Patrick Rinke, Dorothea Golze
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3384
+- Rank: #20 · Score: 0.3346
 - Topics: Thermal Materials
 
 ## Abstract

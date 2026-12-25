@@ -4,7 +4,7 @@
 - Authors: Jiefeng Ye, Haotian Liu, Yongping Zheng, Zhigao Huang, Jian-Min Zhang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3326
+- Rank: #25 · Score: 0.3289
 - Topics: ML Interatomic Potentials
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3766
+- Rank: #10 · Score: 0.3729
 - Topics: Composites
 
 ## Abstract

@@ -2,15 +2,15 @@
 
 > Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
 
-Week: 2026-W52 · Papers: 239 · Prototypes: 8 · Topics: 7
+Week: 2026-W52 · Papers: 287 · Prototypes: 10 · Topics: 7
 
 ## Top picks
 
-- [1. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.415
-- [2. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.410
-- [3. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.399
-- [4. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.398
-- [5. Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-materials-energy-site/papers/2612-38734/index.md) — score 0.394
+- [1. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.417
+- [2. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.411
+- [3. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.407
+- [4. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.395
+- [5. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.395
 
 ## Pages
 

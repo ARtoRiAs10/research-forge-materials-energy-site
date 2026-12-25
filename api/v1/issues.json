@@ -4,13 +4,15 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "paper_ids": [
+        "2612.40667",
         "2612.30567",
         "2612.33792",
         "2612.37047",
         "2612.33914",
         "2612.38734",
+        "2612.40647",
         "2612.39074",
         "2612.30509",
         "2612.39749",
@@ -18,24 +20,32 @@
         "2612.37058",
         "2612.39644",
         "2612.30432",
+        "2612.40808",
         "2612.38903",
+        "2612.40482",
         "2612.35517",
+        "2612.40736",
         "2612.39362",
         "2612.33718",
+        "2612.40280",
         "2612.39368",
+        "2612.40734",
         "2612.38605",
+        "2612.41062",
         "2612.35451",
         "2612.35441",
         "2612.38284",
+        "2612.41067",
         "2612.34325",
         "2612.38666",
         "2612.38567",
         "2612.38492",
         "2612.35321",
+        "2612.41232",
         "2612.37703",
         "2612.38909",
-        "2612.33916",
         "2612.30477",
+        "2612.33916",
         "2612.38745",
         "2612.36487",
         "2612.34819",
@@ -45,24 +55,24 @@
         "2612.38855",
         "2612.34567",
         "2612.34440",
-        "2612.29931",
-        "2612.34822",
-        "2612.36891",
-        "2612.39471",
-        "2612.36932",
-        "2612.36268",
-        "2612.34393",
-        "2612.35506",
-        "2612.34524",
-        "2612.36853",
-        "2612.30177"
+        "2612.29931"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.30567",
+          "paper_id": "2612.40667",
           "rank": 1,
+          "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
+          "score": 0.417408,
+          "topics": [
+            "ml-interatomic-potentials"
+          ],
+          "one_line": "On $α$-brass, the calculated elastic moduli reproduce the measured composition and temperature trends for 0-30 at.% Zn between 5 and 300 K, and agree with zero-temperature reference values for ordered"
+        },
+        {
+          "paper_id": "2612.30567",
+          "rank": 2,
           "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
-          "score": 0.414612,
+          "score": 0.411128,
           "topics": [
             "batteries"
           ],
@@ -70,25 +80,14 @@
         },
         {
           "paper_id": "2612.33792",
-          "rank": 2,
+          "rank": 3,
           "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
-          "score": 0.410227,
+          "score": 0.406578,
           "topics": [
             "ml-interatomic-potentials",
             "batteries"
           ],
           "one_line": "We analyze multi-nanosecond simulations with machine-learned interatomic potentials of near first-principles accuracy for aqueous KOH at six concentrations (0.56-17.89 M, 333 K) and an AEM at six hydr"
-        },
-        {
-          "paper_id": "2612.37047",
-          "rank": 3,
-          "title": "What is the best density functional for adsorption? Assessment on CADS36",
-          "score": 0.39904,
-          "topics": [
-            "composites",
-            "catalysis"
-          ],
-          "one_line": "This work curates two decades of high-accuracy calculations for surface adsorption into a unified reference set, CADS36 (Computed Adsorption on Diverse Surfaces), and evaluates 29 DFAs against its 36 "
         }
       ],
       "rising_topics": [
@@ -98,22 +97,22 @@
         },
         {
           "topic": "composites",
-          "count": 15
+          "count": 18
         },
         {
           "topic": "superconductors",
-          "count": 14
-        },
-        {
-          "topic": "thermal-materials",
-          "count": 13
+          "count": 15
         },
         {
           "topic": "batteries",
-          "count": 11
+          "count": 10
+        },
+        {
+          "topic": "thermal-materials",
+          "count": 10
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #2 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity; #3 What is the best density functional for adsorption? Assessment on CADS36. Active topics: ml-interatomic-potentials (19), composites (15), superconductors (14), thermal-materials (13), batteries (11).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (19), composites (18), superconductors (15), batteries (10), thermal-materials (10).",
       "issue_number": 1
     }
   ]
