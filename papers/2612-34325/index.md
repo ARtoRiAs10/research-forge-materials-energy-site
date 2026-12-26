@@ -4,7 +4,7 @@
 - Authors: Yongheng Ge, Xiaoxu Wang, Jinyu Zou, gang xu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3232
+- Rank: #30 · Score: 0.3196
 - Topics: Superconductors
 
 ## Abstract

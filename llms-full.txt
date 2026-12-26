@@ -52,14 +52,6 @@ The construction of the Coulomb matrix is a major cost of quantum chemical compu
 
 Summary: In tests on 180 structures with up to 15 136 atoms, the errors of all matrix elements relative to the respective reference integrals are below this tolerance.
 
-## Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations
-URL: https://arxiv.org/abs/2612.40647v1
-Page: /papers/2612-40647/index.md
-
-Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices. Many of these phenomena and functionalities depend on microscopic magnetic structures and the resulting magnetic symmetries, yet such structures have been experimentally established for only a few dozen 2D materials, hindering the systematic discovery of functional magnets. To address this limitation, we construct a magnetic structures database for 2D materials using our recently developed candidate generation method based on Landau phase-transition theory and irreducible representation analysis. The method uses maximal magnetic subgroups and the high-symmetry-direction approximation, achieving 90% coverage of experimental magnetic structures in a three-dimensional benchmark of four high-symmetry crystal systems. We apply this method to 19,815 crystal structures selected from five major 2D materials databases (C2DB, MC2D, 2DMatPedia, JARVIS, and BiDB), generating $\sim 30$ candidate magnetic structures per material on average. Through high-throughput first-principles calculations at three Hubbard $U$ values ($U=0$, $U_{\mathrm{lr}}/2$ and $U_{\mathrm{lr}}$), with $U_{\mathrm{lr}}$ determined for each material using the linear-response approach, we identify 5,855 magnetic materials and construct the Magnetic Structures Database for Two-Dimensional Materials (MSD2D). The database enables systematic searches for functional materials. We identify 526 magnetic topological materials, including 175 Chern insulator candidates, 16 of which have band gaps $>20$ meV. We also identify 507 unconventional magnets, including 171 altermagnets and 296 odd-parity magnets. These results establish MSD2D as a platform for investigating 2D magnetism and discovering functional magnetic materials.
-
-Summary: Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices.
-
 ## When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation
 URL: https://arxiv.org/abs/2612.39074v1
 Page: /papers/2612-39074/index.md
@@ -67,6 +59,14 @@ Page: /papers/2612-39074/index.md
 Diffusion coefficients from density functional theory (DFT) depend exponentially on the exchange-correlation functional, yet this dependence is rarely followed into a predicted microstructure. We compute the Si impurity diffusivity in fcc Al with the five-frequency model and two functionals, PBE and PBEsol. Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in laser powder bed fused AlSi10Mg heated from 400 to 700 K. The two diffusivities differ by a factor of 27 at 500 K. Precipitation hardly notices: the functional moves the temperature at which the matrix has lost half of its excess Si by less than 5 K, whereas a threefold interface mobility or the absence of quenched-in vacancies moves it by about 20 K. Coarsening above 600 K reverses this order: with PBEsol, 45% more interface remains at 700 K than with PBE, or 22% when the thin-interface correction of the model is not enlarged by its calibration. One length explains both regimes: the thickness of matrix whose diffusion resistance equals that of the interface reaction. While it is much larger than the distances between the precipitates, the interface reaction screens the diffusivity. It follows from the model inputs before any simulation and shows where better diffusion data are worth their cost. The diffusion prefactors rest on an assumed attempt frequency, and the simulations are two-dimensional.
 
 Summary: Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in laser powder bed fused AlSi10Mg heated from 400 to 700 K.
+
+## Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations
+URL: https://arxiv.org/abs/2612.40647v1
+Page: /papers/2612-40647/index.md
+
+Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices. Many of these phenomena and functionalities depend on microscopic magnetic structures and the resulting magnetic symmetries, yet such structures have been experimentally established for only a few dozen 2D materials, hindering the systematic discovery of functional magnets. To address this limitation, we construct a magnetic structures database for 2D materials using our recently developed candidate generation method based on Landau phase-transition theory and irreducible representation analysis. The method uses maximal magnetic subgroups and the high-symmetry-direction approximation, achieving 90% coverage of experimental magnetic structures in a three-dimensional benchmark of four high-symmetry crystal systems. We apply this method to 19,815 crystal structures selected from five major 2D materials databases (C2DB, MC2D, 2DMatPedia, JARVIS, and BiDB), generating $\sim 30$ candidate magnetic structures per material on average. Through high-throughput first-principles calculations at three Hubbard $U$ values ($U=0$, $U_{\mathrm{lr}}/2$ and $U_{\mathrm{lr}}$), with $U_{\mathrm{lr}}$ determined for each material using the linear-response approach, we identify 5,855 magnetic materials and construct the Magnetic Structures Database for Two-Dimensional Materials (MSD2D). The database enables systematic searches for functional materials. We identify 526 magnetic topological materials, including 175 Chern insulator candidates, 16 of which have band gaps $>20$ meV. We also identify 507 unconventional magnets, including 171 altermagnets and 296 odd-parity magnets. These results establish MSD2D as a platform for investigating 2D magnetism and discovering functional magnetic materials.
+
+Summary: Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices.
 
 ## Agentic quantum chemistry for predicting ultrafast molecular observables
 URL: https://arxiv.org/abs/2612.30509v1
@@ -164,13 +164,13 @@ Benzophenone is the parent compound of nonlinear optical materials and of drugs 
 
 Summary: Angle-resolved THz time-domain spectra of a plate-like crystal were recorded over a full rotation between 0.2 and 3.5 THz, and a Jones-matrix analysis disentangled the linear dichroism of each band from the retardance of the birefringent crystal, yielding the in-plane permittivity tensor, which was described by a tensorial Lorentz model.
 
-## Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors
-URL: https://arxiv.org/abs/2612.40736v1
-Page: /papers/2612-40736/index.md
+## Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study
+URL: https://arxiv.org/abs/2612.33718v1
+Page: /papers/2612-33718/index.md
 
-Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models. Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions. Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield. We quantify interlayer hybridization strengths from the $\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV. Our results provide an overview of ARPES band parameters across TMD bilayers with different stacking and twist angle configurations, enabling further optimization and selection of heterostructures for accessing moiré physics of TMD superlattices.
+Lead-free inorganic halide perovskites are attracting growing interest as solar absorbers. Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$. Unstrained Ca$_{3}$BiBr$_{3}$ has a direct PBE band gap of 1.630 eV at $Γ$. Compression lowers the gap to 1.34 eV at -4 %, while tension raises it to 1.82 eV at +4 %. The dielectric function and absorption coefficient show strong visible absorption, 1.3 $\times$ 10$^{5}$ to 2.6 $\times$ 10$^{5}$ cm$^{-1}$ between 400 and 550 nm at every strain, in line with the Bi-6p and Ca-3d character of the band edges. The unstrained lattice is dynamically stable, every strained cell meets the Born criteria, and 4 % compression makes the crystal ductile. Al/FTO/CdS/Ca$_{3}$BiBr$_{3}$/Au cells, with CdS as the electron transport layer, were then simulated in SCAPS-1D for different absorber thicknesses, doping levels and defect densities. The best of the five strained cells, at -4 % strain with a 0.8 $μ$m absorber at 300 K, reached a fill factor (FF) of 87.53 %, a short-circuit current density ($J_{SC}$) of 32.61 mA cm$^{-2}$, an open-circuit voltage ($V_{OC}$) of 0.959 V and a power conversion efficiency (PCE) of 27.37 %, compared with 20.32 % for the unstrained cell. These results make compressed Ca$_{3}$BiBr$_{3}$ worth further study as a lead-free absorber for photovoltaic and optoelectronic devices.
 
-Summary: We quantify interlayer hybridization strengths from the $\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.
+Summary: Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$.
 
 ## Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$_2$ FETs
 URL: https://arxiv.org/abs/2612.30431v1
@@ -180,13 +180,13 @@ Avalanche multiplication provides high internal gain in photodetectors based on 
 
 Summary: Avalanche multiplication provides high internal gain in photodetectors based on two-dimensional (2D) transition metal dichalcogenides, but it has mostly been studied for electron-initiated processes; hole-initiated avalanche remains largely unexplored.
 
-## Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks
-URL: https://arxiv.org/abs/2612.39362v1
-Page: /papers/2612-39362/index.md
+## Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors
+URL: https://arxiv.org/abs/2612.40736v1
+Page: /papers/2612-40736/index.md
 
-Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms. In this work, we present a low-scaling RPA implementation for finite systems within the numeric atom-centered orbital framework based on the space-time method and the real-space resolution of the identity (RI-RS). To generate the real-space grids required by the RI-RS approximation, we introduce a new automated framework based on active-learning that produces compact and transferable grids for any localized basis set. The accuracy of the implementation is assessed using the Thiel test set, comprising 28 small organic molecules, as well as large finite clusters up to a few hundred atoms in size. The low-scaling RPA energies agree with the canonical reference with mean absolute errors below 0.025~meV per electron for total energies and below 1.30~meV for atomization energies. The computational performance is evaluated on one-, two-, and three-dimensional finite model systems of more than 1000 atoms using triple-$ζ$ quality basis sets, confirming the expected $\mathcal{O}(N^3)$ scaling in all cases. Strong scaling is demonstrated up to $\sim$50,000 CPU cores, and GPU acceleration is assessed on a state-of-the-art exascale supercomputer. Using non-periodic bilayer models of the covalent organic framework COF-1, we provide low-scaling RPA reference energies for interlayer interactions and stacking energetics against which dispersion-corrected density functional theory methods are assessed.
+Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models. Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions. Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield. We quantify interlayer hybridization strengths from the $\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV. Our results provide an overview of ARPES band parameters across TMD bilayers with different stacking and twist angle configurations, enabling further optimization and selection of heterostructures for accessing moiré physics of TMD superlattices.
 
-Summary: Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms.
+Summary: We quantify interlayer hybridization strengths from the $\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.
 
 ## Quantum kinetic theory for the ultrafast dynamics of superconductors
 URL: https://arxiv.org/abs/2612.30705v1
@@ -196,13 +196,13 @@ We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-me
 
 Summary: Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.
 
-## Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study
-URL: https://arxiv.org/abs/2612.33718v1
-Page: /papers/2612-33718/index.md
+## Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks
+URL: https://arxiv.org/abs/2612.39362v1
+Page: /papers/2612-39362/index.md
 
-Lead-free inorganic halide perovskites are attracting growing interest as solar absorbers. Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$. Unstrained Ca$_{3}$BiBr$_{3}$ has a direct PBE band gap of 1.630 eV at $Γ$. Compression lowers the gap to 1.34 eV at -4 %, while tension raises it to 1.82 eV at +4 %. The dielectric function and absorption coefficient show strong visible absorption, 1.3 $\times$ 10$^{5}$ to 2.6 $\times$ 10$^{5}$ cm$^{-1}$ between 400 and 550 nm at every strain, in line with the Bi-6p and Ca-3d character of the band edges. The unstrained lattice is dynamically stable, every strained cell meets the Born criteria, and 4 % compression makes the crystal ductile. Al/FTO/CdS/Ca$_{3}$BiBr$_{3}$/Au cells, with CdS as the electron transport layer, were then simulated in SCAPS-1D for different absorber thicknesses, doping levels and defect densities. The best of the five strained cells, at -4 % strain with a 0.8 $μ$m absorber at 300 K, reached a fill factor (FF) of 87.53 %, a short-circuit current density ($J_{SC}$) of 32.61 mA cm$^{-2}$, an open-circuit voltage ($V_{OC}$) of 0.959 V and a power conversion efficiency (PCE) of 27.37 %, compared with 20.32 % for the unstrained cell. These results make compressed Ca$_{3}$BiBr$_{3}$ worth further study as a lead-free absorber for photovoltaic and optoelectronic devices.
+Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms. In this work, we present a low-scaling RPA implementation for finite systems within the numeric atom-centered orbital framework based on the space-time method and the real-space resolution of the identity (RI-RS). To generate the real-space grids required by the RI-RS approximation, we introduce a new automated framework based on active-learning that produces compact and transferable grids for any localized basis set. The accuracy of the implementation is assessed using the Thiel test set, comprising 28 small organic molecules, as well as large finite clusters up to a few hundred atoms in size. The low-scaling RPA energies agree with the canonical reference with mean absolute errors below 0.025~meV per electron for total energies and below 1.30~meV for atomization energies. The computational performance is evaluated on one-, two-, and three-dimensional finite model systems of more than 1000 atoms using triple-$ζ$ quality basis sets, confirming the expected $\mathcal{O}(N^3)$ scaling in all cases. Strong scaling is demonstrated up to $\sim$50,000 CPU cores, and GPU acceleration is assessed on a state-of-the-art exascale supercomputer. Using non-periodic bilayer models of the covalent organic framework COF-1, we provide low-scaling RPA reference energies for interlayer interactions and stacking energetics against which dispersion-corrected density functional theory methods are assessed.
 
-Summary: Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$.
+Summary: Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms.
 
 ## Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium
 URL: https://arxiv.org/abs/2612.30632v1
@@ -340,13 +340,13 @@ Altermagnetism offers a route to spin-polarized electronic states in compensated
 
 Summary: Here, we investigate orbital-order-driven altermagnetism across two-dimensional honeycomb magnets spanning $d^1$-$d^7$ electronic configurations, excluding $d^3$ and $d^6$.
 
-## DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion
-URL: https://arxiv.org/abs/2612.41067v1
-Page: /papers/2612-41067/index.md
+## Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density
+URL: https://arxiv.org/abs/2612.34325v1
+Page: /papers/2612-34325/index.md
 
-De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.
+Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers $C=3$, 4 and 1 successively. The Fermiology evolution in the displacement-field and carrier-density spaces is determined. All three superconducting phases (SC$_1$$-$SC$_3$) are identified near the Lifshitz boundaries, and display distinct Fermi surfaces: single-pocket (SC$_1$), annular (SC$_2$) and three-pocket (SC$_3$), respectively. Energy calculations find that these supconducting phases favor chiral p-wave pairing, leading to the distinct topological superconducting (TSC) BdG Chern numbers $C_{\mathrm{BdG}}=1$, $0$ and $3$, respectively. A further analysis of the BdG pseudospin winding on the Fermi surfaces can interpret the TSC mechanism well. Our results provide a unified description of band evolution, Fermi-surface reconstruction, and TSC states in RTG, laying a foundation for further regulation of such system.
 
-Summary: Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment.
+Summary: Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers $C=3$, 4 and 1 successively.
 
 ## Electron scattering cross sections from acetonitrile (CH$_3$CN)
 URL: https://arxiv.org/abs/2612.30411v1
@@ -356,13 +356,13 @@ Total electron scattering cross sections for acetonitrile (CH$_3$CN) have been m
 
 Summary: Total electron scattering cross sections for acetonitrile (CH$_3$CN) have been measured for impact energies from 1.4 to 80 eV with a magnetically confined electron transmission beam apparatus, with random uncertainties within 5%.
 
-## Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density
-URL: https://arxiv.org/abs/2612.34325v1
-Page: /papers/2612-34325/index.md
+## DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion
+URL: https://arxiv.org/abs/2612.41067v1
+Page: /papers/2612-41067/index.md
 
-Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers $C=3$, 4 and 1 successively. The Fermiology evolution in the displacement-field and carrier-density spaces is determined. All three superconducting phases (SC$_1$$-$SC$_3$) are identified near the Lifshitz boundaries, and display distinct Fermi surfaces: single-pocket (SC$_1$), annular (SC$_2$) and three-pocket (SC$_3$), respectively. Energy calculations find that these supconducting phases favor chiral p-wave pairing, leading to the distinct topological superconducting (TSC) BdG Chern numbers $C_{\mathrm{BdG}}=1$, $0$ and $3$, respectively. A further analysis of the BdG pseudospin winding on the Fermi surfaces can interpret the TSC mechanism well. Our results provide a unified description of band evolution, Fermi-surface reconstruction, and TSC states in RTG, laying a foundation for further regulation of such system.
+De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.
 
-Summary: Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the $K$ and $K'$ valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers $C=3$, 4 and 1 successively.
+Summary: Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment.
 
 ## Quantum master equations for excitation energy transfer: the bath-state ansatz approach
 URL: https://arxiv.org/abs/2612.30521v1
@@ -604,14 +604,6 @@ Photoinduced ultrafast structural rearrangements in molecular systems remain dif
 
 Summary: These results establish time-resolved x-ray absorption spectroscopy as a powerful probe of ultrafast structural dynamics in molecular cations.
 
-## Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$
-URL: https://arxiv.org/abs/2612.38745v1
-Page: /papers/2612-38745/index.md
-
-The Mexican-hat potential energy surface (PES), a paradigmatic model for spontaneous symmetry breaking, governs fundamental physics across vast scales from the cosmological inflation to the emergence of Higgs and Goldstone bosons. In condensed matter physics, this energy landscape underpins macroscopic ordered states such as superfluidity, superconductivity, and Bose-Einstein condensation. The Mexican-hat PES has also been identified in two-dimensional (2D) ferroelectric $β$-$\mathrm{In_2Se_3}$. However, how does it dictate phase transition and ferroelectricity remain elusive. Here, we unveil an ultrafast disorder-to-order phase transition in 2D $β$-$\mathrm{In_2Se_3}$ driven by optical excitation. Characterized by azimuthal Goldstone and radial Higgs modes intrinsic to the PES, the initial state is an entropy-stabilized disordered phase with broken centrosymmetry. Upon excitation, the PES rapidly collapses into a single-well one, thereby restoring the centrosymmetry on a femtosecond timescale. Such a transformation provides a solid-state analog to electroweak symmetry restoration, mapping onto the early universe where the primordial thermal bath quenches the Higgs potential to reestablish continuous symmetry. Our work thus not only reveals a little-known phase transition in solid-state system but also provides insights into controlling 2D ferroelectrics from the perspective of Higgs and Goldstone physics.
-
-Summary: The Mexican-hat PES has also been identified in two-dimensional (2D) ferroelectric $β$-$\mathrm{In_2Se_3}$.
-
 ## Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions
 URL: https://arxiv.org/abs/2612.34822v1
 Page: /papers/2612-34822/index.md
@@ -619,6 +611,14 @@ Page: /papers/2612-34822/index.md
 We present a set of techniques to improve the performance of auxiliary field quantum Monte Carlo (AFQMC) for large molecular systems using trial states derived from coupled cluster singles and doubles (CCSD). By compressing the doubles amplitudes, we reduce the computational cost scaling from $O(N^5)$ to $O(N^4)$ per sample, where $N$ is the system size. Sampling the local energy contributions further reduces the computational cost, particularly for larger basis sets. Together, compression and sampling yield speedups approaching an order of magnitude and substantially reduce memory requirements. We also mitigate size-extensivity errors by combining a configuration interaction singles and doubles guiding wave function with a recently proposed perturbative energy estimator, making the approach more suitable for large systems. We demonstrate the accuracy of this black-box approach on the W4-17 thermochemical benchmark set, obtaining a root mean square error of 0.48 kcal/mol in atomization energies. We also characterize the empirical computational scaling using polyene dimers. Finally, we calculate the energy difference between two $\mathrm{C}_{60}$ isomers in a triple-$ζ$ basis, correlating 240 electrons in 1740 orbitals, to demonstrate the scalability of our approach.
 
 Summary: We present a set of techniques to improve the performance of auxiliary field quantum Monte Carlo (AFQMC) for large molecular systems using trial states derived from coupled cluster singles and doubles (CCSD).
+
+## Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$
+URL: https://arxiv.org/abs/2612.38745v1
+Page: /papers/2612-38745/index.md
+
+The Mexican-hat potential energy surface (PES), a paradigmatic model for spontaneous symmetry breaking, governs fundamental physics across vast scales from the cosmological inflation to the emergence of Higgs and Goldstone bosons. In condensed matter physics, this energy landscape underpins macroscopic ordered states such as superfluidity, superconductivity, and Bose-Einstein condensation. The Mexican-hat PES has also been identified in two-dimensional (2D) ferroelectric $β$-$\mathrm{In_2Se_3}$. However, how does it dictate phase transition and ferroelectricity remain elusive. Here, we unveil an ultrafast disorder-to-order phase transition in 2D $β$-$\mathrm{In_2Se_3}$ driven by optical excitation. Characterized by azimuthal Goldstone and radial Higgs modes intrinsic to the PES, the initial state is an entropy-stabilized disordered phase with broken centrosymmetry. Upon excitation, the PES rapidly collapses into a single-well one, thereby restoring the centrosymmetry on a femtosecond timescale. Such a transformation provides a solid-state analog to electroweak symmetry restoration, mapping onto the early universe where the primordial thermal bath quenches the Higgs potential to reestablish continuous symmetry. Our work thus not only reveals a little-known phase transition in solid-state system but also provides insights into controlling 2D ferroelectrics from the perspective of Higgs and Goldstone physics.
+
+Summary: The Mexican-hat PES has also been identified in two-dimensional (2D) ferroelectric $β$-$\mathrm{In_2Se_3}$.
 
 ## Local natural orbital coupled-cluster theory with gradients I: Analytical formalism and implementation
 URL: https://arxiv.org/abs/2612.29382v1
@@ -644,14 +644,6 @@ The pressure-induced $α$(hcp)$\rightarrowω\rightarrowβ$(bcc) sequence of zirc
 
 Summary: Here, we follow the local structure and bond-stretching dynamics of the Zr-Zr pairs across the whole sequence by Zr K-edge EXAFS, from 10 to 295 K at ambient pressure and from 2 to 50 GPa at 295 K in a neon-loaded diamond-anvil cell with nano-polycrystalline anvils.
 
-## Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn
-URL: https://arxiv.org/abs/2612.36487v1
-Page: /papers/2612-36487/index.md
-
-The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect. Electron doping at the Mn site effectively perturbs the kagome lattice symmetry in Mn$_3$Sn. Here, we utilize this effect to tailor AHE in Mn$_{3-x}$Co$_x$Sn single crystals. Pristine Mn$_3$Sn crystals exhibit anomalous Hall resistivity and additional Hall resistivity of about 2.35 and 1.95 $μΩ$ cm, respectively, at 290 K. Upon Co doping, an additional weak-ferromagnetic phase ($T_\mathrm{S1}\approx 210$ K) arises due to the canting of magnetic moments away from the kagome plane (toward $c$-axis). Most importantly, with minute Co doping (8%), anamolous Hall resistivity ($ρ^\mathrm{A}_{zx}$) is enhanced by 4 times near $T_\mathrm{S1}$. Such enhancement in AHE is attributed to enhancement of Dzyaloshinskii-Moriya interaction and octupolar ordering within the kagome plane, owing to local structural distortion through compressive strain upon Co doping. Our results encourage the exploration of other magnetic dopants and study magnetic-texture-driven transport phenomena in kagome antiferromagnets for spintronic applications.
-
-Summary: The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect.
-
 ## Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges
 URL: https://arxiv.org/abs/2612.36891v1
 Page: /papers/2612-36891/index.md
@@ -659,6 +651,14 @@ Page: /papers/2612-36891/index.md
 Accurately capturing long-range electrostatic interactions remains a persistent challenge for machine-learned interatomic potentials (MLIPs). We address this by augmenting the Graph Atomic Cluster Expansion (GRACE) architecture with an explicit long-range electrostatic contribution motivated by the connection between Born effective charges, dielectric screening, and the dipolar response of polar materials. The model represents the polarization through learned atom-centered contributions, from which Born effective charges are obtained by automatic differentiation and used as explicit training targets. The same learned quantities enter a reciprocal-space Ewald expression for the long-range energy. We evaluate the approach for solid and liquid NaCl, ZrO$_2$, H$_2$O, and the halide perovskite MAPbI$_3$. The explicit long-range model shows improved transferability to supercells substantially larger than those used for training, while short-range models exhibit a stronger degradation in accuracy. Including ab initio Born effective charges in the training data yields substantially more accurate Born effective charges than training the same long-range model on energies and forces alone. Finally, phonon calculations show that the increased effective range of a 2-layer GRACE model is insufficient to reproduce the nonanalytic longitudinal-optical and transverse-optical (LO-TO) splitting characteristic of polar materials near the Brillouin-zone center, whereas the explicit long-range model recovers this behavior. Phonons in polar materials, therefore, form an excellent test for long-range force fields.
 
 Summary: We evaluate the approach for solid and liquid NaCl, ZrO$_2$, H$_2$O, and the halide perovskite MAPbI$_3$.
+
+## Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn
+URL: https://arxiv.org/abs/2612.36487v1
+Page: /papers/2612-36487/index.md
+
+The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect. Electron doping at the Mn site effectively perturbs the kagome lattice symmetry in Mn$_3$Sn. Here, we utilize this effect to tailor AHE in Mn$_{3-x}$Co$_x$Sn single crystals. Pristine Mn$_3$Sn crystals exhibit anomalous Hall resistivity and additional Hall resistivity of about 2.35 and 1.95 $μΩ$ cm, respectively, at 290 K. Upon Co doping, an additional weak-ferromagnetic phase ($T_\mathrm{S1}\approx 210$ K) arises due to the canting of magnetic moments away from the kagome plane (toward $c$-axis). Most importantly, with minute Co doping (8%), anamolous Hall resistivity ($ρ^\mathrm{A}_{zx}$) is enhanced by 4 times near $T_\mathrm{S1}$. Such enhancement in AHE is attributed to enhancement of Dzyaloshinskii-Moriya interaction and octupolar ordering within the kagome plane, owing to local structural distortion through compressive strain upon Co doping. Our results encourage the exploration of other magnetic dopants and study magnetic-texture-driven transport phenomena in kagome antiferromagnets for spintronic applications.
+
+Summary: The interplay between topology and magnetism in Mn$_3$Sn leads to a complex magnetic phase diagram and emergent Hall responses, including the anomalous Hall effect (AHE) and topological Hall effect.
 
 ## Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks
 URL: https://arxiv.org/abs/2612.36021v1
@@ -684,14 +684,6 @@ Here, we report an intrinsic bistable memory effect in pristine single crystals 
 
 Summary: Here, we report an intrinsic bistable memory effect in pristine single crystals of the noncoplanar antiferromagnet MnTe$_2$.
 
-## Sevenfold symmetry in real and reciprocal space
-URL: https://arxiv.org/abs/2612.34819v1
-Page: /papers/2612-34819/index.md
-
-While fivefold symmetries have been extensively investigated in both real and reciprocal space, the exploration of sevenfold symmetry presents significantly greater challenges. Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method. In reciprocal space, the 7-fold diffractograms are mainly characterized by a central ring of 14 spots. Experimentally, the wide range of possible distortions in real space leads to unexpected variations in reciprocal space, which are clearly visible through temporal or spatial averaging. This general methodology applies to a broad range of structural studies, for industrial and scientific applications.
-
-Summary: Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method.
-
 ## Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins
 URL: https://arxiv.org/abs/2612.39471v1
 Page: /papers/2612-39471/index.md
@@ -699,6 +691,14 @@ Page: /papers/2612-39471/index.md
 Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations. Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions. This approach reduces traditionally intractable multi-dimensional integrals to efficient tensor contractions, enabling the first ab initio TCL4 simulation of a realistic multi-level molecular spin coupled to thousands of vibrational modes. Our model recovers the competition between one- and two-phonon spin dynamics without ad hoc regularisations, and predicts ground-state dephasing rates that are substantially slower and exhibit a different temperature dependence than previous estimates based on extensions of Fermi's golden rule. Furthermore, we demonstrate that population-coherence mixing occurs exclusively on ultrafast timescales, rigorously justifying the use of population-only models for the metastable dynamics of single-molecule magnets.
 
 Summary: Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions.
+
+## Sevenfold symmetry in real and reciprocal space
+URL: https://arxiv.org/abs/2612.34819v1
+Page: /papers/2612-34819/index.md
+
+While fivefold symmetries have been extensively investigated in both real and reciprocal space, the exploration of sevenfold symmetry presents significantly greater challenges. Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method. In reciprocal space, the 7-fold diffractograms are mainly characterized by a central ring of 14 spots. Experimentally, the wide range of possible distortions in real space leads to unexpected variations in reciprocal space, which are clearly visible through temporal or spatial averaging. This general methodology applies to a broad range of structural studies, for industrial and scientific applications.
+
+Summary: Here experimental and theoretical results are provided for the sevenfold rotational symmetry in 3D space, using a novel method to increase the spatial resolution and to compute the diffractogram, the S-Dirac method.
 
 ## Ferroelectric hysteresis measurements: the good, the bad, the ugly
 URL: https://arxiv.org/abs/2612.37576v1
@@ -724,14 +724,6 @@ Ultrashort light pulses can control material properties by redistributing angula
 
 Summary: Transient loop currents thus store angular momentum released by the spins and drive axial phonons, suggesting a route to ultrafast optical control of magnetism and chiral lattice motion in solids.
 
-## Ab initio learning of electronic ground states and responses
-URL: https://arxiv.org/abs/2612.34181v1
-Page: /papers/2612-34181/index.md
-
-Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the governing variational and perturbative equations, without requiring DFT- or DFPT-generated electronic-state labels. We show that INES captures ground-state and response physics across crystal structures and chemical compositions, generalizes to substantially larger systems, and enables systematic refinement toward first-principles accuracy. Across diverse materials, refinement yields a median relative polarizability error of approximately 0.2% with respect to DFPT. These capabilities establish a route toward scalable and transferable electronic-state models that combine rapid materials evaluation with controllable first-principles accuracy.
-
-Summary: Across diverse materials, refinement yields a median relative polarizability error of approximately 0.2% with respect to DFPT.
-
 ## Magnetic structure and switching in amorphous Sm$_{0.17}$Co$_{0.83}$/Tb$_{x}$Co$_{1-x}$ bilayer films
 URL: https://arxiv.org/abs/2612.36932v1
 Page: /papers/2612-36932/index.md
@@ -739,6 +731,14 @@ Page: /papers/2612-36932/index.md
 We investigate the magnetic properties of amorphous bilayers consisting of ferrimagnetic Tb$_x$Co$_{1-x}$ ($x=0.18$--$0.26$, thickness 5--20 nm), deposited on top of a 20 nm thick layer of ferromagnetic Sm$_{0.17}$Co$_{0.83}$, with uniaxial in-plane anisotropy. Magneto-optical Kerr effect measurements show that the bilayers have an effective uniaxial in-plane magnetic anisotropy below a critical TbCo layer thickness $D_{c}$ of around 6--8 nm, whereas above this thickness the TbCo layer exhibits perpendicular anisotropy. This value is more than double that of single TbCo films of the same composition, where $D_{c}$ is in the range 2--3~nm. Bilayers with perpendicular magnetic anisotropy components exhibit significantly different magnetic properties as compared to single TbCo films, giving access to a range of new coercive field and magnetic moment combinations. The remanent magnetization structure and magnetic switching behavior within the bilayers is studied using a combination of x-ray circular magnetic dichroism measurements and micromagnetic simulations. When the Tb content, $x$, is below the room temperature compensation point, $x_{\mathrm{comp}}\approx0.22$, the SmCo and TbCo net moments are in parallel alignment at the interface between the two layers. Above the TbCo compensation point, this alignment becomes antiparallel, due to the dominating Co-Co exchange interaction across the interface. The enhanced tunability introduced by the SmCo underlayer is relevant for potential applications.
 
 Summary: We investigate the magnetic properties of amorphous bilayers consisting of ferrimagnetic Tb$_x$Co$_{1-x}$ ($x=0.18$--$0.26$, thickness 5--20 nm), deposited on top of a 20 nm thick layer of ferromagnetic Sm$_{0.17}$Co$_{0.83}$, with uniaxial in-plane anisotropy.
+
+## Ab initio learning of electronic ground states and responses
+URL: https://arxiv.org/abs/2612.34181v1
+Page: /papers/2612-34181/index.md
+
+Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the governing variational and perturbative equations, without requiring DFT- or DFPT-generated electronic-state labels. We show that INES captures ground-state and response physics across crystal structures and chemical compositions, generalizes to substantially larger systems, and enables systematic refinement toward first-principles accuracy. Across diverse materials, refinement yields a median relative polarizability error of approximately 0.2% with respect to DFPT. These capabilities establish a route toward scalable and transferable electronic-state models that combine rapid materials evaluation with controllable first-principles accuracy.
+
+Summary: Across diverse materials, refinement yields a median relative polarizability error of approximately 0.2% with respect to DFPT.
 
 ## A machine-learned potential for charged defects in chalcogenide semiconductors
 URL: https://arxiv.org/abs/2612.29862v1
@@ -764,14 +764,6 @@ Aluminum nitride (AlN) buffer layers are used to enhance the superconducting pro
 
 Summary: Aluminum nitride (AlN) buffer layers are used to enhance the superconducting properties of niobium nitride (NbN) and niobium titanium nitride (NbTiN) thin films, with this improvement often attributed to the close lattice match between the (002) plane of wurtzite AlN and the (111) plane of the face-centered cubic superconducting nitrides.
 
-## Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
-URL: https://arxiv.org/abs/2612.37287v1
-Page: /papers/2612-37287/index.md
-
-Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull. Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull. After filtering the candidates for novelty against four major databases and recomputing all convex hulls with density functional theory, we found 485 novel binary and ternary structures that lie below the hull of known phases in chemical systems that have been searched for decades, on par with recent generative models despite fitting no parameters. This work provides a cheap, physically interpretable baseline for judging generative and machine-learned discovery and a physical intuition to crystal structure stability.
-
-Summary: Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull.
-
 ## Altermagnetic Canalization of Light
 URL: https://arxiv.org/abs/2612.36268v1
 Page: /papers/2612-36268/index.md
@@ -779,6 +771,14 @@ Page: /papers/2612-36268/index.md
 A waveguide confines light to its own real-space structure. Canalization lifts this spatial constraint by guiding light using momentum-space structure, where band geometry steers the beam, enabling light to be guided at any position in the bulk. Here we show that an altermagnetic photonic crystal exhibits \emph{altermagnetic canalization}, in which light of opposite helicities is canalized along two orthogonal directions. This helicity-contrasting canalization arises from an altermagnetic steep-flat band: (i) the band is steep along one direction, along which light propagates; (ii) it is nearly flat along the orthogonal direction, which suppresses transverse spreading, so that light is canalized; and (iii) altermagnetic symmetry rotates the steep-flat orientation by $90^\circ$ between opposite helicities --- the two helicities are thus canalized along orthogonal directions. Full-wave simulations of a gyromagnetic Lieb photonic crystal at microwave frequencies confirm both the altermagnetic steep-flat band and the altermagnetic canalization. As each helicity is canalized toward its own pair of edges, the transverse position and handedness of an excitation source can be extracted via a cross-strip readout, leading to pattern recognition and helicity-resolved imaging. Unbalancing the two bias fields further turns the crystal into a photonic ferrimagnet, in which only one helicity is canalized. These findings bring altermagnetic order into flat-band photonics and suggest $\mathcal{C}_4\mathcal{T}$ symmetry as a general route to helicity- and spin-contrasting canalization in other altermagnetic wave systems.
 
 Summary: This helicity-contrasting canalization arises from an altermagnetic steep-flat band: (i) the band is steep along one direction, along which light propagates; (ii) it is nearly flat along the orthogonal direction, which suppresses transverse spreading, so that light is canalized; and (iii) altermagnetic symmetry rotates the steep-flat orientation by $90^\circ$ between opposite helicities --- the two helicities are thus canalized along orthogonal directions.
+
+## Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
+URL: https://arxiv.org/abs/2612.37287v1
+Page: /papers/2612-37287/index.md
+
+Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull. Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull. After filtering the candidates for novelty against four major databases and recomputing all convex hulls with density functional theory, we found 485 novel binary and ternary structures that lie below the hull of known phases in chemical systems that have been searched for decades, on par with recent generative models despite fitting no parameters. This work provides a cheap, physically interpretable baseline for judging generative and machine-learned discovery and a physical intuition to crystal structure stability.
+
+Summary: Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull.
 
 ## Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
 URL: https://arxiv.org/abs/2612.35400v1
@@ -804,14 +804,6 @@ Chiral altermagnetism introduces crystal handedness as an additional degree of f
 
 Summary: Magnetic intercalated transition-metal dichalcogenides, T_{1/3}MX_{2}, offer a promising platform for realizing chiral altermagnetism.
 
-## Ultrahigh Gain ($β\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing
-URL: https://arxiv.org/abs/2612.36320v1
-Page: /papers/2612-36320/index.md
-
-We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \times 10^{-4}\,Ω\cdot\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100 \times 100\,μ\mathrm{m}^{2}$ emitters, the peak current gain ($β$) increases from 632 to 783. The base-emitter turn-on voltage ($V_{\mathrm{th}}$) is 3.1 V at a collector current density of $1\,\mathrm{A/cm}^{2}$. The open-emitter and open-base breakdown voltages are 1200 and 1006 V, respectively. A device with a $40 \times 40\,μ\mathrm{m}^{2}$ emitter achieves a differential specific on-resistance ($R_{\mathrm{on,sp}}$) of $0.85\,\mathrm{m}Ω\cdot\mathrm{cm}^{2}$. Combining this value with the open-emitter breakdown voltage yields a Baliga figure of merit (BFOM) of $1.7\,\mathrm{GW/cm}^{2}$. At 423 K, $V_{\mathrm{th}}$ remains above 2.5 V and the peak $β$ exceeds 200. These results demonstrate kilovolt-class blocking and high current gain in normally off vertical GaN HBTs without a gate dielectric.
-
-Summary: Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination.
-
 ## Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response
 URL: https://arxiv.org/abs/2612.34393v1
 Page: /papers/2612-34393/index.md
@@ -819,6 +811,14 @@ Page: /papers/2612-34393/index.md
 Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an equivariant framework that learns the Kohn--Sham potential through atom-centered multipole expansions and charge-conserving long-range electrostatics. We show that this formulation eliminates error amplification due to an ill-conditioned overlap matrix, providing a principled route to spectrally stable electronic structure learning. Trained exclusively on small-cell plane-wave calculations, DeePTB-V transfers across electronic basis sets without retraining, reproduces relativistic topological surface states in $\mathrm{Bi_2Se_3}$, and resolves sub-meV moiré flat bands in 2,382-atom twisted bilayer $\mathrm{MoS_2}$. Furthermore, analytic differentiation of the statically learned potential yields accurate electron--phonon couplings and Eliashberg spectra without derivative training labels.
 
 Summary: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases.
+
+## Ultrahigh Gain ($β\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing
+URL: https://arxiv.org/abs/2612.36320v1
+Page: /papers/2612-36320/index.md
+
+We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \times 10^{-4}\,Ω\cdot\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100 \times 100\,μ\mathrm{m}^{2}$ emitters, the peak current gain ($β$) increases from 632 to 783. The base-emitter turn-on voltage ($V_{\mathrm{th}}$) is 3.1 V at a collector current density of $1\,\mathrm{A/cm}^{2}$. The open-emitter and open-base breakdown voltages are 1200 and 1006 V, respectively. A device with a $40 \times 40\,μ\mathrm{m}^{2}$ emitter achieves a differential specific on-resistance ($R_{\mathrm{on,sp}}$) of $0.85\,\mathrm{m}Ω\cdot\mathrm{cm}^{2}$. Combining this value with the open-emitter breakdown voltage yields a Baliga figure of merit (BFOM) of $1.7\,\mathrm{GW/cm}^{2}$. At 423 K, $V_{\mathrm{th}}$ remains above 2.5 V and the peak $β$ exceeds 200. These results demonstrate kilovolt-class blocking and high current gain in normally off vertical GaN HBTs without a gate dielectric.
+
+Summary: Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination.
 
 ## Deterministic multiferroics via Higgs-like trilinear coupling
 URL: https://arxiv.org/abs/2612.37180v1
@@ -844,13 +844,13 @@ Weak single-ion anisotropy can stabilize a finite-temperature transition in a tw
 
 Summary: Binder cumulants and susceptibility scaling identify an easy-axis Ising transition for all studied $D<0$, while helicity-modulus measurements and algebraically decaying spin correlations support an easy-plane Berezinskii-Kosterlitz-Thouless transition for all studied $D>0$.
 
-## Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier
-URL: https://arxiv.org/abs/2612.38855v1
-Page: /papers/2612-38855/index.md
+## Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity
+URL: https://arxiv.org/abs/2612.34567v1
+Page: /papers/2612-34567/index.md
 
-This work investigates, for the first time, the feasibility of employing quantum dots $(QDs)$ as the active medium in photonic phase shifters. The electrorefraction effect in $InAs/In(Ga)As$ $QDs$ using non-intentionally doped $(NID)$ and p-doped barriers was investigated to compare their performance for photonic phase shifters. The study indicates that the combination of the quantum-confined Stark effect $(QCSE)$ and carrier depletion effects in the sample with p-doped barriers resulted in $2.2\times \: - \: 6.8\times$ increase in the effective index change $(Δn_{eff})$ in the low-absorption spectral region of the O-band, from $21 \: ^\circ\mathrm{C}$ to $100 \: ^\circ\mathrm{C}$, when compared to the sample with $NID$ barriers. The maximum $Δn_{eff}$ is $\sim 1.7 \times 10^{-4}$. The stacks were further compared using the figure of merit, $FoM = \mid Δn_{eff} \mid \cdot κ^{-1}(10 \: V)$, defined as the ratio of $Δn_{eff}$ for a $9 \: V$ reverse bias voltage swing to the extinction coefficient at $10 \: V$ reverse bias voltage $κ(10 \: V)$. The sample with p-doped barriers demonstrated more than $2.2\times$ increase in the $FoM$ at wavelengths above $1340 \: nm$ at $21 \: ^\circ\mathrm{C}$, $50 \: ^\circ\mathrm{C}$, $75 \: ^\circ\mathrm{C}$, and $100 \: ^\circ\mathrm{C}$ when compared to the sample with $NID$ barriers.
+First-principles simulations of multiquantum infrared (IR) spectra in crystalline solids remain challenging: double-harmonic treatments miss overtones and combination bands, Brillouin-zone-sampled one-loop Green's-function approaches place two-phonon satellites at unshifted sums of fundamentals while omitting three-quantum excitations, and variational $Γ$-point configuration-interaction schemes scale combinatorially with the number of coupled modes. We develop a periodic second-order vibrational perturbation theory (VPT2) formulation for multiquantum IR spectra within the local ($Γ$-point) approximation. Working in the multimode harmonic Fock space up to three-quantum excitations on a three-mode quartic force field, the method evaluates state-specific second-order energies and perturbed transition dipoles on the fly, filtering near-singular couplings through deperturbation (DVPT2) or restoring them variationally via quasi-degenerate perturbation theory (VQDPT2). A diagrammatic comparison with many-body Green's-function theory shows that DVPT2 incorporates the two-phonon vertex ladder responsible for intrinsic overtone and combination shifts and the two-loop sunset and iterated-cubic channels that give three-quantum transitions mechanical IR intensity. The framework targets weakly dispersive vibrations (e.g., intramolecular modes in molecular crystals and X--H stretches in hydrous minerals) whose large on-site anharmonicity detaches multiquantum excitations from the multiphonon continuum as sharp bound states (biphonons). Benchmarks against low-temperature experiments on brucite Mg(OH)$_2$ and crystalline N$_2$O show quantitative accuracy for bound two- and three-quantum band positions and Darling--Dennison intensity redistribution, and capture the full multiphonon progression of solid N$_2$O across three orders of magnitude in intensity.
 
-Summary: The study indicates that the combination of the quantum-confined Stark effect $(QCSE)$ and carrier depletion effects in the sample with p-doped barriers resulted in $2.2\times \: - \: 6.8\times$ increase in the effective index change $(Δn_{eff})$ in the low-absorption spectral region of the O-band, from $21 \: ^\circ\mathrm{C}$ to $100 \: ^\circ\mathrm{C}$, when compared to the sample with $NID$ barriers.
+Summary: We develop a periodic second-order vibrational perturbation theory (VPT2) formulation for multiquantum IR spectra within the local ($Γ$-point) approximation.
 
 ## Compressed coupled-cluster representation for antisymmetric functions
 URL: https://arxiv.org/abs/2612.35506v1
@@ -884,13 +884,13 @@ A Dirac spinor has eight real degrees of freedom at each point in space, but how
 
 Summary: The single-tree representations were faster in 51 of 53 comparisons and used less peak memory in all 53, while the Dirac--Hestenes form also allowed us to trace a local reversal of the spin density in HgH$^{77+}$ to the geometry of the small component.
 
-## Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity
-URL: https://arxiv.org/abs/2612.34567v1
-Page: /papers/2612-34567/index.md
+## Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier
+URL: https://arxiv.org/abs/2612.38855v1
+Page: /papers/2612-38855/index.md
 
-First-principles simulations of multiquantum infrared (IR) spectra in crystalline solids remain challenging: double-harmonic treatments miss overtones and combination bands, Brillouin-zone-sampled one-loop Green's-function approaches place two-phonon satellites at unshifted sums of fundamentals while omitting three-quantum excitations, and variational $Γ$-point configuration-interaction schemes scale combinatorially with the number of coupled modes. We develop a periodic second-order vibrational perturbation theory (VPT2) formulation for multiquantum IR spectra within the local ($Γ$-point) approximation. Working in the multimode harmonic Fock space up to three-quantum excitations on a three-mode quartic force field, the method evaluates state-specific second-order energies and perturbed transition dipoles on the fly, filtering near-singular couplings through deperturbation (DVPT2) or restoring them variationally via quasi-degenerate perturbation theory (VQDPT2). A diagrammatic comparison with many-body Green's-function theory shows that DVPT2 incorporates the two-phonon vertex ladder responsible for intrinsic overtone and combination shifts and the two-loop sunset and iterated-cubic channels that give three-quantum transitions mechanical IR intensity. The framework targets weakly dispersive vibrations (e.g., intramolecular modes in molecular crystals and X--H stretches in hydrous minerals) whose large on-site anharmonicity detaches multiquantum excitations from the multiphonon continuum as sharp bound states (biphonons). Benchmarks against low-temperature experiments on brucite Mg(OH)$_2$ and crystalline N$_2$O show quantitative accuracy for bound two- and three-quantum band positions and Darling--Dennison intensity redistribution, and capture the full multiphonon progression of solid N$_2$O across three orders of magnitude in intensity.
+This work investigates, for the first time, the feasibility of employing quantum dots $(QDs)$ as the active medium in photonic phase shifters. The electrorefraction effect in $InAs/In(Ga)As$ $QDs$ using non-intentionally doped $(NID)$ and p-doped barriers was investigated to compare their performance for photonic phase shifters. The study indicates that the combination of the quantum-confined Stark effect $(QCSE)$ and carrier depletion effects in the sample with p-doped barriers resulted in $2.2\times \: - \: 6.8\times$ increase in the effective index change $(Δn_{eff})$ in the low-absorption spectral region of the O-band, from $21 \: ^\circ\mathrm{C}$ to $100 \: ^\circ\mathrm{C}$, when compared to the sample with $NID$ barriers. The maximum $Δn_{eff}$ is $\sim 1.7 \times 10^{-4}$. The stacks were further compared using the figure of merit, $FoM = \mid Δn_{eff} \mid \cdot κ^{-1}(10 \: V)$, defined as the ratio of $Δn_{eff}$ for a $9 \: V$ reverse bias voltage swing to the extinction coefficient at $10 \: V$ reverse bias voltage $κ(10 \: V)$. The sample with p-doped barriers demonstrated more than $2.2\times$ increase in the $FoM$ at wavelengths above $1340 \: nm$ at $21 \: ^\circ\mathrm{C}$, $50 \: ^\circ\mathrm{C}$, $75 \: ^\circ\mathrm{C}$, and $100 \: ^\circ\mathrm{C}$ when compared to the sample with $NID$ barriers.
 
-Summary: We develop a periodic second-order vibrational perturbation theory (VPT2) formulation for multiquantum IR spectra within the local ($Γ$-point) approximation.
+Summary: The study indicates that the combination of the quantum-confined Stark effect $(QCSE)$ and carrier depletion effects in the sample with p-doped barriers resulted in $2.2\times \: - \: 6.8\times$ increase in the effective index change $(Δn_{eff})$ in the low-absorption spectral region of the O-band, from $21 \: ^\circ\mathrm{C}$ to $100 \: ^\circ\mathrm{C}$, when compared to the sample with $NID$ barriers.
 
 ## Topological band crossings across the Curie transition in the kagome Weyl semimetal Co3Sn2S2
 URL: https://arxiv.org/abs/2612.34524v1

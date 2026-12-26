@@ -4,7 +4,7 @@
 - Authors: Yuan Yin, Xiaoyao Shen, Hua Yang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3223
+- Rank: #33 · Score: 0.3186
 - Topics: Catalysis, Solar/PV, Superconductors
 
 ## Abstract

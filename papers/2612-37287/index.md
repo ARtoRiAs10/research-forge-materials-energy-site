@@ -4,7 +4,7 @@
 - Authors: Ye Wen, Daniel Schwalbe-Koda
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #45 · Score: 0.3131
+- Rank: #45 · Score: 0.3095
 - Topics: Thermal Materials
 
 ## Abstract
