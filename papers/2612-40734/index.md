@@ -4,7 +4,7 @@
 - Authors: Asier Zabalo, Fernando Gómez-Ortiz, Eric Bousquet
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3253
+- Rank: #24 · Score: 0.3216
 - Topics: Batteries
 
 ## Abstract

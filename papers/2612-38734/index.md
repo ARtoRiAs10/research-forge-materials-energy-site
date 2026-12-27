@@ -4,7 +4,7 @@
 - Authors: Lukas Wittmann
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3865
+- Rank: #6 · Score: 0.3828
 - Topics: Superconductors, Composites
 
 ## Abstract

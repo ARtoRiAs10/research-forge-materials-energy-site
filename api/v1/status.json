@@ -1,7 +1,7 @@
 {
   "domain": "materials-energy",
-  "generated_at": "2026-12-26T14:24:34.014681+00:00",
-  "updated": "2026-12-26",
+  "generated_at": "2026-12-27T14:43:54.032826+00:00",
+  "updated": "2026-12-27",
   "week": "2026-W52",
   "counts": {
     "papers": 287,
@@ -14,8 +14,8 @@
     "domain": "materials-energy",
     "cadence": "daily",
     "week": "2026-W52",
-    "run_id": "materials-energy-2026-W52-20261226T142203-1b0442",
-    "started_at": "2026-12-26T14:22:03.657558+00:00",
+    "run_id": "materials-energy-2026-W52-20261227T144351-3198e0",
+    "started_at": "2026-12-27T14:43:51.731304+00:00",
     "finished_at": null,
     "since": null,
     "papers_new": 0,

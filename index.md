@@ -6,11 +6,11 @@ Week: 2026-W52 · Papers: 287 · Prototypes: 10 · Topics: 7
 
 ## Top picks
 
-- [1. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.414
-- [2. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.408
-- [3. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.403
-- [4. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.392
-- [5. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.391
+- [1. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.410
+- [2. Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.404
+- [3. Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.399
+- [4. What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.388
+- [5. A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.388
 
 ## Pages
 

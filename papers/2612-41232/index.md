@@ -4,7 +4,7 @@
 - Authors: Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3164
+- Rank: #36 · Score: 0.3127
 - Topics: Thermal Materials, ML Interatomic Potentials, Superconductors
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Hengtai Zheng, David Manolopoulos, Michele Ceriotti
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3154
+- Rank: #37 · Score: 0.3118
 - Topics: Composites, ML Interatomic Potentials
 
 ## Abstract

@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "paper_ids": [
         "2612.40667",
         "2612.30567",
@@ -27,15 +27,15 @@
         "2612.33718",
         "2612.40736",
         "2612.39362",
-        "2612.40280",
         "2612.39368",
+        "2612.40280",
         "2612.40734",
         "2612.38605",
         "2612.41062",
         "2612.35451",
         "2612.35441",
-        "2612.38284",
         "2612.34325",
+        "2612.38284",
         "2612.41067",
         "2612.38666",
         "2612.38567",
@@ -62,7 +62,7 @@
           "paper_id": "2612.40667",
           "rank": 1,
           "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
-          "score": 0.413645,
+          "score": 0.409939,
           "topics": [
             "ml-interatomic-potentials"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.30567",
           "rank": 2,
           "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
-          "score": 0.407698,
+          "score": 0.404319,
           "topics": [
             "batteries"
           ],
@@ -82,7 +82,7 @@
           "paper_id": "2612.33792",
           "rank": 3,
           "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
-          "score": 0.402985,
+          "score": 0.399447,
           "topics": [
             "ml-interatomic-potentials",
             "batteries"
