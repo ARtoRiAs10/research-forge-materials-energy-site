@@ -4,7 +4,7 @@
 - Authors: Thomas S. Nielsen, Chakradhar Sahoo, Zhihao Jiang, Kenji Watanabe, Takashi Taniguchi, Alfred J. H. Jones, Søren Ulstrup
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3273
+- Rank: #21 · Score: 0.3236
 - Topics: Composites
 
 ## Abstract

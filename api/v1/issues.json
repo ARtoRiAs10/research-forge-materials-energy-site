@@ -2,6 +2,120 @@
   "domain": "materials-energy",
   "issues": [
     {
+      "week": "2026-W53",
+      "title": "Weekly Letter — 2026-W53",
+      "date": "2026-12-28",
+      "paper_ids": [
+        "2612.40667",
+        "2612.30567",
+        "2612.33792",
+        "2612.37047",
+        "2612.33914",
+        "2612.38734",
+        "2612.39074",
+        "2612.40647",
+        "2612.30509",
+        "2612.39749",
+        "2612.34133",
+        "2612.37058",
+        "2612.39644",
+        "2612.30432",
+        "2612.40808",
+        "2612.38903",
+        "2612.40482",
+        "2612.35517",
+        "2612.33718",
+        "2612.39362",
+        "2612.40736",
+        "2612.39368",
+        "2612.40280",
+        "2612.40734",
+        "2612.38605",
+        "2612.35451",
+        "2612.41062",
+        "2612.35441",
+        "2612.34325",
+        "2612.38284",
+        "2612.41067",
+        "2612.38666",
+        "2612.38567",
+        "2612.38492",
+        "2612.35321",
+        "2612.41232",
+        "2612.37703",
+        "2612.30477",
+        "2612.38909",
+        "2612.33916",
+        "2612.38745",
+        "2612.36487",
+        "2612.34819",
+        "2612.34181",
+        "2612.37287",
+        "2612.36320",
+        "2612.34567",
+        "2612.38855",
+        "2612.29931",
+        "2612.34440"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2612.40667",
+          "rank": 1,
+          "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
+          "score": 0.40629,
+          "topics": [
+            "ml-interatomic-potentials"
+          ],
+          "one_line": "On $α$-brass, the calculated elastic moduli reproduce the measured composition and temperature trends for 0-30 at.% Zn between 5 and 300 K, and agree with zero-temperature reference values for ordered"
+        },
+        {
+          "paper_id": "2612.30567",
+          "rank": 2,
+          "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
+          "score": 0.400993,
+          "topics": [
+            "batteries"
+          ],
+          "one_line": "Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals."
+        },
+        {
+          "paper_id": "2612.33792",
+          "rank": 3,
+          "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
+          "score": 0.395963,
+          "topics": [
+            "ml-interatomic-potentials",
+            "batteries"
+          ],
+          "one_line": "We analyze multi-nanosecond simulations with machine-learned interatomic potentials of near first-principles accuracy for aqueous KOH at six concentrations (0.56-17.89 M, 333 K) and an AEM at six hydr"
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "ml-interatomic-potentials",
+          "count": 19
+        },
+        {
+          "topic": "composites",
+          "count": 18
+        },
+        {
+          "topic": "superconductors",
+          "count": 15
+        },
+        {
+          "topic": "batteries",
+          "count": 10
+        },
+        {
+          "topic": "thermal-materials",
+          "count": 10
+        }
+      ],
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (19), composites (18), superconductors (15), batteries (10), thermal-materials (10).",
+      "issue_number": 1
+    },
+    {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-27",

@@ -33,17 +33,17 @@
         "cond-mat.mtrl-sci",
         "physics.comp-ph"
       ],
-      "score": 0.409939,
+      "score": 0.40629,
       "rank": 1,
-      "week": "2026-W52",
-      "score_explanation": "score=0.4099: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Computer Physics Communications); code_data=0.105 (code=True, datasets=0); domain_relevance=0.066 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.4063: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Computer Physics Communications); code_data=0.105 (code=True, datasets=0); domain_relevance=0.066 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -588,17 +588,17 @@
         "cond-mat.str-el",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.404319,
+      "score": 0.400993,
       "rank": 2,
-      "week": "2026-W52",
-      "score_explanation": "score=0.4043: recency=0.218 (age 9d, half-life 45d); citation_velocity=0.150 (108.0 cites/yr, 27 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Nature Physics 19, 92-98 (2023)); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.4010: recency=0.214 (age 10d, half-life 45d); citation_velocity=0.150 (108.0 cites/yr, 27 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Nature Physics 19, 92-98 (2023)); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8705505632961241,
+          "raw": 0.8572439828530728,
           "weight": 0.25,
-          "contribution": 0.21763764082403103,
-          "explanation": "age 9d, half-life 45d"
+          "contribution": 0.2143109957132682,
+          "explanation": "age 10d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -980,17 +980,17 @@
       "categories": [
         "physics.chem-ph"
       ],
-      "score": 0.399447,
+      "score": 0.395963,
       "rank": 3,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3994: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.067 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3960: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.067 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1225,17 +1225,17 @@
         "cond-mat.mtrl-sci",
         "physics.comp-ph"
       ],
-      "score": 0.388093,
+      "score": 0.384555,
       "rank": 4,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3881: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.052 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3846: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.052 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1466,17 +1466,17 @@
         "math.OC",
         "physics.chem-ph"
       ],
-      "score": 0.387529,
+      "score": 0.384045,
       "rank": 5,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3875: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.055 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3840: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.055 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2051,17 +2051,17 @@
         "cond-mat.mtrl-sci",
         "physics.comp-ph"
       ],
-      "score": 0.382813,
+      "score": 0.37922,
       "rank": 6,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3828: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.043 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3792: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.043 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2288,17 +2288,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.373258,
+      "score": 0.369665,
       "rank": 7,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3733: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.033 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3697: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.033 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2535,17 +2535,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.373158,
+      "score": 0.369509,
       "rank": 8,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3732: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.089 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3695: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.089 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2779,17 +2779,17 @@
         "physics.chem-ph",
         "quant-ph"
       ],
-      "score": 0.370306,
+      "score": 0.36698,
       "rank": 9,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3703: recency=0.218 (age 9d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3670: recency=0.214 (age 10d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8705505632961241,
+          "raw": 0.8572439828530728,
           "weight": 0.25,
-          "contribution": 0.21763764082403103,
-          "explanation": "age 9d, half-life 45d"
+          "contribution": 0.2143109957132682,
+          "explanation": "age 10d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2933,17 +2933,17 @@
         "cs.AI",
         "physics.chem-ph"
       ],
-      "score": 0.36553,
+      "score": 0.361937,
       "rank": 10,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3655: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.025 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3619: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.025 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3168,17 +3168,17 @@
         "cs.MS",
         "physics.comp-ph"
       ],
-      "score": 0.361508,
+      "score": 0.358024,
       "rank": 11,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3615: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.029 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3580: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.029 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3315,17 +3315,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.351692,
+      "score": 0.348153,
       "rank": 12,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3517: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.075 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3482: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.075 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3790,17 +3790,17 @@
         "cond-mat.mtrl-sci",
         "physics.chem-ph"
       ],
-      "score": 0.34584,
+      "score": 0.342247,
       "rank": 13,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3458: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.012 (8.0 cites/yr, 2 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Anal. Chem. 98, no. 4 (2026) 2692-2700); code_data=0.045 (code=False, datasets=1); domain_relevance=0.054 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3422: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.012 (8.0 cites/yr, 2 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Anal. Chem. 98, no. 4 (2026) 2692-2700); code_data=0.045 (code=False, datasets=1); domain_relevance=0.054 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4028,17 +4028,17 @@
         "physics.chem-ph",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.338824,
+      "score": 0.335498,
       "rank": 14,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3388: recency=0.218 (age 9d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.076 (3 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3355: recency=0.214 (age 10d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.076 (3 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8705505632961241,
+          "raw": 0.8572439828530728,
           "weight": 0.25,
-          "contribution": 0.21763764082403103,
-          "explanation": "age 9d, half-life 45d"
+          "contribution": 0.2143109957132682,
+          "explanation": "age 10d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4426,17 +4426,17 @@
         "cond-mat.mtrl-sci",
         "physics.optics"
       ],
-      "score": 0.337571,
+      "score": 0.333922,
       "rank": 15,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3376: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.054 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3339: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.054 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4577,17 +4577,17 @@
         "math-ph",
         "physics.bio-ph"
       ],
-      "score": 0.333084,
+      "score": 0.329491,
       "rank": 16,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3331: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.053 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3295: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.053 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4978,17 +4978,17 @@
         "cond-mat.mtrl-sci",
         "math.AC"
       ],
-      "score": 0.332176,
+      "score": 0.328527,
       "rank": 17,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3322: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.048 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3285: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.048 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5338,17 +5338,17 @@
         "cond-mat.str-el",
         "physics.comp-ph"
       ],
-      "score": 0.331568,
+      "score": 0.328084,
       "rank": 18,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3316: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.059 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3281: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.059 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5801,17 +5801,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.32756,
+      "score": 0.32413,
       "rank": 19,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3276: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.070 (3 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3241: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.070 (3 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -6499,333 +6499,6 @@
       "prototype": null
     },
     {
-      "id": "2612.40736",
-      "slug": "2612-40736",
-      "title": "Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors",
-      "authors": [
-        "Thomas S. Nielsen",
-        "Chakradhar Sahoo",
-        "Zhihao Jiang",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Alfred J. H. Jones",
-        "Søren Ulstrup"
-      ],
-      "abstract": "Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models. Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions. Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield. We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV. Our results provide an overview of ARPES band parameters across TMD bilayers with different stacking and twist angle configurations, enabling further optimization and selection of heterostructures for accessing moiré physics of TMD superlattices.",
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40736v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40736v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.40736v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [
-        "MATH"
-      ],
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "score": 0.327277,
-      "rank": 20,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3273: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.044 (0 keyword hits, embedding similarity to 11 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9548416039104165,
-          "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.3,
-          "weight": 0.15,
-          "contribution": 0.045,
-          "explanation": "code=False, datasets=1"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.17426788135689228,
-          "weight": 0.25,
-          "contribution": 0.04356697033922307,
-          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.40736",
-        "problem": "Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions.",
-        "method": "Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield.",
-        "key_result": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
-        "key_numbers": [
-          {
-            "value": 0.16,
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
-            "source_url": "https://arxiv.org/abs/2612.40736v1"
-          },
-          {
-            "value": 0.33,
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
-            "source_url": "https://arxiv.org/abs/2612.40736v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions."
-        ],
-        "datasets": [
-          "MATH"
-        ],
-        "equations": [
-          "\\mathrmΓ"
-        ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.40736v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-25T15:02:48.793354Z"
-      },
-      "topics": [
-        {
-          "id": "composites",
-          "name": "Composites",
-          "confidence": 0.2
-        }
-      ],
-      "primary_topic": {
-        "id": "composites",
-        "name": "Composites",
-        "confidence": 0.2
-      },
-      "buildability": {
-        "paper_id": "2612.40736",
-        "method_family": null,
-        "algorithm_steps": [
-          "Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models.",
-          "Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield.",
-          "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "dataset: MATH"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [
-          "MATH"
-        ],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
-        "application_potential": 4,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: practical cues: optimization",
-        "reported_results": [
-          {
-            "metric": "reported value",
-            "value": "0.16",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.40736v1",
-            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
-          },
-          {
-            "metric": "reported value",
-            "value": "0.33",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.40736v1",
-            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.40736v1"
-      },
-      "prototype": null
-    },
-    {
-      "id": "2612.30705",
-      "slug": "2612-30705",
-      "title": "Quantum kinetic theory for the ultrafast dynamics of superconductors",
-      "authors": [
-        "Yiming Pan",
-        "Fabio Caruso"
-      ],
-      "abstract": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors. The main result of this work is a set of coupled equations of motion that governs the dynamics of the electronic populations, the Cooper-pair amplitudes, and the superconducting order parameter. These equations are derived within the formalism of non-equilibrium Green's functions and rely on the Fan--Migdal and Born--Markov approximations. The framework generalizes the time-dependent Boltzmann equation to superconductors, seamlessly incorporating the ultrafast dynamics of Cooper pairs and the renormalization of the order parameter. We further discuss the application of this framework to nonlinear electron-phonon interactions. Earlier approaches to time-resolved superconductivity -- as, e.g., the time-dependent Bardeen-Cooper-Schrieffer equations and the time-dependent Ginzburg--Landau model -- are recovered as limiting cases. Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30705v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30705v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.30705v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "cond-mat.supr-con",
-        "cond-mat.mtrl-sci",
-        "cond-mat.str-el"
-      ],
-      "score": 0.279262,
-      "rank": 20,
-      "week": "2026-W52",
-      "score_explanation": "score=0.2793: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.041 (1 keyword hits, embedding similarity to 11 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9548416039104165,
-          "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.16220484863656276,
-          "weight": 0.25,
-          "contribution": 0.04055121215914069,
-          "explanation": "1 keyword hits, embedding similarity to 11 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.30705",
-        "problem": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
-        "method": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
-        "key_result": "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
-        "key_numbers": [],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [],
-        "equations": [],
-        "claimed_novelty": "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
-        "confidence": 0.75,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.30705v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-21T14:39:01.828740Z"
-      },
-      "topics": [
-        {
-          "id": "superconductors",
-          "name": "Superconductors",
-          "confidence": 0.612
-        },
-        {
-          "id": "thermal-materials",
-          "name": "Thermal Materials",
-          "confidence": 0.229
-        }
-      ],
-      "primary_topic": {
-        "id": "superconductors",
-        "name": "Superconductors",
-        "confidence": 0.612
-      },
-      "buildability": {
-        "paper_id": "2612.30705",
-        "method_family": null,
-        "algorithm_steps": [
-          "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
-          "We further discuss the application of this framework to nonlinear electron-phonon interactions.",
-          "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field."
-        ],
-        "inputs": [
-          "paper abstract and metadata"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 5,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
-        "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: application, fast",
-        "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.30705v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.39362",
       "slug": "2612-39362",
       "title": "Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks",
@@ -6856,17 +6529,17 @@
       "categories": [
         "physics.chem-ph"
       ],
-      "score": 0.327265,
-      "rank": 21,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3273: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.047 (1 keyword hits, embedding similarity to 11 seeds)",
+      "score": 0.323672,
+      "rank": 20,
+      "week": "2026-W53",
+      "score_explanation": "score=0.3237: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.047 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -7058,6 +6731,333 @@
           }
         ],
         "source_url": "https://arxiv.org/abs/2612.39362v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.30705",
+      "slug": "2612-30705",
+      "title": "Quantum kinetic theory for the ultrafast dynamics of superconductors",
+      "authors": [
+        "Yiming Pan",
+        "Fabio Caruso"
+      ],
+      "abstract": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors. The main result of this work is a set of coupled equations of motion that governs the dynamics of the electronic populations, the Cooper-pair amplitudes, and the superconducting order parameter. These equations are derived within the formalism of non-equilibrium Green's functions and rely on the Fan--Migdal and Born--Markov approximations. The framework generalizes the time-dependent Boltzmann equation to superconductors, seamlessly incorporating the ultrafast dynamics of Cooper pairs and the renormalization of the order parameter. We further discuss the application of this framework to nonlinear electron-phonon interactions. Earlier approaches to time-resolved superconductivity -- as, e.g., the time-dependent Bardeen-Cooper-Schrieffer equations and the time-dependent Ginzburg--Landau model -- are recovered as limiting cases. Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30705v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30705v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.30705v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "score": 0.279262,
+      "rank": 20,
+      "week": "2026-W52",
+      "score_explanation": "score=0.2793: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.041 (1 keyword hits, embedding similarity to 11 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9548416039104165,
+          "weight": 0.25,
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.16220484863656276,
+          "weight": 0.25,
+          "contribution": 0.04055121215914069,
+          "explanation": "1 keyword hits, embedding similarity to 11 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.30705",
+        "problem": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
+        "method": "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
+        "key_result": "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
+        "key_numbers": [],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [],
+        "equations": [],
+        "claimed_novelty": "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field.",
+        "confidence": 0.75,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.30705v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-21T14:39:01.828740Z"
+      },
+      "topics": [
+        {
+          "id": "superconductors",
+          "name": "Superconductors",
+          "confidence": 0.612
+        },
+        {
+          "id": "thermal-materials",
+          "name": "Thermal Materials",
+          "confidence": 0.229
+        }
+      ],
+      "primary_topic": {
+        "id": "superconductors",
+        "name": "Superconductors",
+        "confidence": 0.612
+      },
+      "buildability": {
+        "paper_id": "2612.30705",
+        "method_family": null,
+        "algorithm_steps": [
+          "We introduce a quantum-kinetic framework for the ultrafast dynamics of phonon-mediated superconductors.",
+          "We further discuss the application of this framework to nonlinear electron-phonon interactions.",
+          "Overall, this formalism enables first-principles investigations of the modification of superconducting order on ultrafast timescales---as induced, e.g., by the interaction with a strong driving field."
+        ],
+        "inputs": [
+          "paper abstract and metadata"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 5,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
+        "application_potential": 3,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: application, fast",
+        "reported_results": [],
+        "source_url": "https://arxiv.org/abs/2612.30705v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.40736",
+      "slug": "2612-40736",
+      "title": "Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors",
+      "authors": [
+        "Thomas S. Nielsen",
+        "Chakradhar Sahoo",
+        "Zhihao Jiang",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Alfred J. H. Jones",
+        "Søren Ulstrup"
+      ],
+      "abstract": "Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models. Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions. Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield. We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV. Our results provide an overview of ARPES band parameters across TMD bilayers with different stacking and twist angle configurations, enabling further optimization and selection of heterostructures for accessing moiré physics of TMD superlattices.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40736v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40736v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.40736v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [
+        "MATH"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "score": 0.323629,
+      "rank": 21,
+      "week": "2026-W53",
+      "score_explanation": "score=0.3236: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.044 (0 keyword hits, embedding similarity to 11 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9402466140861618,
+          "weight": 0.25,
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.3,
+          "weight": 0.15,
+          "contribution": 0.045,
+          "explanation": "code=False, datasets=1"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.17426788135689228,
+          "weight": 0.25,
+          "contribution": 0.04356697033922307,
+          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.40736",
+        "problem": "Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions.",
+        "method": "Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield.",
+        "key_result": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
+        "key_numbers": [
+          {
+            "value": 0.16,
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
+            "source_url": "https://arxiv.org/abs/2612.40736v1"
+          },
+          {
+            "value": 0.33,
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV.",
+            "source_url": "https://arxiv.org/abs/2612.40736v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré bands in TMDs with ARPES is challenging due to the small energy scales of the interactions."
+        ],
+        "datasets": [
+          "MATH"
+        ],
+        "equations": [
+          "\\mathrmΓ"
+        ],
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40736v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-25T15:02:48.793354Z"
+      },
+      "topics": [
+        {
+          "id": "composites",
+          "name": "Composites",
+          "confidence": 0.2
+        }
+      ],
+      "primary_topic": {
+        "id": "composites",
+        "name": "Composites",
+        "confidence": 0.2
+      },
+      "buildability": {
+        "paper_id": "2612.40736",
+        "method_family": null,
+        "algorithm_steps": [
+          "Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models.",
+          "Here, we present ARPES measurements of TMD hetero- and homo-bilayers assembled via the dry-transfer technique and using polymer gel-assisted exfoliation to obtain single-layer flakes with high yield.",
+          "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "dataset: MATH"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [
+          "MATH"
+        ],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
+        "application_potential": 4,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: practical cues: optimization",
+        "reported_results": [
+          {
+            "metric": "reported value",
+            "value": "0.16",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.40736v1",
+            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
+          },
+          {
+            "metric": "reported value",
+            "value": "0.33",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.40736v1",
+            "context": "We quantify interlayer hybridization strengths from the $\\mathrmΓ$-valley bands as well as variations in intrinisic linewidths from 0.16 to 0.33 eV."
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40736v1"
       },
       "prototype": null
     },
@@ -7284,17 +7284,17 @@
       "categories": [
         "physics.chem-ph"
       ],
-      "score": 0.324827,
+      "score": 0.321234,
       "rank": 22,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3248: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.045 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3212: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.045 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -7660,17 +7660,17 @@
         "nucl-th",
         "physics.plasm-ph"
       ],
-      "score": 0.324799,
+      "score": 0.32115,
       "rank": 23,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3248: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3211: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -8131,17 +8131,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.321629,
+      "score": 0.31798,
       "rank": 24,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3216: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.038 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3180: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.038 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -8512,17 +8512,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.321525,
+      "score": 0.317932,
       "rank": 25,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3215: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.086 (3 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3179: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.086 (3 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -8790,6 +8790,406 @@
       "prototype": null
     },
     {
+      "id": "2612.35451",
+      "slug": "2612-35451",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "authors": [
+        "Eric Qu",
+        "Tobias Kreiman",
+        "Kelvin Lee",
+        "Atul Thakur",
+        "Yutong Bai",
+        "Aditi S. Krishnapriyan"
+      ],
+      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35451v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35451v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.35451v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "cs.LG",
+        "cond-mat.mtrl-sci",
+        "physics.chem-ph",
+        "physics.comp-ph",
+        "q-bio.BM"
+      ],
+      "score": 0.315305,
+      "rank": 26,
+      "week": "2026-W53",
+      "score_explanation": "score=0.3153: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.091 (2 keyword hits, embedding similarity to 11 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.8977865850653692,
+          "weight": 0.25,
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.3634348622236031,
+          "weight": 0.25,
+          "contribution": 0.09085871555590078,
+          "explanation": "2 keyword hits, embedding similarity to 11 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.35451",
+        "problem": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models.",
+        "method": "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale.",
+        "key_result": "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale.",
+        "key_numbers": [],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [],
+        "equations": [
+          "χ_0",
+          "χ_0",
+          "χ_0"
+        ],
+        "claimed_novelty": "As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task.",
+        "confidence": 0.75,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.35451v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-22T15:16:01.581772Z"
+      },
+      "topics": [
+        {
+          "id": "batteries",
+          "name": "Batteries",
+          "confidence": 0.231
+        },
+        {
+          "id": "catalysis",
+          "name": "Catalysis",
+          "confidence": 0.21
+        },
+        {
+          "id": "ml-interatomic-potentials",
+          "name": "ML Interatomic Potentials",
+          "confidence": 0.208
+        },
+        {
+          "id": "superconductors",
+          "name": "Superconductors",
+          "confidence": 0.2
+        }
+      ],
+      "primary_topic": {
+        "id": "batteries",
+        "name": "Batteries",
+        "confidence": 0.231
+      },
+      "buildability": {
+        "paper_id": "2612.35451",
+        "method_family": null,
+        "algorithm_steps": [
+          "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical pr",
+          "To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data.",
+          "We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across el",
+          "We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry.",
+          "We open-source our models at https://ask-berkeley.github.io/chi ."
+        ],
+        "inputs": [
+          "paper abstract and metadata"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 5,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
+        "application_potential": 3,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: efficient, design, deploy",
+        "reported_results": [],
+        "source_url": "https://arxiv.org/abs/2612.35451v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.30623",
+      "slug": "2612-30623",
+      "title": "Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition",
+      "authors": [
+        "Matej Fekete",
+        "Deborah Neuß",
+        "Marcus Hans",
+        "Ganesh Kumar Nayak",
+        "Zsolt Czigány",
+        "Fedor F. Klimashin",
+        "Soheil Karimi Aghda",
+        "Daniel Primetzhofer",
+        "Jochen M. Schneider"
+      ],
+      "abstract": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40. The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction. While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to 1300 °C, indicating an enhancement in thermal stability exceeding 400 °C due to oxygen incorporation. This tremendous stability enhancement is rationalized by predicted chemical-environment-dependent vacancy formation and diffusion migration energies. Correlating these predictions with spatially resolved compositional and structural analyses reveals that the markedly enhanced thermal stability of V0.24Al0.25O0.11N0.40, compared to V0.25Al0.25N0.50, originates from kinetically constrained decomposition, ultimately caused by the exceptionally large oxygen vacancy formation energy and the requirement for oxygen mobility to enable hexagonal B4 phase formation. While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertainty, unaffected by annealing up to 1300 °C, indicating retained mechanical stability.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30623v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.30623v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "score": 0.275407,
+      "rank": 26,
+      "week": "2026-W52",
+      "score_explanation": "score=0.2754: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (0 keyword hits, embedding similarity to 11 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9548416039104165,
+          "weight": 0.25,
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.14678724829437503,
+          "weight": 0.25,
+          "contribution": 0.03669681207359376,
+          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.30623",
+        "problem": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40.",
+        "method": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
+        "key_result": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40.",
+        "key_numbers": [
+          {
+            "value": "600",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          },
+          {
+            "value": "1300",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          },
+          {
+            "value": "30",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          },
+          {
+            "value": "900",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          },
+          {
+            "value": "1300",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          },
+          {
+            "value": "400",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
+            "source_url": "https://arxiv.org/abs/2612.30623v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertainty, unaffected by annealing up to 1300 °C, indicating retained mechanical stability."
+        ],
+        "datasets": [],
+        "equations": [],
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.30623v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-21T14:39:01.893822Z"
+      },
+      "topics": [
+        {
+          "id": "thermal-materials",
+          "name": "Thermal Materials",
+          "confidence": 0.259
+        }
+      ],
+      "primary_topic": {
+        "id": "thermal-materials",
+        "name": "Thermal Materials",
+        "confidence": 0.259
+      },
+      "buildability": {
+        "paper_id": "2612.30623",
+        "method_family": "property_predictor",
+        "algorithm_steps": [
+          "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
+          "This tremendous stability enhancement is rationalized by predicted chemical-environment-dependent vacancy formation and diffusion migration energies.",
+          "Correlating these predictions with spatially resolved compositional and structural analyses reveals that the markedly enhanced thermal stability of V0.24Al0.25O0.11N0.40, compared to V0.25Al0.25N0.50, originates from kin",
+          "While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertai"
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "toy/synthetic inputs per template property_predictor"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 3,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (property_predictor)",
+        "application_potential": 4,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (property_predictor); +1: practical cues: prediction",
+        "reported_results": [
+          {
+            "metric": "reported value",
+            "value": "600",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
+          },
+          {
+            "metric": "reported value",
+            "value": "1300",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
+          },
+          {
+            "metric": "reported value",
+            "value": "30",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
+          },
+          {
+            "metric": "reported value",
+            "value": "900",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
+          },
+          {
+            "metric": "reported value",
+            "value": "1300",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
+          },
+          {
+            "metric": "reported value",
+            "value": "400",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30623v1",
+            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.30623v1"
+      },
+      "prototype": null
+    },
+    {
       "id": "2612.41062",
       "slug": "2612-41062",
       "title": "Transport closures for charged porous materials",
@@ -8820,17 +9220,17 @@
         "physics.flu-dyn",
         "physics.geo-ph"
       ],
-      "score": 0.318945,
-      "rank": 26,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3189: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.080 (2 keyword hits, embedding similarity to 11 seeds)",
+      "score": 0.315296,
+      "rank": 27,
+      "week": "2026-W53",
+      "score_explanation": "score=0.3153: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.080 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -9247,406 +9647,6 @@
       }
     },
     {
-      "id": "2612.30623",
-      "slug": "2612-30623",
-      "title": "Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition",
-      "authors": [
-        "Matej Fekete",
-        "Deborah Neuß",
-        "Marcus Hans",
-        "Ganesh Kumar Nayak",
-        "Zsolt Czigány",
-        "Fedor F. Klimashin",
-        "Soheil Karimi Aghda",
-        "Daniel Primetzhofer",
-        "Jochen M. Schneider"
-      ],
-      "abstract": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40. The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction. While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to 1300 °C, indicating an enhancement in thermal stability exceeding 400 °C due to oxygen incorporation. This tremendous stability enhancement is rationalized by predicted chemical-environment-dependent vacancy formation and diffusion migration energies. Correlating these predictions with spatially resolved compositional and structural analyses reveals that the markedly enhanced thermal stability of V0.24Al0.25O0.11N0.40, compared to V0.25Al0.25N0.50, originates from kinetically constrained decomposition, ultimately caused by the exceptionally large oxygen vacancy formation energy and the requirement for oxygen mobility to enable hexagonal B4 phase formation. While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertainty, unaffected by annealing up to 1300 °C, indicating retained mechanical stability.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30623v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30623v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.30623v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "score": 0.275407,
-      "rank": 26,
-      "week": "2026-W52",
-      "score_explanation": "score=0.2754: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (0 keyword hits, embedding similarity to 11 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9548416039104165,
-          "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.14678724829437503,
-          "weight": 0.25,
-          "contribution": 0.03669681207359376,
-          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.30623",
-        "problem": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40.",
-        "method": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
-        "key_result": "To investigate the effect of oxygen incorporation, the thermal and mechanical stability of high power pulsed magnetron sputtered V0.25Al0.25N0.50 was compared with that of V0.24Al0.25O0.11N0.40.",
-        "key_numbers": [
-          {
-            "value": "600",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          },
-          {
-            "value": "1300",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          },
-          {
-            "value": "30",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          },
-          {
-            "value": "900",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          },
-          {
-            "value": "1300",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          },
-          {
-            "value": "400",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to",
-            "source_url": "https://arxiv.org/abs/2612.30623v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertainty, unaffected by annealing up to 1300 °C, indicating retained mechanical stability."
-        ],
-        "datasets": [],
-        "equations": [],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.30623v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-21T14:39:01.893822Z"
-      },
-      "topics": [
-        {
-          "id": "thermal-materials",
-          "name": "Thermal Materials",
-          "confidence": 0.259
-        }
-      ],
-      "primary_topic": {
-        "id": "thermal-materials",
-        "name": "Thermal Materials",
-        "confidence": 0.259
-      },
-      "buildability": {
-        "paper_id": "2612.30623",
-        "method_family": "property_predictor",
-        "algorithm_steps": [
-          "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction.",
-          "This tremendous stability enhancement is rationalized by predicted chemical-environment-dependent vacancy formation and diffusion migration energies.",
-          "Correlating these predictions with spatially resolved compositional and structural analyses reveals that the markedly enhanced thermal stability of V0.24Al0.25O0.11N0.40, compared to V0.25Al0.25N0.50, originates from kin",
-          "While the hardness of V0.25Al0.25N0.50 decreases substantially after annealing at 900 °C due to hexagonal B4 phase formation, the elastic modulus and hardness of V0.24Al0.25O0.11N0.40 remain, within experimental uncertai"
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "toy/synthetic inputs per template property_predictor"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 3,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (property_predictor)",
-        "application_potential": 4,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (property_predictor); +1: practical cues: prediction",
-        "reported_results": [
-          {
-            "metric": "reported value",
-            "value": "600",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
-          },
-          {
-            "metric": "reported value",
-            "value": "1300",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
-          },
-          {
-            "metric": "reported value",
-            "value": "30",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "The thermal stability limit after vacuum annealing between 600 and 1300 °C for 30 minutes was defined by the hexagonal B4 phase formation, as detected by selected area electron diffraction."
-          },
-          {
-            "metric": "reported value",
-            "value": "900",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
-          },
-          {
-            "metric": "reported value",
-            "value": "1300",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
-          },
-          {
-            "metric": "reported value",
-            "value": "400",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30623v1",
-            "context": "While hexagonal B4 phase formation occurred in V0.25Al0.25N0.50 after annealing at 900 °C, no evidence of hexagonal B4 phase formation was detected in V0.24Al0.25O0.11N0.40, even after annealing up to"
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.30623v1"
-      },
-      "prototype": null
-    },
-    {
-      "id": "2612.35451",
-      "slug": "2612-35451",
-      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-      "authors": [
-        "Eric Qu",
-        "Tobias Kreiman",
-        "Kelvin Lee",
-        "Atul Thakur",
-        "Yutong Bai",
-        "Aditi S. Krishnapriyan"
-      ],
-      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .",
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "url": "https://arxiv.org/abs/2612.35451v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.35451v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.35451v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "cs.LG",
-        "cond-mat.mtrl-sci",
-        "physics.chem-ph",
-        "physics.comp-ph",
-        "q-bio.BM"
-      ],
-      "score": 0.318789,
-      "rank": 27,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3188: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.091 (2 keyword hits, embedding similarity to 11 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9117224885582168,
-          "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.3634348622236031,
-          "weight": 0.25,
-          "contribution": 0.09085871555590078,
-          "explanation": "2 keyword hits, embedding similarity to 11 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.35451",
-        "problem": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models.",
-        "method": "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale.",
-        "key_result": "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale.",
-        "key_numbers": [],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [],
-        "equations": [
-          "χ_0",
-          "χ_0",
-          "χ_0"
-        ],
-        "claimed_novelty": "As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task.",
-        "confidence": 0.75,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.35451v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-22T15:16:01.581772Z"
-      },
-      "topics": [
-        {
-          "id": "batteries",
-          "name": "Batteries",
-          "confidence": 0.231
-        },
-        {
-          "id": "catalysis",
-          "name": "Catalysis",
-          "confidence": 0.21
-        },
-        {
-          "id": "ml-interatomic-potentials",
-          "name": "ML Interatomic Potentials",
-          "confidence": 0.208
-        },
-        {
-          "id": "superconductors",
-          "name": "Superconductors",
-          "confidence": 0.2
-        }
-      ],
-      "primary_topic": {
-        "id": "batteries",
-        "name": "Batteries",
-        "confidence": 0.231
-      },
-      "buildability": {
-        "paper_id": "2612.35451",
-        "method_family": null,
-        "algorithm_steps": [
-          "We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical pr",
-          "To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data.",
-          "We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across el",
-          "We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry.",
-          "We open-source our models at https://ask-berkeley.github.io/chi ."
-        ],
-        "inputs": [
-          "paper abstract and metadata"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 5,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
-        "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: efficient, design, deploy",
-        "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.35451v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.29713",
       "slug": "2612-29713",
       "title": "Dynamics of topological spin textures in disordered FeGe thin films",
@@ -9860,17 +9860,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.317713,
+      "score": 0.314229,
       "rank": 28,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3177: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.045 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3142: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.045 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -10148,17 +10148,17 @@
         "cond-mat.supr-con",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.316092,
+      "score": 0.312608,
       "rank": 29,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3161: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.043 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3126: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.043 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -10461,17 +10461,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.316005,
+      "score": 0.312412,
       "rank": 30,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3160: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.081 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3124: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.081 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -11077,17 +11077,17 @@
         "cs.AI",
         "cs.LG"
       ],
-      "score": 0.315762,
+      "score": 0.312113,
       "rank": 31,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3158: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.077 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3121: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.077 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -11447,17 +11447,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.315026,
+      "score": 0.311433,
       "rank": 32,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3150: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.035 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3114: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.035 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -11790,17 +11790,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.314952,
+      "score": 0.311359,
       "rank": 33,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3150: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.035 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3114: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.035 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -12182,17 +12182,17 @@
         "math-ph",
         "physics.comp-ph"
       ],
-      "score": 0.313668,
+      "score": 0.310075,
       "rank": 34,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3137: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3101: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -12474,17 +12474,17 @@
         "cond-mat.soft",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.313461,
+      "score": 0.309977,
       "rank": 35,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3135: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3100: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -12963,17 +12963,17 @@
         "cond-mat.mtrl-sci",
         "physics.optics"
       ],
-      "score": 0.312687,
+      "score": 0.309038,
       "rank": 36,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3127: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.074 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3090: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.074 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -13818,17 +13818,17 @@
       "categories": [
         "physics.chem-ph"
       ],
-      "score": 0.311817,
+      "score": 0.308279,
       "rank": 37,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3118: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.035 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3083: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.035 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -14589,23 +14589,41 @@
       "prototype": null
     },
     {
-      "id": "2612.38909",
-      "slug": "2612-38909",
-      "title": "Quantum Chemical Diagnostics for Reactive Atmospheric Intermediates",
+      "id": "2612.30477",
+      "slug": "2612-30477",
+      "title": "Thickness-Dependent Oxidation of 1T-TaS2",
       "authors": [
-        "Mitradip Das",
-        "Cangtao Yin",
-        "Markus Meuwly"
+        "Iaroslav Lutsyk",
+        "Maciej Rogala",
+        "Karol Szalowski",
+        "Pawel Krukowski",
+        "Michal Piskorski",
+        "Witold Kozlowski",
+        "Wojciech Rys",
+        "Dorota A. Kowalczyk",
+        "Johannes Binder",
+        "Andrzej Wysmolek",
+        "Yuji Kuwahara",
+        "Tomasz Sobol",
+        "Barbara Wolanin",
+        "Edyta Beyer",
+        "Magda Szczepanik",
+        "Anna Mandziak",
+        "Krzysztof Matlak",
+        "Sylwia Smarzewska",
+        "Martin Gmitra",
+        "Pawel J. Kowalczyk",
+        "Pawel Dabrowski"
       ],
-      "abstract": "Diagnostics to assess the single- or multi-reference character along entire reaction pathways are analyzed for four different Criegee Intermediates (CIs). The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character. Comparisons of CCSD(T) and CASPT2 reaction energetics show generally good agreement, although deviations occur for specific pathways and CASPT2 results depend on the choice of active space. These findings highlight the challenges of generating consistent high-level reference data across entire reaction pathways. For machine-learned PESs, the computational demands of MR methods and the difficulties of training neural networks directly on MR data motivate an alternative strategy: starting from an SR-based PES and incorporating MR effects through transfer learning. Overall, combining electronic-structure diagnostics with targeted MR calculations offers a practical approach to describing reactive PESs, employing SR methods wherever adequate and MR treatments where necessary.",
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.38909v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38909v1",
+      "abstract": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC. By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior. Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accompanied by localized modification of nearby graphene regions. In contrast, monolayer 1T-TaS2 exhibits a distinct oxidation response, characterized by long-term topographic stability, non-monotonic evolution of the surface potential, and the absence of comparable modification of adjacent graphene. We further demonstrate that scanning tunneling microscopy (STM) enables localized reduction of oxide coverage, providing a route for STM-based nanoscale surface modification, controlled thinning, and preparation of monolayer 1T-TaS2/graphene regions for probing substrate-induced effects. Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2. These findings clarify key aspects of the ambient stability of transition metal dichalcogenides (TMDCs) with charge density waves (CDWs) and suggest routes for controlled oxidation and local surface modification in TaS2-based heterostructures.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30477v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30477v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.38909v1",
+      "arxiv_id": "2612.30477v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
@@ -14614,19 +14632,19 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "physics.chem-ph"
+        "cond-mat.mtrl-sci"
       ],
-      "score": 0.310859,
+      "score": 0.307434,
       "rank": 38,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3109: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.042 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3074: recency=0.214 (age 10d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.060 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.8572439828530728,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.2143109957132682,
+          "explanation": "age 10d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -14658,17 +14676,17 @@
         },
         {
           "name": "domain_relevance",
-          "raw": 0.16985431508978682,
+          "raw": 0.23915964688067004,
           "weight": 0.25,
-          "contribution": 0.042463578772446706,
-          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
+          "contribution": 0.05978991172016751,
+          "explanation": "2 keyword hits, embedding similarity to 11 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.38909",
-        "problem": "These findings highlight the challenges of generating consistent high-level reference data across entire reaction pathways.",
-        "method": "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
-        "key_result": "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
+        "paper_id": "2612.30477",
+        "problem": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
+        "method": "Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2.",
+        "key_result": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
         "key_numbers": [],
         "assumptions": [
           "Not explicitly stated in the abstract."
@@ -14677,40 +14695,44 @@
           "Not explicitly stated in the abstract."
         ],
         "datasets": [],
-        "equations": [
-          "T_1",
-          "D_1",
-          "D_2"
-        ],
+        "equations": [],
         "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
         "confidence": 0.708,
         "unsupported_claims": [
           "claimed_novelty: little lexical support in abstract"
         ],
-        "source_url": "https://arxiv.org/abs/2612.38909v1",
+        "source_url": "https://arxiv.org/abs/2612.30477v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-24T15:03:19.987842Z"
+        "generated_at": "2026-12-21T14:39:01.651251Z"
       },
       "topics": [
         {
-          "id": "catalysis",
-          "name": "Catalysis",
-          "confidence": 0.205
+          "id": "batteries",
+          "name": "Batteries",
+          "confidence": 0.259
+        },
+        {
+          "id": "ml-interatomic-potentials",
+          "name": "ML Interatomic Potentials",
+          "confidence": 0.228
         }
       ],
       "primary_topic": {
-        "id": "catalysis",
-        "name": "Catalysis",
-        "confidence": 0.205
+        "id": "batteries",
+        "name": "Batteries",
+        "confidence": 0.259
       },
       "buildability": {
-        "paper_id": "2612.38909",
+        "paper_id": "2612.30477",
         "method_family": null,
         "algorithm_steps": [
-          "Diagnostics to assess the single- or multi-reference character along entire reaction pathways are analyzed for four different Criegee Intermediates (CIs).",
-          "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
-          "Comparisons of CCSD(T) and CASPT2 reaction energetics show generally good agreement, although deviations occur for specific pathways and CASPT2 results depend on the choice of active space."
+          "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
+          "By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior.",
+          "Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accompanied by localized modification of nearby graphene regions.",
+          "In contrast, monolayer 1T-TaS2 exhibits a distinct oxidation response, characterized by long-term topographic stability, non-monotonic evolution of the surface potential, and the absence of comparable modification of adj",
+          "We further demonstrate that scanning tunneling microscopy (STM) enables localized reduction of oxide coverage, providing a route for STM-based nanoscale surface modification, controlled thinning, and preparation of monol",
+          "Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2."
         ],
         "inputs": [
           "paper abstract and metadata"
@@ -14726,9 +14748,9 @@
         "reproducibility_difficulty": 5,
         "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
         "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: practical, diagnostic",
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: control",
         "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.38909v1"
+        "source_url": "https://arxiv.org/abs/2612.30477v1"
       },
       "prototype": null
     },
@@ -15298,41 +15320,23 @@
       "prototype": null
     },
     {
-      "id": "2612.30477",
-      "slug": "2612-30477",
-      "title": "Thickness-Dependent Oxidation of 1T-TaS2",
+      "id": "2612.38909",
+      "slug": "2612-38909",
+      "title": "Quantum Chemical Diagnostics for Reactive Atmospheric Intermediates",
       "authors": [
-        "Iaroslav Lutsyk",
-        "Maciej Rogala",
-        "Karol Szalowski",
-        "Pawel Krukowski",
-        "Michal Piskorski",
-        "Witold Kozlowski",
-        "Wojciech Rys",
-        "Dorota A. Kowalczyk",
-        "Johannes Binder",
-        "Andrzej Wysmolek",
-        "Yuji Kuwahara",
-        "Tomasz Sobol",
-        "Barbara Wolanin",
-        "Edyta Beyer",
-        "Magda Szczepanik",
-        "Anna Mandziak",
-        "Krzysztof Matlak",
-        "Sylwia Smarzewska",
-        "Martin Gmitra",
-        "Pawel J. Kowalczyk",
-        "Pawel Dabrowski"
+        "Mitradip Das",
+        "Cangtao Yin",
+        "Markus Meuwly"
       ],
-      "abstract": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC. By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior. Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accompanied by localized modification of nearby graphene regions. In contrast, monolayer 1T-TaS2 exhibits a distinct oxidation response, characterized by long-term topographic stability, non-monotonic evolution of the surface potential, and the absence of comparable modification of adjacent graphene. We further demonstrate that scanning tunneling microscopy (STM) enables localized reduction of oxide coverage, providing a route for STM-based nanoscale surface modification, controlled thinning, and preparation of monolayer 1T-TaS2/graphene regions for probing substrate-induced effects. Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2. These findings clarify key aspects of the ambient stability of transition metal dichalcogenides (TMDCs) with charge density waves (CDWs) and suggest routes for controlled oxidation and local surface modification in TaS2-based heterostructures.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30477v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30477v1",
+      "abstract": "Diagnostics to assess the single- or multi-reference character along entire reaction pathways are analyzed for four different Criegee Intermediates (CIs). The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character. Comparisons of CCSD(T) and CASPT2 reaction energetics show generally good agreement, although deviations occur for specific pathways and CASPT2 results depend on the choice of active space. These findings highlight the challenges of generating consistent high-level reference data across entire reaction pathways. For machine-learned PESs, the computational demands of MR methods and the difficulties of training neural networks directly on MR data motivate an alternative strategy: starting from an SR-based PES and incorporating MR effects through transfer learning. Overall, combining electronic-structure diagnostics with targeted MR calculations offers a practical approach to describing reactive PESs, employing SR methods wherever adequate and MR treatments where necessary.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38909v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38909v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.30477v1",
+      "arxiv_id": "2612.38909v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
@@ -15341,19 +15345,19 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cond-mat.mtrl-sci"
+        "physics.chem-ph"
       ],
-      "score": 0.310761,
+      "score": 0.307266,
       "rank": 39,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3108: recency=0.218 (age 9d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.060 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3073: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.042 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8705505632961241,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.21763764082403103,
-          "explanation": "age 9d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -15385,17 +15389,17 @@
         },
         {
           "name": "domain_relevance",
-          "raw": 0.23915964688067004,
+          "raw": 0.16985431508978682,
           "weight": 0.25,
-          "contribution": 0.05978991172016751,
-          "explanation": "2 keyword hits, embedding similarity to 11 seeds"
+          "contribution": 0.042463578772446706,
+          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.30477",
-        "problem": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
-        "method": "Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2.",
-        "key_result": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
+        "paper_id": "2612.38909",
+        "problem": "These findings highlight the challenges of generating consistent high-level reference data across entire reaction pathways.",
+        "method": "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
+        "key_result": "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
         "key_numbers": [],
         "assumptions": [
           "Not explicitly stated in the abstract."
@@ -15404,44 +15408,40 @@
           "Not explicitly stated in the abstract."
         ],
         "datasets": [],
-        "equations": [],
+        "equations": [
+          "T_1",
+          "D_1",
+          "D_2"
+        ],
         "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
         "confidence": 0.708,
         "unsupported_claims": [
           "claimed_novelty: little lexical support in abstract"
         ],
-        "source_url": "https://arxiv.org/abs/2612.30477v1",
+        "source_url": "https://arxiv.org/abs/2612.38909v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-21T14:39:01.651251Z"
+        "generated_at": "2026-12-24T15:03:19.987842Z"
       },
       "topics": [
         {
-          "id": "batteries",
-          "name": "Batteries",
-          "confidence": 0.259
-        },
-        {
-          "id": "ml-interatomic-potentials",
-          "name": "ML Interatomic Potentials",
-          "confidence": 0.228
+          "id": "catalysis",
+          "name": "Catalysis",
+          "confidence": 0.205
         }
       ],
       "primary_topic": {
-        "id": "batteries",
-        "name": "Batteries",
-        "confidence": 0.259
+        "id": "catalysis",
+        "name": "Catalysis",
+        "confidence": 0.205
       },
       "buildability": {
-        "paper_id": "2612.30477",
+        "paper_id": "2612.38909",
         "method_family": null,
         "algorithm_steps": [
-          "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC.",
-          "By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior.",
-          "Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accompanied by localized modification of nearby graphene regions.",
-          "In contrast, monolayer 1T-TaS2 exhibits a distinct oxidation response, characterized by long-term topographic stability, non-monotonic evolution of the surface potential, and the absence of comparable modification of adj",
-          "We further demonstrate that scanning tunneling microscopy (STM) enables localized reduction of oxide coverage, providing a route for STM-based nanoscale surface modification, controlled thinning, and preparation of monol",
-          "Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2."
+          "Diagnostics to assess the single- or multi-reference character along entire reaction pathways are analyzed for four different Criegee Intermediates (CIs).",
+          "The $T_1$, $D_1$, and $D_2$ amplitudes are found to change gradually across intermediates and transition states, indicating a continuous transition between single-reference (SR) and MR character.",
+          "Comparisons of CCSD(T) and CASPT2 reaction energetics show generally good agreement, although deviations occur for specific pathways and CASPT2 results depend on the choice of active space."
         ],
         "inputs": [
           "paper abstract and metadata"
@@ -15457,9 +15457,9 @@
         "reproducibility_difficulty": 5,
         "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
         "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: control",
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: practical, diagnostic",
         "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.30477v1"
+        "source_url": "https://arxiv.org/abs/2612.38909v1"
       },
       "prototype": null
     },
@@ -16072,17 +16072,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.310371,
+      "score": 0.306887,
       "rank": 40,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3104: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.037 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3069: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.037 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -17032,17 +17032,17 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.30846,
+      "score": 0.304867,
       "rank": 41,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3085: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.028 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3049: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.028 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -18043,17 +18043,17 @@
         "cond-mat.str-el",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.307083,
+      "score": 0.303545,
       "rank": 42,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3071: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.031 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3035: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.031 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -18905,17 +18905,17 @@
         "physics.app-ph",
         "physics.comp-ph"
       ],
-      "score": 0.306906,
+      "score": 0.303422,
       "rank": 43,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3069: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3034: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -19742,17 +19742,17 @@
         "cond-mat.mtrl-sci",
         "physics.comp-ph"
       ],
-      "score": 0.306104,
+      "score": 0.30262,
       "rank": 44,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3061: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.078 (2 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3026: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.078 (2 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -20688,17 +20688,17 @@
         "cond-mat.mtrl-sci",
         "physics.chem-ph"
       ],
-      "score": 0.305881,
+      "score": 0.302343,
       "rank": 45,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3059: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.074 (3 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3023: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.074 (3 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -21818,17 +21818,17 @@
         "physics.app-ph",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.305694,
+      "score": 0.302156,
       "rank": 46,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3057: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.029 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3022: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.029 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9258747122872905,
+          "raw": 0.9117224885582168,
           "weight": 0.25,
-          "contribution": 0.23146867807182261,
-          "explanation": "age 5d, half-life 45d"
+          "contribution": 0.2279306221395542,
+          "explanation": "age 6d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -22791,17 +22791,17 @@
         "cond-mat.other",
         "physics.chem-ph"
       ],
-      "score": 0.304467,
+      "score": 0.300983,
       "rank": 47,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3045: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.043 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3010: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.043 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -23791,17 +23791,17 @@
         "cond-mat.other",
         "physics.app-ph"
       ],
-      "score": 0.304341,
+      "score": 0.300748,
       "rank": 48,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3043: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.024 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.3007: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.024 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -24765,23 +24765,35 @@
       "prototype": null
     },
     {
-      "id": "2612.34440",
-      "slug": "2612-34440",
-      "title": "Spin-helix geometry governs the Edelstein effect in p-wave magnets",
+      "id": "2612.29931",
+      "slug": "2612-29931",
+      "title": "Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9",
       "authors": [
-        "Haozhou Cai",
-        "Jian Wu",
-        "Weiyi Pan"
+        "Bocheng Yu",
+        "Otkur Omar",
+        "Jing Meng",
+        "Yanran Yang",
+        "Zengyao Wang",
+        "Zhenmeng Jiang",
+        "Lunhua He",
+        "Huaile Lu",
+        "Wu Xie",
+        "Yang Xu",
+        "Qingfeng Zhan",
+        "Jie Ma",
+        "Shang Gao",
+        "Toni Shiroka",
+        "Tian Shang"
       ],
-      "abstract": "Coplanar spin helices can host odd-parity $p$-wave magnetism, whose momentum-antisymmetric spin splitting enables a nonrelativistic Edelstein effect. How helix geometry controls the Edelstein tensor $χ$, however, remains unclear. Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$. Without spin-orbit coupling (SOC), coplanar helices yield a purely time-reversal-even ($\\mathcal{T}$-even) response: the propagation vector and compatible crystal symmetries select the active electric-field components, the spin-plane normal $\\hat{\\mathbf{n}}$ fixes the induced-spin axis, and chirality reversal flips the sign. SOC allows additional tensor components, yet in centrosymmetric parent crystals inversion-related helices still exhibit simultaneously reversed $χ$ and ferroelectric polarization. Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plane spin accumulation. These findings offer routes to electrically controlling spin accumulation and probing magnetic order in spiral multiferroics.",
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "url": "https://arxiv.org/abs/2612.34440v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.34440v1",
+      "abstract": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets. Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques. In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sites form a 120$^\\circ$ AFM order within the $ab$-plane and are antiferromagnetically aligned along the $c$-axis. Despite exhibiting a long-range AFM order, in the magnetically ordered state of BMTO, the zero-field {\\textmu}SR spectra reveal persistent spin fluctuations that are significantly larger than those of most frustrated magnets with different magnetic lattices. The neutron diffraction results suggest a sizable anti-site mixing between Mn and Ta atoms in BMTO and the coexistence of long- and short-range magnetic orders, which might account for the enhanced spin fluctuations and the absence of coherent oscillation in the {\\textmu}SR spectra. Such anti-site mixing can also occur in other triple-perovskite families of materials. Our work highlights an interesting frustrated magnetic system that can be used to explore exotic states, but it also calls for a re-examination of the effect of disorder on the magnetic properties of other triple perovskites.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.29931v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29931v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.34440v1",
+      "arxiv_id": "2612.29931v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
@@ -24792,19 +24804,20 @@
         "MATH"
       ],
       "categories": [
+        "cond-mat.str-el",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.302619,
+      "score": 0.299193,
       "rank": 49,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3026: recency=0.228 (age 6d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.030 (0 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.2992: recency=0.214 (age 10d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.040 (1 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9117224885582168,
+          "raw": 0.8572439828530728,
           "weight": 0.25,
-          "contribution": 0.2279306221395542,
-          "explanation": "age 6d, half-life 45d"
+          "contribution": 0.2143109957132682,
+          "explanation": "age 10d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -24836,77 +24849,79 @@
         },
         {
           "name": "domain_relevance",
-          "raw": 0.11875421719907087,
+          "raw": 0.15952628034387112,
           "weight": 0.25,
-          "contribution": 0.029688554299767717,
-          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
+          "contribution": 0.03988157008596778,
+          "explanation": "1 keyword hits, embedding similarity to 11 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.34440",
-        "problem": "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear.",
-        "method": "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear.",
-        "key_result": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plane spin accumulation.",
+        "paper_id": "2612.29931",
+        "problem": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets.",
+        "method": "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques.",
+        "key_result": "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques.",
         "key_numbers": [
           {
-            "value": 0.22,
-            "metric": "reported value",
+            "value": "3",
+            "metric": "reported value (K)",
             "dataset": "MATH",
-            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan",
-            "source_url": "https://arxiv.org/abs/2612.34440v1"
+            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit",
+            "source_url": "https://arxiv.org/abs/2612.29931v1"
           },
           {
-            "value": 0.32,
+            "value": "120",
             "metric": "reported value",
             "dataset": "MATH",
-            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan",
-            "source_url": "https://arxiv.org/abs/2612.34440v1"
+            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit",
+            "source_url": "https://arxiv.org/abs/2612.29931v1"
           }
         ],
         "assumptions": [
           "Not explicitly stated in the abstract."
         ],
         "limitations": [
-          "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear."
+          "Not explicitly stated in the abstract."
         ],
         "datasets": [
           "MATH"
         ],
         "equations": [
-          ". Without spin-orbit coupling (SOC), coplanar helices yield a purely time-reversal-even (",
-          "\\hat{\\mathbf{n}}",
-          "and ferroelectric polarization. Three competing helices in hole-doped monolayer NiI"
+          "_3",
+          "_2",
+          "_9"
         ],
-        "claimed_novelty": "Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$.",
-        "confidence": 0.95,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.34440v1",
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.29931v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-22T15:16:01.679398Z"
+        "generated_at": "2026-12-21T14:39:01.661804Z"
       },
       "topics": [
         {
-          "id": "batteries",
-          "name": "Batteries",
-          "confidence": 0.05
+          "id": "solar-pv",
+          "name": "Solar/PV",
+          "confidence": 0.2
         }
       ],
       "primary_topic": {
-        "id": "batteries",
-        "name": "Batteries",
-        "confidence": 0.05
+        "id": "solar-pv",
+        "name": "Solar/PV",
+        "confidence": 0.2
       },
       "buildability": {
-        "paper_id": "2612.34440",
-        "method_family": "crystal_featurization",
+        "paper_id": "2612.29931",
+        "method_family": null,
         "algorithm_steps": [
-          "Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$."
+          "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets.",
+          "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques."
         ],
         "inputs": [
           "paper abstract and metadata",
-          "dataset: MATH",
-          "toy/synthetic inputs per template crystal_featurization"
+          "dataset: MATH"
         ],
         "outputs": [
           "measured properties / benchmark results",
@@ -24918,27 +24933,27 @@
         ],
         "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
         "hyperparameters": {},
-        "reproducibility_difficulty": 3,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (crystal_featurization)",
-        "application_potential": 5,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: aligned with a practical prototype template (crystal_featurization); +1: practical cues: control",
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
+        "application_potential": 3,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found",
         "reported_results": [
           {
-            "metric": "reported value",
-            "value": "0.22",
+            "metric": "reported value (K)",
+            "value": "3",
             "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.34440v1",
-            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan"
+            "source_url": "https://arxiv.org/abs/2612.29931v1",
+            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit"
           },
           {
             "metric": "reported value",
-            "value": "0.32",
+            "value": "120",
             "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.34440v1",
-            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan"
+            "source_url": "https://arxiv.org/abs/2612.29931v1",
+            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit"
           }
         ],
-        "source_url": "https://arxiv.org/abs/2612.34440v1"
+        "source_url": "https://arxiv.org/abs/2612.29931v1"
       },
       "prototype": null
     },
@@ -25787,35 +25802,23 @@
       "prototype": null
     },
     {
-      "id": "2612.29931",
-      "slug": "2612-29931",
-      "title": "Coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet Ba3MnTa2O9",
+      "id": "2612.34440",
+      "slug": "2612-34440",
+      "title": "Spin-helix geometry governs the Edelstein effect in p-wave magnets",
       "authors": [
-        "Bocheng Yu",
-        "Otkur Omar",
-        "Jing Meng",
-        "Yanran Yang",
-        "Zengyao Wang",
-        "Zhenmeng Jiang",
-        "Lunhua He",
-        "Huaile Lu",
-        "Wu Xie",
-        "Yang Xu",
-        "Qingfeng Zhan",
-        "Jie Ma",
-        "Shang Gao",
-        "Toni Shiroka",
-        "Tian Shang"
+        "Haozhou Cai",
+        "Jian Wu",
+        "Weiyi Pan"
       ],
-      "abstract": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets. Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques. In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sites form a 120$^\\circ$ AFM order within the $ab$-plane and are antiferromagnetically aligned along the $c$-axis. Despite exhibiting a long-range AFM order, in the magnetically ordered state of BMTO, the zero-field {\\textmu}SR spectra reveal persistent spin fluctuations that are significantly larger than those of most frustrated magnets with different magnetic lattices. The neutron diffraction results suggest a sizable anti-site mixing between Mn and Ta atoms in BMTO and the coexistence of long- and short-range magnetic orders, which might account for the enhanced spin fluctuations and the absence of coherent oscillation in the {\\textmu}SR spectra. Such anti-site mixing can also occur in other triple-perovskite families of materials. Our work highlights an interesting frustrated magnetic system that can be used to explore exotic states, but it also calls for a re-examination of the effect of disorder on the magnetic properties of other triple perovskites.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.29931v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29931v1",
+      "abstract": "Coplanar spin helices can host odd-parity $p$-wave magnetism, whose momentum-antisymmetric spin splitting enables a nonrelativistic Edelstein effect. How helix geometry controls the Edelstein tensor $χ$, however, remains unclear. Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$. Without spin-orbit coupling (SOC), coplanar helices yield a purely time-reversal-even ($\\mathcal{T}$-even) response: the propagation vector and compatible crystal symmetries select the active electric-field components, the spin-plane normal $\\hat{\\mathbf{n}}$ fixes the induced-spin axis, and chirality reversal flips the sign. SOC allows additional tensor components, yet in centrosymmetric parent crystals inversion-related helices still exhibit simultaneously reversed $χ$ and ferroelectric polarization. Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plane spin accumulation. These findings offer routes to electrically controlling spin accumulation and probing magnetic order in spiral multiferroics.",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34440v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34440v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.29931v1",
+      "arxiv_id": "2612.34440v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
@@ -25826,20 +25829,19 @@
         "MATH"
       ],
       "categories": [
-        "cond-mat.str-el",
         "cond-mat.mtrl-sci"
       ],
-      "score": 0.302519,
+      "score": 0.299135,
       "rank": 50,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3025: recency=0.218 (age 9d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.040 (1 keyword hits, embedding similarity to 11 seeds)",
+      "week": "2026-W53",
+      "score_explanation": "score=0.2991: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.030 (0 keyword hits, embedding similarity to 11 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8705505632961241,
+          "raw": 0.8977865850653692,
           "weight": 0.25,
-          "contribution": 0.21763764082403103,
-          "explanation": "age 9d, half-life 45d"
+          "contribution": 0.2244466462663423,
+          "explanation": "age 7d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -25871,79 +25873,77 @@
         },
         {
           "name": "domain_relevance",
-          "raw": 0.15952628034387112,
+          "raw": 0.11875421719907087,
           "weight": 0.25,
-          "contribution": 0.03988157008596778,
-          "explanation": "1 keyword hits, embedding similarity to 11 seeds"
+          "contribution": 0.029688554299767717,
+          "explanation": "0 keyword hits, embedding similarity to 11 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.29931",
-        "problem": "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets.",
-        "method": "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques.",
-        "key_result": "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques.",
+        "paper_id": "2612.34440",
+        "problem": "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear.",
+        "method": "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear.",
+        "key_result": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plane spin accumulation.",
         "key_numbers": [
           {
-            "value": "3",
-            "metric": "reported value (K)",
-            "dataset": "MATH",
-            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit",
-            "source_url": "https://arxiv.org/abs/2612.29931v1"
-          },
-          {
-            "value": "120",
+            "value": 0.22,
             "metric": "reported value",
             "dataset": "MATH",
-            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit",
-            "source_url": "https://arxiv.org/abs/2612.29931v1"
+            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan",
+            "source_url": "https://arxiv.org/abs/2612.34440v1"
+          },
+          {
+            "value": 0.32,
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan",
+            "source_url": "https://arxiv.org/abs/2612.34440v1"
           }
         ],
         "assumptions": [
           "Not explicitly stated in the abstract."
         ],
         "limitations": [
-          "Not explicitly stated in the abstract."
+          "How helix geometry controls the Edelstein tensor $χ$, however, remains unclear."
         ],
         "datasets": [
           "MATH"
         ],
         "equations": [
-          "_3",
-          "_2",
-          "_9"
+          ". Without spin-orbit coupling (SOC), coplanar helices yield a purely time-reversal-even (",
+          "\\hat{\\mathbf{n}}",
+          "and ferroelectric polarization. Three competing helices in hole-doped monolayer NiI"
         ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.29931v1",
+        "claimed_novelty": "Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$.",
+        "confidence": 0.95,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.34440v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-21T14:39:01.661804Z"
+        "generated_at": "2026-12-22T15:16:01.679398Z"
       },
       "topics": [
         {
-          "id": "solar-pv",
-          "name": "Solar/PV",
-          "confidence": 0.2
+          "id": "batteries",
+          "name": "Batteries",
+          "confidence": 0.05
         }
       ],
       "primary_topic": {
-        "id": "solar-pv",
-        "name": "Solar/PV",
-        "confidence": 0.2
+        "id": "batteries",
+        "name": "Batteries",
+        "confidence": 0.05
       },
       "buildability": {
-        "paper_id": "2612.29931",
-        "method_family": null,
+        "paper_id": "2612.34440",
+        "method_family": "crystal_featurization",
         "algorithm_steps": [
-          "Spin fluctuations, driven by low-dimensional magnetism and magnetic frustration, play a crucial role in many exotic quantum magnets.",
-          "Here, we report on the systematic study of the spin-5/2 Ba$_3$MnTa$_2$O$_9$ (BMTO) triple-perovskite compound primarily using neutron scattering and muon-spin spectroscopy ({\\textmu}SR) techniques."
+          "Here, using symmetry analysis, tight-binding modeling, and first-principles calculations, we establish how the propagation vector, spin-plane orientation, and chirality govern $χ$."
         ],
         "inputs": [
           "paper abstract and metadata",
-          "dataset: MATH"
+          "dataset: MATH",
+          "toy/synthetic inputs per template crystal_featurization"
         ],
         "outputs": [
           "measured properties / benchmark results",
@@ -25955,27 +25955,27 @@
         ],
         "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
         "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
-        "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found",
+        "reproducibility_difficulty": 3,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (crystal_featurization)",
+        "application_potential": 5,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: aligned with a practical prototype template (crystal_featurization); +1: practical cues: control",
         "reported_results": [
           {
-            "metric": "reported value (K)",
-            "value": "3",
+            "metric": "reported value",
+            "value": "0.22",
             "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.29931v1",
-            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit"
+            "source_url": "https://arxiv.org/abs/2612.34440v1",
+            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan"
           },
           {
             "metric": "reported value",
-            "value": "120",
+            "value": "0.32",
             "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.29931v1",
-            "context": "In BMTO, magnetic Mn$^{2+}$ ions form a quasi-two-dimensional triangular sublattice and undergo a magnetic transition at $T_\\mathrm{N}$ $\\approx$ 3 K, below which the moments on both nonequivalent sit"
+            "source_url": "https://arxiv.org/abs/2612.34440v1",
+            "context": "Three competing helices in hole-doped monolayer NiI$_2$ exhibit distinct tensor forms, maximum $|χ_{ij}|$ values of 0.22--0.32 $\\hbar/(\\mathrm{V}\\cdot\\textÅ)$ with SOC, and canting-induced out-of-plan"
           }
         ],
-        "source_url": "https://arxiv.org/abs/2612.29931v1"
+        "source_url": "https://arxiv.org/abs/2612.34440v1"
       },
       "prototype": null
     },

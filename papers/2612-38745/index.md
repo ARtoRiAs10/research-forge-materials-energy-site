@@ -4,7 +4,7 @@
 - Authors: Yu-Ting Huang, Nian-Ke Chen, Ming-Yu Ma, Bai-Qian Wang, Xian-Bin Li, Shengbai Zhang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.3085
+- Rank: #41 · Score: 0.3049
 - Topics: Batteries, Thermal Materials
 
 ## Abstract
