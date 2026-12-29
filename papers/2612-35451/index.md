@@ -4,7 +4,7 @@
 - Authors: Eric Qu, Tobias Kreiman, Kelvin Lee, Atul Thakur, Yutong Bai, Aditi S. Krishnapriyan
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3153
+- Rank: #32 · Score: 0.3119
 - Topics: Batteries, Catalysis, ML Interatomic Potentials, Superconductors
 
 ## Abstract

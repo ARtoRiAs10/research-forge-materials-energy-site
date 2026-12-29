@@ -4,7 +4,7 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "paper_ids": [
         "2612.40667",
         "2612.30567",
@@ -18,51 +18,51 @@
         "2612.39749",
         "2612.34133",
         "2612.37058",
+        "2612.45240",
+        "2612.44573",
         "2612.39644",
         "2612.30432",
         "2612.40808",
         "2612.38903",
+        "2612.44818",
         "2612.40482",
         "2612.35517",
         "2612.33718",
         "2612.39362",
         "2612.40736",
+        "2612.44716",
+        "2612.45181",
         "2612.39368",
         "2612.40280",
-        "2612.40734",
         "2612.38605",
+        "2612.40734",
+        "2612.44679",
         "2612.35451",
         "2612.41062",
         "2612.35441",
         "2612.34325",
         "2612.38284",
+        "2612.44745",
         "2612.41067",
         "2612.38666",
         "2612.38567",
-        "2612.38492",
+        "2612.44433",
         "2612.35321",
+        "2612.38492",
+        "2612.44565",
         "2612.41232",
+        "2612.44665",
         "2612.37703",
         "2612.30477",
         "2612.38909",
-        "2612.33916",
-        "2612.38745",
-        "2612.36487",
-        "2612.34819",
-        "2612.34181",
-        "2612.37287",
-        "2612.36320",
-        "2612.34567",
-        "2612.38855",
-        "2612.29931",
-        "2612.34440"
+        "2612.33916"
       ],
       "top_picks": [
         {
           "paper_id": "2612.40667",
           "rank": 1,
           "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
-          "score": 0.40629,
+          "score": 0.402698,
           "topics": [
             "ml-interatomic-potentials"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.30567",
           "rank": 2,
           "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
-          "score": 0.400993,
+          "score": 0.397717,
           "topics": [
             "batteries"
           ],
@@ -82,7 +82,7 @@
           "paper_id": "2612.33792",
           "rank": 3,
           "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
-          "score": 0.395963,
+          "score": 0.392532,
           "topics": [
             "ml-interatomic-potentials",
             "batteries"
@@ -93,15 +93,15 @@
       "rising_topics": [
         {
           "topic": "ml-interatomic-potentials",
-          "count": 19
+          "count": 20
         },
         {
           "topic": "composites",
-          "count": 18
+          "count": 20
         },
         {
           "topic": "superconductors",
-          "count": 15
+          "count": 16
         },
         {
           "topic": "batteries",
@@ -109,10 +109,10 @@
         },
         {
           "topic": "thermal-materials",
-          "count": 10
+          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (19), composites (18), superconductors (15), batteries (10), thermal-materials (10).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (20), composites (20), superconductors (16), batteries (10), thermal-materials (8).",
       "issue_number": 1
     },
     {

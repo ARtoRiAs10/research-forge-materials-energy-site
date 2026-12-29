@@ -4,7 +4,7 @@
 - Authors: Gianluca Balestra, Sergio Balestrieri, Laura Polimeno, David Maria Tobaldi, Iolena Tarantini, Massimo Cuscunà, Gianluigi Zito, Marco Esposito
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3339
+- Rank: #17 · Score: 0.3303
 - Topics: Composites
 
 ## Abstract

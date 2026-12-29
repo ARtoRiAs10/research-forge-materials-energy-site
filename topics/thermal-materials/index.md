@@ -31,10 +31,14 @@ Thermal conductivity, heat storage, thermoelectrics.
 - [Ultrahigh Gain ($β\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing](/research-forge-materials-energy-site/papers/2612-36320/index.md) — score 0.302
 - [Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges](/research-forge-materials-energy-site/papers/2612-36891/index.md) — score 0.312
 - [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](/research-forge-materials-energy-site/papers/2612-37287/index.md) — score 0.302
-- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.312
+- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.309
 - [Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$](/research-forge-materials-energy-site/papers/2612-38745/index.md) — score 0.305
 - [Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier](/research-forge-materials-energy-site/papers/2612-38855/index.md) — score 0.301
-- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-materials-energy-site/papers/2612-39362/index.md) — score 0.324
+- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-materials-energy-site/papers/2612-39362/index.md) — score 0.320
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-materials-energy-site/papers/2612-39471/index.md) — score 0.311
-- [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](/research-forge-materials-energy-site/papers/2612-41067/index.md) — score 0.312
-- [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](/research-forge-materials-energy-site/papers/2612-41232/index.md) — score 0.309
+- [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](/research-forge-materials-energy-site/papers/2612-41067/index.md) — score 0.309
+- [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](/research-forge-materials-energy-site/papers/2612-41232/index.md) — score 0.305
+- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/papers/2612-44716/index.md) — score 0.320
+- [Strong lattice anharmonicity and band convergence driven p-type thermoelectric performance in layered CuBiSeI2](/research-forge-materials-energy-site/papers/2612-44745/index.md) — score 0.309
+- [Topology and Curvature in Carbon Lattices: From Two-Dimensional Allotropes to Nanotubes](/research-forge-materials-energy-site/papers/2612-45181/index.md) — score 0.320
+- [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-materials-energy-site/papers/2612-45240/index.md) — score 0.340

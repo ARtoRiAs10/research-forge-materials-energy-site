@@ -10,14 +10,14 @@ Machine-learned potentials, atomistic simulations, force fields.
 - [PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields](/research-forge-materials-energy-site/papers/2612-30066/index.md) — score 0.295
 - [Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries](/research-forge-materials-energy-site/papers/2612-30081/index.md) — score 0.274
 - [Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$_2$ FETs](/research-forge-materials-energy-site/papers/2612-30431/index.md) — score 0.281
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/papers/2612-30432/index.md) — score 0.335
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/papers/2612-30432/index.md) — score 0.332
 - [Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding](/research-forge-materials-energy-site/papers/2612-30459/index.md) — score 0.304
-- [Thickness-Dependent Oxidation of 1T-TaS2](/research-forge-materials-energy-site/papers/2612-30477/index.md) — score 0.307
-- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.367
+- [Thickness-Dependent Oxidation of 1T-TaS2](/research-forge-materials-energy-site/papers/2612-30477/index.md) — score 0.304
+- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-materials-energy-site/papers/2612-30509/index.md) — score 0.364
 - [A comprehensive benchmark for water with foundation machine learned interatomic potentials](/research-forge-materials-energy-site/papers/2612-31292/index.md) — score 0.289
-- [Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study](/research-forge-materials-energy-site/papers/2612-33718/index.md) — score 0.324
-- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.396
-- [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.384
+- [Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study](/research-forge-materials-energy-site/papers/2612-33718/index.md) — score 0.321
+- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.393
+- [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.381
 - [Machine-Learned Polymorph Energetics and Phase Selection in Hafnia](/research-forge-materials-energy-site/papers/2612-34090/index.md) — score 0.295
 - [Ab initio learning of electronic ground states and responses](/research-forge-materials-energy-site/papers/2612-34181/index.md) — score 0.303
 - [Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material CdI2](/research-forge-materials-energy-site/papers/2612-34441/index.md) — score 0.285
@@ -27,17 +27,21 @@ Machine-learned potentials, atomistic simulations, force fields.
 - [A unifying approach to generative denoising and classical and quantum annealing](/research-forge-materials-energy-site/papers/2612-35169/index.md) — score 0.302
 - [Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge](/research-forge-materials-energy-site/papers/2612-35206/index.md) — score 0.289
 - [Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure](/research-forge-materials-energy-site/papers/2612-35239/index.md) — score 0.288
-- [Loop-linear graft blend improves the mechanical properties of polymer nanocomposites](/research-forge-materials-energy-site/papers/2612-35321/index.md) — score 0.310
+- [Loop-linear graft blend improves the mechanical properties of polymer nanocomposites](/research-forge-materials-energy-site/papers/2612-35321/index.md) — score 0.307
 - [Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations](/research-forge-materials-energy-site/papers/2612-35400/index.md) — score 0.299
-- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-materials-energy-site/papers/2612-35451/index.md) — score 0.315
-- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-materials-energy-site/papers/2612-35517/index.md) — score 0.328
+- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-materials-energy-site/papers/2612-35451/index.md) — score 0.312
+- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-materials-energy-site/papers/2612-35517/index.md) — score 0.325
 - [Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn](/research-forge-materials-energy-site/papers/2612-36487/index.md) — score 0.304
 - [Scaling Hessian Interatomic Potentials via Self-Distillation](/research-forge-materials-energy-site/papers/2612-36853/index.md) — score 0.305
 - [Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges](/research-forge-materials-energy-site/papers/2612-36891/index.md) — score 0.312
-- [Economised open path integrals for nuclear momentum distributions](/research-forge-materials-energy-site/papers/2612-37703/index.md) — score 0.308
-- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.312
-- [Magnetic structure prediction with E(3)-equivariant graph neural networks](/research-forge-materials-energy-site/papers/2612-38605/index.md) — score 0.318
-- [When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation](/research-forge-materials-energy-site/papers/2612-39074/index.md) — score 0.370
-- [Symplectic Kernel Polynomial Method for Large Polaritonic Systems](/research-forge-materials-energy-site/papers/2612-39368/index.md) — score 0.321
-- [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.406
-- [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](/research-forge-materials-energy-site/papers/2612-41232/index.md) — score 0.309
+- [Economised open path integrals for nuclear momentum distributions](/research-forge-materials-energy-site/papers/2612-37703/index.md) — score 0.305
+- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.309
+- [Magnetic structure prediction with E(3)-equivariant graph neural networks](/research-forge-materials-energy-site/papers/2612-38605/index.md) — score 0.314
+- [When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation](/research-forge-materials-energy-site/papers/2612-39074/index.md) — score 0.366
+- [Symplectic Kernel Polynomial Method for Large Polaritonic Systems](/research-forge-materials-energy-site/papers/2612-39368/index.md) — score 0.318
+- [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.403
+- [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](/research-forge-materials-energy-site/papers/2612-41232/index.md) — score 0.305
+- [ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials](/research-forge-materials-energy-site/papers/2612-44565/index.md) — score 0.306
+- [I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials](/research-forge-materials-energy-site/papers/2612-44573/index.md) — score 0.339
+- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/papers/2612-44716/index.md) — score 0.320
+- [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-materials-energy-site/papers/2612-45240/index.md) — score 0.340

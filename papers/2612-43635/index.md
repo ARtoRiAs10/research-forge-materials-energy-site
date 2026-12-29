@@ -1,0 +1,16 @@
+# Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery
+
+- Paper: [2612.43635](https://arxiv.org/abs/2612.43635v1)
+- Authors: Shuichiro Ozawa, Izumi Takahara, Teruyasu Mizoguchi
+- Published: 2026-12-27 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Large language model (LLM) agents propose candidates in scientific discovery, learning from the history of their proposals and evaluations. However, LLMs tend to under-explore: proposals stay close to past candidates, and prompts encouraging exploration have reportedly left exploration metrics unchanged. Here, we test how explicit instructions to explore or exploit shape candidate proposals in a solid-electrolyte search starting from Li$_{10}$GeP$_2$S$_{12}$ (LGPS). Across three frontier models, the agent left to itself stayed near LGPS, as when told to exploit, and rarely proposed candidates predicted to underperform LGPS. Told to explore, it moved to other structural types, producing 9 of the 11 large gains in the best diffusion coefficient, 8 from candidates predicted to underperform the previous best. Alternating instructions let exploitation refine what exploration found: among candidates structurally distant from LGPS, the share meeting solid-electrolyte criteria and outperforming LGPS rose from 4-18% under Explore alone to 34-43% under Alternate.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

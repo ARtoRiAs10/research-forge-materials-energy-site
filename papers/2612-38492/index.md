@@ -4,7 +4,7 @@
 - Authors: Junfeng Qiao, Giovanni Cistaro, Nicola Marzari
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3101
+- Rank: #43 · Score: 0.3065
 - Topics: Superconductors
 
 ## Abstract

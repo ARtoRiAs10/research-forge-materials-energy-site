@@ -4,7 +4,7 @@
 - Authors: Mitradip Das, Cangtao Yin, Markus Meuwly
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3073
+- Rank: #49 · Score: 0.3037
 - Topics: Catalysis
 
 ## Abstract

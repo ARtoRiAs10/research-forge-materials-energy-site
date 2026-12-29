@@ -1,0 +1,16 @@
+# Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension
+
+- Paper: [2612.43973](https://arxiv.org/abs/2612.43973v1)
+- Authors: V. S. Maduri, K. B. Nakshatrala
+- Published: 2026-12-27 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+When does a self-equilibrated residual-stress field impede a crack, and when does it promote its growth? This question arises in brittle solids manufactured by thermal treatment, coating deposition, phase transformation, sintering, peening, and additive manufacturing, and in composites affected by cure shrinkage, anisotropic contraction, and constituent mismatch. Previous phase-field studies have reported toughening, acceleration, arrest, and deflection in particular configurations, but they do not provide a general criterion for separating the effects of the initial stress state from those of applied loading. We address this gap through a variational formulation integrating phase-field fracture, configurational mechanics, and diffuse virtual crack extension. The phase field captures crack initiation and evolving geometry without explicit interface tracking; configurational mechanics supplies an energetic measure of propagation; and virtual crack extension partitions this measure according to the origin of its contributions. The proposed framework thus provides a mechanics-based diagnostic for isolating residual-stress effects and distinguishing them from other sources of variability in numerical predictions and experimental observations.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

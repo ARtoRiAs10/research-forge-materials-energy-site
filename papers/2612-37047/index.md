@@ -4,7 +4,7 @@
 - Authors: Giaan Kler-Young, Flaviano Della Pia, Timo Lebeda, Gábor Csányi, Fabian Berger, Angelos Michaelides
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3846
+- Rank: #4 · Score: 0.3811
 - Topics: Composites, Catalysis
 
 ## Abstract

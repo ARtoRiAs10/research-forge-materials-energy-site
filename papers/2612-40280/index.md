@@ -4,7 +4,7 @@
 - Authors: M. C. Levy
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3211
+- Rank: #28 · Score: 0.3176
 - Topics: Composites, Superconductors
 
 ## Abstract

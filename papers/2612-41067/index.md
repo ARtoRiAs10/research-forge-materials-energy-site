@@ -4,7 +4,7 @@
 - Authors: Hanyu Gao, Bin Cao, Chenlin Chai, Qiang Liu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3121
+- Rank: #38 · Score: 0.3085
 - Topics: Thermal Materials
 
 ## Abstract
