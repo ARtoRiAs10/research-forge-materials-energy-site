@@ -4,7 +4,7 @@
 - Authors: James Bowbrick Smith, Mark J. Whiting, Tanmoy Chatterjee, Kosala Bandara, Martin Weismann, Hamid Attar, Andy Harris, Iman Mohagheghian
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3123
+- Rank: #42 · Score: 0.3085
 - Topics: Solar/PV
 
 ## Abstract

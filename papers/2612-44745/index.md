@@ -4,7 +4,7 @@
 - Authors: Manivannan Saminathan, Kowsalya Murugan, Hern Kim, Kathirvel Venugopal
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3088
+- Rank: #48 · Score: 0.3050
 - Topics: Thermal Materials
 
 ## Abstract

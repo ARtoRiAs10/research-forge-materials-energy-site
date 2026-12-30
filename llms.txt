@@ -4,44 +4,46 @@
 
 Weekly screened research for the Materials & Energy domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-materials-energy-site/api/v1/index.json`.
 
-Counts: 347 papers, 7 topics, 12 prototypes, 10 repositories, 2 issue(s).
+Counts: 399 papers, 7 topics, 14 prototypes, 10 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W53](/research-forge-materials-energy-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (20), composites (20), superconductors (16), batteries (10), thermal-materials (8).
+- [Weekly Letter — 2026-W53](/research-forge-materials-energy-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (19), composites (18), superconductors (14), batteries (12), thermal-materials (10).
 
 ## Topics
 
-- [Batteries](/research-forge-materials-energy-site/topics/batteries/index.md): 31 papers. Electrodes, electrolytes, degradation, battery management.
-- [Solar/PV](/research-forge-materials-energy-site/topics/solar-pv/index.md): 18 papers. Photovoltaics, perovskites, solar absorbers, stability.
-- [Superconductors](/research-forge-materials-energy-site/topics/superconductors/index.md): 36 papers. Superconducting materials, critical temperature, pairing.
-- [ML Interatomic Potentials](/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md): 43 papers. Machine-learned potentials, atomistic simulations, force fields.
-- [Catalysis](/research-forge-materials-energy-site/topics/catalysis/index.md): 6 papers. Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.
-- [Composites](/research-forge-materials-energy-site/topics/composites/index.md): 33 papers. Composite materials, microstructure, mechanical properties.
-- [Thermal Materials](/research-forge-materials-energy-site/topics/thermal-materials/index.md): 40 papers. Thermal conductivity, heat storage, thermoelectrics.
+- [Batteries](/research-forge-materials-energy-site/topics/batteries/index.md): 36 papers. Electrodes, electrolytes, degradation, battery management.
+- [Solar/PV](/research-forge-materials-energy-site/topics/solar-pv/index.md): 19 papers. Photovoltaics, perovskites, solar absorbers, stability.
+- [Superconductors](/research-forge-materials-energy-site/topics/superconductors/index.md): 37 papers. Superconducting materials, critical temperature, pairing.
+- [ML Interatomic Potentials](/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md): 47 papers. Machine-learned potentials, atomistic simulations, force fields.
+- [Catalysis](/research-forge-materials-energy-site/topics/catalysis/index.md): 7 papers. Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.
+- [Composites](/research-forge-materials-energy-site/topics/composites/index.md): 34 papers. Composite materials, microstructure, mechanical properties.
+- [Thermal Materials](/research-forge-materials-energy-site/topics/thermal-materials/index.md): 43 papers. Thermal conductivity, heat storage, thermoelectrics.
 
 ## Top papers
 
-- [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.403, 0 citations
-- [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.398, 27 citations
-- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.393, 0 citations
-- [What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.381, 0 citations
-- [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/papers/2612-33914/index.md) — score 0.381, 0 citations
+- [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.399, 0 citations
+- [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.394, 27 citations
+- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.389, 0 citations
+- [Spin-Reorientation-Induced Topological Hall and Nernst Effects in a Kagome Magnet Tb(Mn$_{1-x}$Cr$_x$)$_6$Sn$_6$ $x \approx 0.4$](/research-forge-materials-energy-site/papers/2612-46820/index.md) — score 0.387, 0 citations
+- [What is the best density functional for adsorption? Assessment on CADS36](/research-forge-materials-energy-site/papers/2612-37047/index.md) — score 0.378, 0 citations
 
 ## Prototypes
 
 - [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/prototypes/2612-40667/index.md): template `crystal_featurization`, status not_attempted
 - [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/prototypes/2612-30567/index.md): template `crystal_featurization`, status not_attempted
 - [A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](/research-forge-materials-energy-site/prototypes/2612-33914/index.md): template `crystal_featurization`, status not_attempted
+- [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](/research-forge-materials-energy-site/prototypes/2612-47067/index.md): template `property_predictor`, status not_attempted
+- [Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](/research-forge-materials-energy-site/prototypes/2612-46237/index.md): template `crystal_featurization`, status not_attempted
 - [From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber](/research-forge-materials-energy-site/prototypes/2612-37058/index.md): template `crystal_featurization`, status not_attempted
 - [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/prototypes/2612-30432/index.md): template `property_predictor`, status not_attempted
 - [Boundary mechanics and transport laws of multicomponent membranes](/research-forge-materials-energy-site/prototypes/2612-38903/index.md): template `crystal_featurization`, status not_attempted
 - [Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study](/research-forge-materials-energy-site/prototypes/2612-33718/index.md): template `property_predictor`, status not_attempted
 - [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/prototypes/2612-44716/index.md): template `property_predictor`, status not_attempted
 - [Transport closures for charged porous materials](/research-forge-materials-energy-site/prototypes/2612-41062/index.md): template `battery_degradation`, status not_attempted
-- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/prototypes/2612-38284/index.md): template `property_predictor`, status not_attempted
 - [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](/research-forge-materials-energy-site/prototypes/2612-37287/index.md): template `property_predictor`, status not_attempted
 - [Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model](/research-forge-materials-energy-site/prototypes/2612-44665/index.md): template `crystal_featurization`, status not_attempted
+- [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/prototypes/2612-38284/index.md): template `property_predictor`, status not_attempted
 
 ## Pages
 

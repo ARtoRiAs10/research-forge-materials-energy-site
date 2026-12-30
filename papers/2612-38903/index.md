@@ -4,7 +4,7 @@
 - Authors: Hao Wu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3260
+- Rank: #25 · Score: 0.3225
 - Topics: Composites, Superconductors
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yuhao Chen, Yu Liu, Xiao He
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3250
+- Rank: #28 · Score: 0.3212
 - Topics: Superconductors
 
 ## Abstract

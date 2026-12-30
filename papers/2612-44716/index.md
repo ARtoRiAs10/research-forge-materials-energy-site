@@ -4,7 +4,7 @@
 - Authors: Feiyu Zhou, Wei Qiu, Zihan Yan, Zhiqiang Zhao, Wenwu Jiang, Denan Li, Yu Bao, Xinyu Zhang, Jiaduo Guo, Yi Hu, Hekai Bu, Bowen Zhang, Fengzijun Pan, Zhoulin Liu, Fengnian Zhuang, Shilin Deng, Pingyang Zhang, Xujiang Wang, Ziliang Wang, Zhongke Qu, Ke Zhou, Zepeng Fan, Yuanpeng Liu, Wenshan Yu, Yan Chen, Fei Shuang, Jiahui Liu, Shi Liu, Yizhou Zhu, Wengen Ouyang, Shigenobu Ogata, Yong Ni, Zheyong Fan, Yilun Liu, Shengying Yue, Penghua Ying
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3200
+- Rank: #33 · Score: 0.3162
 - Topics: ML Interatomic Potentials, Composites, Thermal Materials
 
 ## Abstract

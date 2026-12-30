@@ -4,7 +4,7 @@
 - Authors: Ankur Gupta, Karthik R. Narasimhan
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3117
+- Rank: #44 · Score: 0.3082
 - Topics: Composites, Batteries
 
 ## Abstract
