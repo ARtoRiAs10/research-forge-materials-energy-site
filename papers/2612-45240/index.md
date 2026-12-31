@@ -4,7 +4,7 @@
 - Authors: Mitra Dowlatabadi, Nicolas Baù, Junfeng Qiao, Andrea Ferretti, Nicola Marzari, Antimo Marrazzo
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3362
+- Rank: #21 · Score: 0.3325
 - Topics: Superconductors, ML Interatomic Potentials, Composites, Thermal Materials
 
 ## Abstract

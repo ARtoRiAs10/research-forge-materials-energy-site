@@ -1,0 +1,16 @@
+# Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics
+
+- Paper: [2612.47636](https://arxiv.org/abs/2612.47636v1)
+- Authors: Chih-Lun Hsu, Ryotaro Sahashi, Po-Yen Chen, Yinan Wang, Teruyasu Mizoguchi
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+The antiferroelectric (AFE) hysteresis of PbZrO$_3$ is sensitive to epitaxial strain, but its structural origin remains unclear. Using electric-field-induced molecular dynamics with a machine-learning potential (MACE-Field) that predicts structure-dependent Born effective charges, we investigated the hysteresis behavior and structural evolution of c-oriented PbZrO$_3$ under biaxial strain from -3% to +3% at 400 K. Tensile strain strengthens the in-plane antiparallel Pb displacements, increasing the AFE-to-ferroelectric (FE) switching field, whereas compressive strain enhances Pb off-centering along the field, producing square FE hysteresis loops. At -1% strain, where both antipolar and polar orders are suppressed, a nonpolar tilted phase emerges, exhibiting a double hysteresis loop despite having an atomic structure distinct from that of the AFE phase with spontaneous Pb displacement. These results reveal that the strain-induced hysteresis evolution is governed by the competition between in-plane antipolar order and out-of-plane polarization, providing an atomistic basis for strain engineering of PbZrO$_3$.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

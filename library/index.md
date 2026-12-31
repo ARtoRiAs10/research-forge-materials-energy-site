@@ -2,7 +2,7 @@
 
 ## Datasets mentioned
 
-- MATH (43 papers)
+- MATH (49 papers)
 - C4 (1 papers)
 - SEM (1 papers)
 - SuperCon-derived (1 papers)

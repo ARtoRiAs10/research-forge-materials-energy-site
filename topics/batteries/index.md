@@ -13,12 +13,12 @@ Electrodes, electrolytes, degradation, battery management.
 - [Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding](/research-forge-materials-energy-site/papers/2612-30459/index.md) — score 0.304
 - [Thickness-Dependent Oxidation of 1T-TaS2](/research-forge-materials-energy-site/papers/2612-30477/index.md) — score 0.304
 - [Intersite Spin-Orbit Coupling as a Topological Band Mechanism](/research-forge-materials-energy-site/papers/2612-30493/index.md) — score 0.272
-- [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.394
+- [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/papers/2612-30567/index.md) — score 0.391
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-materials-energy-site/papers/2612-30632/index.md) — score 0.279
 - [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](/research-forge-materials-energy-site/papers/2612-30919/index.md) — score 0.269
 - [Probing van der Waals interactions with halo state spectroscopy](/research-forge-materials-energy-site/papers/2612-30921/index.md) — score 0.268
 - [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](/research-forge-materials-energy-site/papers/2612-31332/index.md) — score 0.263
-- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.389
+- [Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](/research-forge-materials-energy-site/papers/2612-33792/index.md) — score 0.386
 - [Spin-helix geometry governs the Edelstein effect in p-wave magnets](/research-forge-materials-energy-site/papers/2612-34440/index.md) — score 0.299
 - [openMOSCED: A Predictive Open-Source Group-Contribution Model for Neutral Molecules and Ionic Liquids](/research-forge-materials-energy-site/papers/2612-34574/index.md) — score 0.286
 - [Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions](/research-forge-materials-energy-site/papers/2612-34822/index.md) — score 0.313
@@ -27,14 +27,16 @@ Electrodes, electrolytes, degradation, battery management.
 - [Altermagnetic Canalization of Light](/research-forge-materials-energy-site/papers/2612-36268/index.md) — score 0.310
 - [Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges](/research-forge-materials-energy-site/papers/2612-36891/index.md) — score 0.312
 - [Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$](/research-forge-materials-energy-site/papers/2612-38745/index.md) — score 0.305
-- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-materials-energy-site/papers/2612-39644/index.md) — score 0.335
-- [Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations](/research-forge-materials-energy-site/papers/2612-40647/index.md) — score 0.362
+- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-materials-energy-site/papers/2612-39644/index.md) — score 0.332
+- [Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations](/research-forge-materials-energy-site/papers/2612-40647/index.md) — score 0.359
 - [Bulk chirality index from the first-moment sum rule of natural circular dichroism](/research-forge-materials-energy-site/papers/2612-40734/index.md) — score 0.311
 - [Transport closures for charged porous materials](/research-forge-materials-energy-site/papers/2612-41062/index.md) — score 0.308
 - [Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities](/research-forge-materials-energy-site/papers/2612-44433/index.md) — score 0.307
 - [Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model](/research-forge-materials-energy-site/papers/2612-44665/index.md) — score 0.305
-- [Glassy polaron dynamics in quasi-one-dimensional LixFe2Cl8](/research-forge-materials-energy-site/papers/2612-45781/index.md) — score 0.325
-- [Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](/research-forge-materials-energy-site/papers/2612-46237/index.md) — score 0.342
-- [Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds](/research-forge-materials-energy-site/papers/2612-46419/index.md) — score 0.328
-- [Defect-Driven Electronic and Magnetic Reconstruction in $\mathrm{Cr_2Si_2Te_6}$](/research-forge-materials-energy-site/papers/2612-46576/index.md) — score 0.322
-- [Recognizing discrete surfaces from organic frameworks via rotation systems](/research-forge-materials-energy-site/papers/2612-46615/index.md) — score 0.313
+- [Glassy polaron dynamics in quasi-one-dimensional LixFe2Cl8](/research-forge-materials-energy-site/papers/2612-45781/index.md) — score 0.322
+- [Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](/research-forge-materials-energy-site/papers/2612-46237/index.md) — score 0.339
+- [Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds](/research-forge-materials-energy-site/papers/2612-46419/index.md) — score 0.325
+- [Defect-Driven Electronic and Magnetic Reconstruction in $\mathrm{Cr_2Si_2Te_6}$](/research-forge-materials-energy-site/papers/2612-46576/index.md) — score 0.319
+- [Recognizing discrete surfaces from organic frameworks via rotation systems](/research-forge-materials-energy-site/papers/2612-46615/index.md) — score 0.309
+- [MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design](/research-forge-materials-energy-site/papers/2612-47541/index.md) — score 0.314
+- [How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol](/research-forge-materials-energy-site/papers/2612-48079/index.md) — score 0.311

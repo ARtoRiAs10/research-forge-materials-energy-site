@@ -4,7 +4,7 @@
 - Authors: Dimitri Bazile, Barry Y. Li, Yuji Kon, Tucker Allen, Minh Nguyen, Daniel Neuhauser
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3132
+- Rank: #49 · Score: 0.3095
 - Topics: ML Interatomic Potentials
 
 ## Abstract

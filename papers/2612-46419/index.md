@@ -4,7 +4,7 @@
 - Authors: Yuanming Su, Xin Liu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3283
+- Rank: #27 · Score: 0.3245
 - Topics: Batteries
 
 ## Abstract

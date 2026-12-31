@@ -4,7 +4,7 @@
 - Authors: Dong Luan, Fengyu Xie, Zhicheng Zhong
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3253
+- Rank: #29 · Score: 0.3216
 - Topics: ML Interatomic Potentials, Batteries
 
 ## Abstract

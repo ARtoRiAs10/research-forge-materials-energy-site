@@ -5,7 +5,7 @@
       "id": "batteries",
       "name": "Batteries",
       "description": "Electrodes, electrolytes, degradation, battery management.",
-      "count": 36,
+      "count": 38,
       "paper_ids": [
         "2612.29584",
         "2612.29710",
@@ -42,7 +42,9 @@
         "2612.46237",
         "2612.46419",
         "2612.46576",
-        "2612.46615"
+        "2612.46615",
+        "2612.47541",
+        "2612.48079"
       ]
     },
     {
@@ -76,7 +78,7 @@
       "id": "superconductors",
       "name": "Superconductors",
       "description": "Superconducting materials, critical temperature, pairing.",
-      "count": 37,
+      "count": 38,
       "paper_ids": [
         "2612.29406",
         "2612.29584",
@@ -114,14 +116,15 @@
         "2612.44818",
         "2612.45181",
         "2612.45240",
-        "2612.47067"
+        "2612.47067",
+        "2612.48764"
       ]
     },
     {
       "id": "ml-interatomic-potentials",
       "name": "ML Interatomic Potentials",
       "description": "Machine-learned potentials, atomistic simulations, force fields.",
-      "count": 47,
+      "count": 50,
       "paper_ids": [
         "2612.29382",
         "2612.29738",
@@ -169,14 +172,17 @@
         "2612.45781",
         "2612.46233",
         "2612.46237",
-        "2612.46955"
+        "2612.46955",
+        "2612.47486",
+        "2612.47876",
+        "2612.48995"
       ]
     },
     {
       "id": "catalysis",
       "name": "Catalysis",
       "description": "Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.",
-      "count": 7,
+      "count": 8,
       "paper_ids": [
         "2612.34113",
         "2612.35451",
@@ -184,14 +190,15 @@
         "2612.38567",
         "2612.38909",
         "2612.40482",
-        "2612.46841"
+        "2612.46841",
+        "2612.47312"
       ]
     },
     {
       "id": "composites",
       "name": "Composites",
       "description": "Composite materials, microstructure, mechanical properties.",
-      "count": 34,
+      "count": 36,
       "paper_ids": [
         "2612.29406",
         "2612.30205",
@@ -226,14 +233,16 @@
         "2612.41062",
         "2612.44716",
         "2612.45240",
-        "2612.46841"
+        "2612.46841",
+        "2612.47895",
+        "2612.49024"
       ]
     },
     {
       "id": "thermal-materials",
       "name": "Thermal Materials",
       "description": "Thermal conductivity, heat storage, thermoelectrics.",
-      "count": 43,
+      "count": 47,
       "paper_ids": [
         "2612.29606",
         "2612.29713",
@@ -277,7 +286,11 @@
         "2612.45240",
         "2612.46237",
         "2612.46820",
-        "2612.46908"
+        "2612.46908",
+        "2612.47895",
+        "2612.48058",
+        "2612.48708",
+        "2612.48767"
       ]
     }
   ]

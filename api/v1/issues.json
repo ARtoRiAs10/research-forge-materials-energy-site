@@ -4,9 +4,13 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "paper_ids": [
+        "2612.48058",
+        "2612.48995",
+        "2612.47486",
         "2612.40667",
+        "2612.48764",
         "2612.30567",
         "2612.33792",
         "2612.46820",
@@ -21,73 +25,68 @@
         "2612.47067",
         "2612.46237",
         "2612.37058",
+        "2612.47895",
         "2612.45240",
         "2612.46841",
         "2612.44573",
         "2612.39644",
+        "2612.47312",
         "2612.30432",
         "2612.46419",
         "2612.40808",
         "2612.45781",
-        "2612.46576",
         "2612.38903",
-        "2612.40482",
+        "2612.46576",
+        "2612.47876",
         "2612.35517",
+        "2612.40482",
+        "2612.49024",
         "2612.44818",
         "2612.46233",
         "2612.33718",
+        "2612.47541",
         "2612.39362",
         "2612.40736",
         "2612.44716",
         "2612.45181",
+        "2612.48767",
+        "2612.48079",
+        "2612.48708",
         "2612.39368",
         "2612.40280",
         "2612.46955",
-        "2612.46615",
-        "2612.46908",
-        "2612.38605",
-        "2612.40734",
-        "2612.44679",
-        "2612.35451",
-        "2612.41062",
-        "2612.35441",
-        "2612.34325",
-        "2612.38284",
-        "2612.44745",
-        "2612.41067",
-        "2612.38666"
+        "2612.46615"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.40667",
+          "paper_id": "2612.48058",
           "rank": 1,
-          "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
-          "score": 0.399159,
+          "title": "Quantum Grand-Canonical Optimal Transport",
+          "score": 0.440317,
+          "topics": [
+            "thermal-materials"
+          ],
+          "one_line": "We prove that for Coulomb repulsion in $\\mathbb{R}^3$ every bosonic or fermionic minimizer occupies only finitely many particle-number sectors."
+        },
+        {
+          "paper_id": "2612.48995",
+          "rank": 2,
+          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "score": 0.411358,
           "topics": [
             "ml-interatomic-potentials"
           ],
-          "one_line": "On $α$-brass, the calculated elastic moduli reproduce the measured composition and temperature trends for 0-30 at.% Zn between 5 and 300 K, and agree with zero-temperature reference values for ordered"
+          "one_line": "A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone."
         },
         {
-          "paper_id": "2612.30567",
-          "rank": 2,
-          "title": "Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice",
-          "score": 0.394491,
-          "topics": [
-            "batteries"
-          ],
-          "one_line": "Here we show the contrary case in Pr$_2$Zr$_2$O$_7$, where orbital degeneracy remains down to the millikelvin range due to an interplay between spins and orbitals."
-        },
-        {
-          "paper_id": "2612.33792",
+          "paper_id": "2612.47486",
           "rank": 3,
-          "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
-          "score": 0.389154,
+          "title": "AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling",
+          "score": 0.397432,
           "topics": [
-            "ml-interatomic-potentials",
-            "batteries"
+            "ml-interatomic-potentials"
           ],
-          "one_line": "We analyze multi-nanosecond simulations with machine-learned interatomic potentials of near first-principles accuracy for aqueous KOH at six concentrations (0.56-17.89 M, 333 K) and an AEM at six hydr"
+          "one_line": "Here we introduce AmorphousMat, 202,741 amorphous structures made from JARVIS-DFT and Alexandria database with one melt-quench protocol and the ALIGNN-FF universal force field."
         }
       ],
       "rising_topics": [
@@ -97,22 +96,22 @@
         },
         {
           "topic": "composites",
-          "count": 18
+          "count": 17
         },
         {
           "topic": "superconductors",
-          "count": 14
+          "count": 12
         },
         {
           "topic": "batteries",
-          "count": 12
+          "count": 11
         },
         {
           "topic": "thermal-materials",
           "count": 10
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations; #2 Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice; #3 Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity. Active topics: ml-interatomic-potentials (19), composites (18), superconductors (14), batteries (12), thermal-materials (10).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Quantum Grand-Canonical Optimal Transport; #2 A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system; #3 AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling. Active topics: ml-interatomic-potentials (19), composites (17), superconductors (12), batteries (11), thermal-materials (10).",
       "issue_number": 1
     },
     {

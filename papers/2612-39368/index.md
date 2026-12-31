@@ -4,7 +4,7 @@
 - Authors: Tuan H. Nguyen, Kaihong Sun, Enes Suyabatmaz, Raphael F. Ribeiro
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3142
+- Rank: #47 · Score: 0.3108
 - Topics: ML Interatomic Potentials
 
 ## Abstract

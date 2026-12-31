@@ -4,7 +4,7 @@
 - Authors: Olajumoke Oluwatobiloba Emmanuel, Shuvankar Gupta, Si Athena Chen, Tao Hong, Narendirakumar Narayanan, Thomas Heitmann, Pengpeng Zhang, Xianglin Ke
 - Published: 2026-12-29 · Venue: Physical Review Materials
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3872
+- Rank: #8 · Score: 0.3834
 - Topics: Thermal Materials
 
 ## Abstract

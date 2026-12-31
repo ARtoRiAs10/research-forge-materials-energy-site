@@ -2,14 +2,14 @@
   "name": "Research Forge — Materials & Energy",
   "domain": "materials-energy",
   "description": "Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.",
-  "updated": "2026-12-30",
-  "build": "2026-12-30T15:28:50.301173+00:00",
+  "updated": "2026-12-31",
+  "build": "2026-12-31T15:38:15.416458+00:00",
   "counts": {
-    "papers": 399,
+    "papers": 459,
     "topics": 7,
-    "prototypes": 14,
+    "prototypes": 16,
     "issues": 2,
-    "repos": 10
+    "repos": 14
   },
   "endpoints": {
     "papers": "/research-forge-materials-energy-site/api/v1/papers.json",
