@@ -34,18 +34,22 @@ Thermal conductivity, heat storage, thermoelectrics.
 - [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/papers/2612-38284/index.md) — score 0.305
 - [Ultrafast Higgs and Goldstone Dynamics in 2D Ferroelectric $\mathrm{In_2Se_3}$](/research-forge-materials-energy-site/papers/2612-38745/index.md) — score 0.305
 - [Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier](/research-forge-materials-energy-site/papers/2612-38855/index.md) — score 0.301
-- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-materials-energy-site/papers/2612-39362/index.md) — score 0.313
+- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-materials-energy-site/papers/2612-39362/index.md) — score 0.310
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-materials-energy-site/papers/2612-39471/index.md) — score 0.311
 - [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](/research-forge-materials-energy-site/papers/2612-41067/index.md) — score 0.305
 - [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](/research-forge-materials-energy-site/papers/2612-41232/index.md) — score 0.305
-- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/papers/2612-44716/index.md) — score 0.313
+- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/papers/2612-44716/index.md) — score 0.309
 - [Strong lattice anharmonicity and band convergence driven p-type thermoelectric performance in layered CuBiSeI2](/research-forge-materials-energy-site/papers/2612-44745/index.md) — score 0.305
-- [Topology and Curvature in Carbon Lattices: From Two-Dimensional Allotropes to Nanotubes](/research-forge-materials-energy-site/papers/2612-45181/index.md) — score 0.312
-- [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-materials-energy-site/papers/2612-45240/index.md) — score 0.332
-- [Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](/research-forge-materials-energy-site/papers/2612-46237/index.md) — score 0.339
-- [Spin-Reorientation-Induced Topological Hall and Nernst Effects in a Kagome Magnet Tb(Mn$_{1-x}$Cr$_x$)$_6$Sn$_6$ $x \approx 0.4$](/research-forge-materials-energy-site/papers/2612-46820/index.md) — score 0.383
+- [Topology and Curvature in Carbon Lattices: From Two-Dimensional Allotropes to Nanotubes](/research-forge-materials-energy-site/papers/2612-45181/index.md) — score 0.309
+- [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-materials-energy-site/papers/2612-45240/index.md) — score 0.329
+- [Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](/research-forge-materials-energy-site/papers/2612-46237/index.md) — score 0.335
+- [Spin-Reorientation-Induced Topological Hall and Nernst Effects in a Kagome Magnet Tb(Mn$_{1-x}$Cr$_x$)$_6$Sn$_6$ $x \approx 0.4$](/research-forge-materials-energy-site/papers/2612-46820/index.md) — score 0.380
 - [Temperature-gradient-driven domain walls: statistical fluctuations near the Curie temperature](/research-forge-materials-energy-site/papers/2612-46908/index.md) — score 0.311
-- [Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation](/research-forge-materials-energy-site/papers/2612-47895/index.md) — score 0.335
-- [Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.440
+- [Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation](/research-forge-materials-energy-site/papers/2612-47895/index.md) — score 0.331
+- [Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.437
 - [RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes](/research-forge-materials-energy-site/papers/2612-48708/index.md) — score 0.311
 - [Tip-enhanced vibrational and electronic coupling in a twisted ReS2/ReSe2 heterostructure](/research-forge-materials-energy-site/papers/2612-48767/index.md) — score 0.312
+- [Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations](/research-forge-materials-energy-site/papers/2612-49902/index.md) — score 0.309
+- [Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons](/research-forge-materials-energy-site/papers/2612-50150/index.md) — score 0.347
+- [Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance](/research-forge-materials-energy-site/papers/2612-50763/index.md) — score 0.318
+- [PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties](/research-forge-materials-energy-site/papers/2612-51106/index.md) — score 0.315

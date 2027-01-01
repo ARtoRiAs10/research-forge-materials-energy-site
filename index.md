@@ -2,15 +2,15 @@
 
 > Materials science and energy research: batteries, solar photovoltaics, superconductors, machine-learned interatomic potentials, catalysis, composites and thermal materials.
 
-Week: 2026-W53 · Papers: 459 · Prototypes: 16 · Topics: 7
+Week: 2026-W53 · Papers: 511 · Prototypes: 18 · Topics: 7
 
 ## Top picks
 
-- [1. Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.440
-- [2. A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-materials-energy-site/papers/2612-48995/index.md) — score 0.411
-- [3. AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling](/research-forge-materials-energy-site/papers/2612-47486/index.md) — score 0.397
-- [4. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.396
-- [5. Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](/research-forge-materials-energy-site/papers/2612-48764/index.md) — score 0.395
+- [1. Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.437
+- [2. Language models infer atomic structures from multimodal characterization data](/research-forge-materials-energy-site/papers/2612-49797/index.md) — score 0.417
+- [3. Machine Learning for Materials Property Prediction: A Critical Survey](/research-forge-materials-energy-site/papers/2612-50460/index.md) — score 0.412
+- [4. A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-materials-energy-site/papers/2612-48995/index.md) — score 0.408
+- [5. AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling](/research-forge-materials-energy-site/papers/2612-47486/index.md) — score 0.394
 
 ## Pages
 

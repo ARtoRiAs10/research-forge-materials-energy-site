@@ -4,7 +4,7 @@
 - Authors: Tianzhao Li, Wenjin Gao, Guoxiang Zhi, Shuwei Zhai, Jiahua Xu, Ling Zhang, Weijuan Hu, Biyu Song, Shuoke Xu, Miao Zhou
 - Published: 2026-12-28 · Venue: Computer Physics Communications 308, 109445 (2025)
 - Citations: 7 (0 influential)
-- Rank: #23 · Score: 0.3319
+- Rank: #27 · Score: 0.3282
 - Topics: ML Interatomic Potentials
 
 ## Abstract

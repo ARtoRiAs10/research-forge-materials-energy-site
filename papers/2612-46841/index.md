@@ -4,7 +4,7 @@
 - Authors: Yetkin Pulcu, János Koltai, Andor Kormányos, Guido Burkard
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3322
+- Rank: #25 · Score: 0.3285
 - Topics: Catalysis, Composites
 
 ## Abstract

@@ -4,9 +4,11 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
         "2612.48058",
+        "2612.49797",
+        "2612.50460",
         "2612.48995",
         "2612.47486",
         "2612.40667",
@@ -21,6 +23,7 @@
         "2612.40647",
         "2612.30509",
         "2612.39749",
+        "2612.50150",
         "2612.34133",
         "2612.47067",
         "2612.46237",
@@ -28,17 +31,20 @@
         "2612.47895",
         "2612.45240",
         "2612.46841",
-        "2612.44573",
         "2612.39644",
+        "2612.44573",
         "2612.47312",
         "2612.30432",
         "2612.46419",
         "2612.40808",
         "2612.45781",
+        "2612.50763",
+        "2612.50927",
         "2612.38903",
+        "2612.51106",
         "2612.46576",
-        "2612.47876",
         "2612.35517",
+        "2612.47876",
         "2612.40482",
         "2612.49024",
         "2612.44818",
@@ -47,56 +53,54 @@
         "2612.47541",
         "2612.39362",
         "2612.40736",
+        "2612.49902",
         "2612.44716",
-        "2612.45181",
-        "2612.48767",
-        "2612.48079",
-        "2612.48708",
-        "2612.39368",
-        "2612.40280",
-        "2612.46955",
-        "2612.46615"
+        "2612.45181"
       ],
       "top_picks": [
         {
           "paper_id": "2612.48058",
           "rank": 1,
           "title": "Quantum Grand-Canonical Optimal Transport",
-          "score": 0.440317,
+          "score": 0.436554,
           "topics": [
             "thermal-materials"
           ],
           "one_line": "We prove that for Coulomb repulsion in $\\mathbb{R}^3$ every bosonic or fermionic minimizer occupies only finitely many particle-number sectors."
         },
         {
-          "paper_id": "2612.48995",
+          "paper_id": "2612.49797",
           "rank": 2,
-          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
-          "score": 0.411358,
+          "title": "Language models infer atomic structures from multimodal characterization data",
+          "score": 0.4172,
           "topics": [
-            "ml-interatomic-potentials"
+            "batteries"
           ],
-          "one_line": "A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone."
+          "one_line": "We introduce CharacterizationBench, which pairs crystal structures with eight types of simulated measurements spanning diffraction, microscopy and spectroscopy, and we fine-tune 14 language and vision"
         },
         {
-          "paper_id": "2612.47486",
+          "paper_id": "2612.50460",
           "rank": 3,
-          "title": "AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling",
-          "score": 0.397432,
+          "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+          "score": 0.411579,
           "topics": [
-            "ml-interatomic-potentials"
+            "composites"
           ],
-          "one_line": "Here we introduce AmorphousMat, 202,741 amorphous structures made from JARVIS-DFT and Alexandria database with one melt-quench protocol and the ALIGNN-FF universal force field."
+          "one_line": "For complex properties, learning physically meaningful intermediate quantities, such as spectral functions, migration barriers, and force constants, can improve generalization over direct property reg"
         }
       ],
       "rising_topics": [
         {
           "topic": "ml-interatomic-potentials",
-          "count": 19
+          "count": 20
         },
         {
           "topic": "composites",
-          "count": 17
+          "count": 18
+        },
+        {
+          "topic": "thermal-materials",
+          "count": 12
         },
         {
           "topic": "superconductors",
@@ -104,14 +108,10 @@
         },
         {
           "topic": "batteries",
-          "count": 11
-        },
-        {
-          "topic": "thermal-materials",
           "count": 10
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Quantum Grand-Canonical Optimal Transport; #2 A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system; #3 AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling. Active topics: ml-interatomic-potentials (19), composites (17), superconductors (12), batteries (11), thermal-materials (10).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Quantum Grand-Canonical Optimal Transport; #2 Language models infer atomic structures from multimodal characterization data; #3 Machine Learning for Materials Property Prediction: A Critical Survey. Active topics: ml-interatomic-potentials (20), composites (18), thermal-materials (12), superconductors (12), batteries (10).",
       "issue_number": 1
     },
     {

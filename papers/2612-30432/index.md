@@ -4,7 +4,7 @@
 - Authors: Linus C. Erhard, Johannes Schörghuber, Liangzhao Huang, Yury Lysogorskiy, Aleix Comas-Vives, Ralf Drautz, Georg K. H. Madsen
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3258
+- Rank: #29 · Score: 0.3227
 - Topics: ML Interatomic Potentials, Superconductors, Composites
 
 ## Abstract

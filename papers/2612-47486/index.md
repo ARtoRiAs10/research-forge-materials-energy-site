@@ -4,7 +4,7 @@
 - Authors: Jaehyung Lee, Kent Zhang, Kamal Choudhary
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3974
+- Rank: #5 · Score: 0.3937
 - Topics: ML Interatomic Potentials
 
 ## Abstract

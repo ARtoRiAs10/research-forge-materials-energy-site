@@ -4,7 +4,7 @@
 - Authors: Jose Adriano da Silva
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3290
+- Rank: #28 · Score: 0.3253
 - Topics: Catalysis
 
 ## Abstract

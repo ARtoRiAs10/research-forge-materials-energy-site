@@ -4,7 +4,7 @@
 - Authors: Florin Teleanu, Kushal Seetharam, Haribabu Arthanari, Alexej Jerschow
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3950
+- Rank: #7 · Score: 0.3912
 - Topics: Superconductors
 
 ## Abstract

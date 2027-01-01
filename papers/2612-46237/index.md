@@ -4,7 +4,7 @@
 - Authors: Jing Wu, Yinan Wang, Xiaoyang Wang, Jiawei Huang, Shi Liu, Tiancheng Li, Han Wang
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3387
+- Rank: #21 · Score: 0.3350
 - Topics: ML Interatomic Potentials, Thermal Materials, Batteries, Solar/PV
 
 ## Abstract

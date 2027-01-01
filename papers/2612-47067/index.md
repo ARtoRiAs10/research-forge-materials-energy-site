@@ -4,7 +4,7 @@
 - Authors: Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao, Daniel B. Straus, Aron Culotta, Jianwei Sun, Ruiqi Zhang
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3416
+- Rank: #20 · Score: 0.3379
 - Topics: Superconductors
 
 ## Abstract

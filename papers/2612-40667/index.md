@@ -4,7 +4,7 @@
 - Authors: Rann Shikler, Menahem Krief, Yinon Ashkenazy
 - Published: 2026-12-24 · Venue: Computer Physics Communications
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3957
+- Rank: #6 · Score: 0.3922
 - Topics: ML Interatomic Potentials
 
 ## Abstract

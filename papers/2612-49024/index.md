@@ -4,7 +4,7 @@
 - Authors: J. E. Pérez, D. G. Zaccari, A. T. Soltermann
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3177
+- Rank: #41 · Score: 0.3139
 - Topics: Composites
 
 ## Abstract

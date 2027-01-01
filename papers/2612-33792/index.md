@@ -4,7 +4,7 @@
 - Authors: Muhammad Nawaz Qaisrani, Jonas Hänseroth, Mark E. Tuckerman, Christian Dreßler
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3858
+- Rank: #9 · Score: 0.3826
 - Topics: ML Interatomic Potentials, Batteries
 
 ## Abstract

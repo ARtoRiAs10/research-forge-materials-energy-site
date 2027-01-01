@@ -4,7 +4,7 @@
 - Authors: Seifallah Elfetni
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3592
+- Rank: #14 · Score: 0.3558
 - Topics: Composites, ML Interatomic Potentials
 
 ## Abstract

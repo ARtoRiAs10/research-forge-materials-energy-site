@@ -4,7 +4,7 @@
 - Authors: Guilherme Brunharo Kanegae, Ricardo Paupitz, Raphael Matozo Tromer, Douglas Soares Galvão, Luiz Antonio Ribeiro Junior, Alexandre F. Fonseca
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.3124
+- Rank: #50 · Score: 0.3087
 - Topics: Thermal Materials, Superconductors
 
 ## Abstract

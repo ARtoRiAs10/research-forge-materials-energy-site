@@ -4,7 +4,7 @@
 - Authors: Yahya Saleh, Álvaro Fernández Corral, Emil Vogt, Andrey Yachmenev
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3479
+- Rank: #19 · Score: 0.3446
 - Topics: Composites
 
 ## Abstract

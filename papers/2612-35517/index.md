@@ -4,7 +4,7 @@
 - Authors: Luochen Kuang, Jiyu Chen
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3179
+- Rank: #38 · Score: 0.3147
 - Topics: ML Interatomic Potentials
 
 ## Abstract

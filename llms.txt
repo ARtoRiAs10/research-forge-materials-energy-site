@@ -4,32 +4,34 @@
 
 Weekly screened research for the Materials & Energy domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-materials-energy-site/api/v1/index.json`.
 
-Counts: 459 papers, 7 topics, 16 prototypes, 14 repositories, 2 issue(s).
+Counts: 511 papers, 7 topics, 18 prototypes, 16 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W53](/research-forge-materials-energy-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Quantum Grand-Canonical Optimal Transport; #2 A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system; #3 AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling. Active topics: ml-interatomic-potentials (19), composites (17), superconductors (12), batteries (11), thermal-materials (10).
+- [Weekly Letter — 2026-W53](/research-forge-materials-energy-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Quantum Grand-Canonical Optimal Transport; #2 Language models infer atomic structures from multimodal characterization data; #3 Machine Learning for Materials Property Prediction: A Critical Survey. Active topics: ml-interatomic-potentials (20), composites (18), thermal-materials (12), superconductors (12), batteries (10).
 
 ## Topics
 
-- [Batteries](/research-forge-materials-energy-site/topics/batteries/index.md): 38 papers. Electrodes, electrolytes, degradation, battery management.
+- [Batteries](/research-forge-materials-energy-site/topics/batteries/index.md): 39 papers. Electrodes, electrolytes, degradation, battery management.
 - [Solar/PV](/research-forge-materials-energy-site/topics/solar-pv/index.md): 19 papers. Photovoltaics, perovskites, solar absorbers, stability.
-- [Superconductors](/research-forge-materials-energy-site/topics/superconductors/index.md): 38 papers. Superconducting materials, critical temperature, pairing.
-- [ML Interatomic Potentials](/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md): 50 papers. Machine-learned potentials, atomistic simulations, force fields.
+- [Superconductors](/research-forge-materials-energy-site/topics/superconductors/index.md): 39 papers. Superconducting materials, critical temperature, pairing.
+- [ML Interatomic Potentials](/research-forge-materials-energy-site/topics/ml-interatomic-potentials/index.md): 53 papers. Machine-learned potentials, atomistic simulations, force fields.
 - [Catalysis](/research-forge-materials-energy-site/topics/catalysis/index.md): 8 papers. Heterogeneous/homogeneous catalysts, reaction pathways, descriptors.
-- [Composites](/research-forge-materials-energy-site/topics/composites/index.md): 36 papers. Composite materials, microstructure, mechanical properties.
-- [Thermal Materials](/research-forge-materials-energy-site/topics/thermal-materials/index.md): 47 papers. Thermal conductivity, heat storage, thermoelectrics.
+- [Composites](/research-forge-materials-energy-site/topics/composites/index.md): 38 papers. Composite materials, microstructure, mechanical properties.
+- [Thermal Materials](/research-forge-materials-energy-site/topics/thermal-materials/index.md): 51 papers. Thermal conductivity, heat storage, thermoelectrics.
 
 ## Top papers
 
-- [Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.440, 0 citations
-- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-materials-energy-site/papers/2612-48995/index.md) — score 0.411, 0 citations
-- [AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling](/research-forge-materials-energy-site/papers/2612-47486/index.md) — score 0.397, 0 citations
-- [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/papers/2612-40667/index.md) — score 0.396, 0 citations
-- [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](/research-forge-materials-energy-site/papers/2612-48764/index.md) — score 0.395, 0 citations
+- [Quantum Grand-Canonical Optimal Transport](/research-forge-materials-energy-site/papers/2612-48058/index.md) — score 0.437, 0 citations
+- [Language models infer atomic structures from multimodal characterization data](/research-forge-materials-energy-site/papers/2612-49797/index.md) — score 0.417, 0 citations
+- [Machine Learning for Materials Property Prediction: A Critical Survey](/research-forge-materials-energy-site/papers/2612-50460/index.md) — score 0.412, 0 citations
+- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-materials-energy-site/papers/2612-48995/index.md) — score 0.408, 0 citations
+- [AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling](/research-forge-materials-energy-site/papers/2612-47486/index.md) — score 0.394, 0 citations
 
 ## Prototypes
 
+- [Language models infer atomic structures from multimodal characterization data](/research-forge-materials-energy-site/prototypes/2612-49797/index.md): template `crystal_featurization`, status not_attempted
+- [Machine Learning for Materials Property Prediction: A Critical Survey](/research-forge-materials-energy-site/prototypes/2612-50460/index.md): template `property_predictor`, status failed
 - [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-materials-energy-site/prototypes/2612-48995/index.md): template `crystal_featurization`, status not_attempted
 - [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](/research-forge-materials-energy-site/prototypes/2612-40667/index.md): template `crystal_featurization`, status not_attempted
 - [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](/research-forge-materials-energy-site/prototypes/2612-30567/index.md): template `crystal_featurization`, status not_attempted
@@ -40,12 +42,12 @@ Counts: 459 papers, 7 topics, 16 prototypes, 14 repositories, 2 issue(s).
 - [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-materials-energy-site/prototypes/2612-30432/index.md): template `property_predictor`, status not_attempted
 - [Boundary mechanics and transport laws of multicomponent membranes](/research-forge-materials-energy-site/prototypes/2612-38903/index.md): template `crystal_featurization`, status not_attempted
 - [Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study](/research-forge-materials-energy-site/prototypes/2612-33718/index.md): template `property_predictor`, status not_attempted
-- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/prototypes/2612-44716/index.md): template `property_predictor`, status not_attempted
 - [Transport closures for charged porous materials](/research-forge-materials-energy-site/prototypes/2612-41062/index.md): template `battery_degradation`, status not_attempted
 - [How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol](/research-forge-materials-energy-site/prototypes/2612-48079/index.md): template `property_predictor`, status not_attempted
 - [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](/research-forge-materials-energy-site/prototypes/2612-37287/index.md): template `property_predictor`, status not_attempted
 - [Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model](/research-forge-materials-energy-site/prototypes/2612-44665/index.md): template `crystal_featurization`, status not_attempted
 - [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](/research-forge-materials-energy-site/prototypes/2612-38284/index.md): template `property_predictor`, status not_attempted
+- [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](/research-forge-materials-energy-site/prototypes/2612-44716/index.md): template `property_predictor`, status not_attempted
 
 ## Pages
 

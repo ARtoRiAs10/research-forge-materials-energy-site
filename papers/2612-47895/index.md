@@ -4,7 +4,7 @@
 - Authors: Yang Zhang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3351
+- Rank: #23 · Score: 0.3313
 - Topics: Thermal Materials, Composites
 
 ## Abstract

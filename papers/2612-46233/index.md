@@ -4,7 +4,7 @@
 - Authors: Minwoo Kim, Yousung Jung
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3152
+- Rank: #43 · Score: 0.3115
 - Topics: ML Interatomic Potentials
 
 ## Abstract

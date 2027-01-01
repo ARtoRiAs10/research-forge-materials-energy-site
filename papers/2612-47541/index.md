@@ -4,7 +4,7 @@
 - Authors: Aditya Chopra, Nikolai Silkin, Ajay Kumar, Yaroslav Mudryk, Anis Biswas, Prashant Singh
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3136
+- Rank: #45 · Score: 0.3098
 - Topics: Batteries
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yong Wei, Hanning Chen, Tej Lamichhane, Lai Wei, Hongyu Yan, Xiuping Tao
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4114
+- Rank: #4 · Score: 0.4076
 - Topics: ML Interatomic Potentials
 
 ## Abstract

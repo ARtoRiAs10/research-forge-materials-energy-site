@@ -5,7 +5,7 @@
       "id": "batteries",
       "name": "Batteries",
       "description": "Electrodes, electrolytes, degradation, battery management.",
-      "count": 38,
+      "count": 39,
       "paper_ids": [
         "2612.29584",
         "2612.29710",
@@ -44,7 +44,8 @@
         "2612.46576",
         "2612.46615",
         "2612.47541",
-        "2612.48079"
+        "2612.48079",
+        "2612.49797"
       ]
     },
     {
@@ -78,7 +79,7 @@
       "id": "superconductors",
       "name": "Superconductors",
       "description": "Superconducting materials, critical temperature, pairing.",
-      "count": 38,
+      "count": 39,
       "paper_ids": [
         "2612.29406",
         "2612.29584",
@@ -117,14 +118,15 @@
         "2612.45181",
         "2612.45240",
         "2612.47067",
-        "2612.48764"
+        "2612.48764",
+        "2612.51106"
       ]
     },
     {
       "id": "ml-interatomic-potentials",
       "name": "ML Interatomic Potentials",
       "description": "Machine-learned potentials, atomistic simulations, force fields.",
-      "count": 50,
+      "count": 53,
       "paper_ids": [
         "2612.29382",
         "2612.29738",
@@ -175,7 +177,10 @@
         "2612.46955",
         "2612.47486",
         "2612.47876",
-        "2612.48995"
+        "2612.48995",
+        "2612.49902",
+        "2612.50927",
+        "2612.51106"
       ]
     },
     {
@@ -198,7 +203,7 @@
       "id": "composites",
       "name": "Composites",
       "description": "Composite materials, microstructure, mechanical properties.",
-      "count": 36,
+      "count": 38,
       "paper_ids": [
         "2612.29406",
         "2612.30205",
@@ -235,14 +240,16 @@
         "2612.45240",
         "2612.46841",
         "2612.47895",
-        "2612.49024"
+        "2612.49024",
+        "2612.50460",
+        "2612.50927"
       ]
     },
     {
       "id": "thermal-materials",
       "name": "Thermal Materials",
       "description": "Thermal conductivity, heat storage, thermoelectrics.",
-      "count": 47,
+      "count": 51,
       "paper_ids": [
         "2612.29606",
         "2612.29713",
@@ -290,7 +297,11 @@
         "2612.47895",
         "2612.48058",
         "2612.48708",
-        "2612.48767"
+        "2612.48767",
+        "2612.49902",
+        "2612.50150",
+        "2612.50763",
+        "2612.51106"
       ]
     }
   ]
